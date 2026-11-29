@@ -2948,7 +2948,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-11-28T18:03:54.452830+00:00",
+      "consultado_em": "2026-11-29T02:55:59.099260+00:00",
       "a": {
         "atual": 1.67,
         "abertura": 1.55
@@ -2959,7 +2959,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -3011,7 +3011,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-11-28T18:03:54.452830+00:00",
+      "consultado_em": "2026-11-29T02:55:59.099260+00:00",
       "a": {
         "atual": 2.64,
         "abertura": 2.14
@@ -3022,7 +3022,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -3122,7 +3122,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -3800,7 +3800,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-11-28T18:03:54.452830+00:00",
+      "consultado_em": "2026-11-29T02:55:59.099260+00:00",
       "a": {
         "atual": 1.6,
         "abertura": 1.64
@@ -3815,7 +3815,7 @@
         "menos": 2.45
       }
     },
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -3867,7 +3867,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-11-28T18:03:54.452830+00:00",
+      "consultado_em": "2026-11-29T02:55:59.099260+00:00",
       "a": {
         "atual": 1.58,
         "abertura": 1.58
@@ -3882,7 +3882,7 @@
         "menos": 2.65
       }
     },
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -3934,13 +3934,13 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-11-28T18:03:54.452830+00:00",
+      "consultado_em": "2026-11-29T02:55:59.099260+00:00",
       "a": {
-        "atual": 3.5,
+        "atual": 3.3,
         "abertura": 3.75
       },
       "b": {
-        "atual": 1.32,
+        "atual": 1.35,
         "abertura": 1.28
       },
       "total_rounds": {
@@ -3949,7 +3949,7 @@
         "menos": 2.5
       }
     },
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -3999,7 +3999,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4078,7 +4078,7 @@
   "401932014": {
     "evento_id": "600062421",
     "evento": "UFC Fight Night: Rodriguez vs. Garcia",
-    "data_evento": "2027-01-16T23:00Z",
+    "data_evento": "2027-01-16T22:00Z",
     "lutador_a": "Yair Rodriguez",
     "lutador_b": "Steve Garcia",
     "categoria": "Featherweight",
@@ -4121,14 +4121,14 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401934436": {
     "evento_id": "600062421",
     "evento": "UFC Fight Night: Rodriguez vs. Garcia",
-    "data_evento": "2027-01-16T23:00Z",
+    "data_evento": "2027-01-16T22:00Z",
     "lutador_a": "Chidi Njokuani",
     "lutador_b": "Ignacio Bahamondes",
     "categoria": "Welterweight",
@@ -4171,14 +4171,14 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401936033": {
     "evento_id": "600062421",
     "evento": "UFC Fight Night: Rodriguez vs. Garcia",
-    "data_evento": "2027-01-16T23:00Z",
+    "data_evento": "2027-01-16T22:00Z",
     "lutador_a": "Geoff Neal",
     "lutador_b": "Chris Curtis",
     "categoria": "Welterweight",
@@ -4221,14 +4221,14 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401932035": {
     "evento_id": "600062421",
     "evento": "UFC Fight Night: Rodriguez vs. Garcia",
-    "data_evento": "2027-01-16T23:00Z",
+    "data_evento": "2027-01-16T22:00Z",
     "lutador_a": "Kennedy Nzechukwu",
     "lutador_b": "Elisha Ellison",
     "categoria": "Heavyweight",
@@ -4271,14 +4271,14 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401936034": {
     "evento_id": "600062421",
     "evento": "UFC Fight Night: Rodriguez vs. Garcia",
-    "data_evento": "2027-01-16T23:00Z",
+    "data_evento": "2027-01-16T22:00Z",
     "lutador_a": "Ryan Spann",
     "lutador_b": "Louie Sutherland",
     "categoria": "Heavyweight",
@@ -4321,14 +4321,14 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401936035": {
     "evento_id": "600062421",
     "evento": "UFC Fight Night: Rodriguez vs. Garcia",
-    "data_evento": "2027-01-16T23:00Z",
+    "data_evento": "2027-01-16T22:00Z",
     "lutador_a": "Gilbert Urbina",
     "lutador_b": "Robert Valentin",
     "categoria": "Middleweight",
@@ -4371,14 +4371,14 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401936037": {
     "evento_id": "600062421",
     "evento": "UFC Fight Night: Rodriguez vs. Garcia",
-    "data_evento": "2027-01-16T23:00Z",
+    "data_evento": "2027-01-16T22:00Z",
     "lutador_a": "Diego Ferreira",
     "lutador_b": "MarQuel Mederos",
     "categoria": "Lightweight",
@@ -4421,14 +4421,14 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401936041": {
     "evento_id": "600062421",
     "evento": "UFC Fight Night: Rodriguez vs. Garcia",
-    "data_evento": "2027-01-16T23:00Z",
+    "data_evento": "2027-01-16T22:00Z",
     "lutador_a": "Sam Hughes",
     "lutador_b": "Karolina Kowalkiewicz",
     "categoria": "W Strawweight",
@@ -4471,7 +4471,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4521,7 +4521,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4571,7 +4571,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4623,7 +4623,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-11-28T18:03:54.452830+00:00",
+      "consultado_em": "2026-11-29T02:55:59.099260+00:00",
       "a": {
         "atual": 1.74,
         "abertura": 1.67
@@ -4638,7 +4638,7 @@
         "menos": 1.86
       }
     },
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4690,7 +4690,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-11-28T18:03:54.452830+00:00",
+      "consultado_em": "2026-11-29T02:55:59.099260+00:00",
       "a": {
         "atual": 1.76,
         "abertura": 1.67
@@ -4701,41 +4701,23 @@
       },
       "total_rounds": {
         "linha": 1.5,
-        "mais": 1.43,
-        "menos": 2.75
+        "mais": 1.4,
+        "menos": 2.85
       }
     },
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401934437": {
     "evento_id": "600062900",
-    "evento": "UFC Fight Night: Bonfim vs. Brady",
-    "data_evento": "2027-01-23T23:00Z",
-    "lutador_a": "Gabriel Bonfim",
-    "lutador_b": "Sean Brady",
+    "evento": "UFC Fight Night: Brady vs. Bonfim",
+    "data_evento": "2027-01-23T22:00Z",
+    "lutador_a": "Sean Brady",
+    "lutador_b": "Gabriel Bonfim",
     "categoria": "Welterweight",
     "previsao": {
       "a": {
-        "vitoria": {
-          "prob": 0.531628,
-          "odd_justa": 1.88
-        },
-        "ko_tko": {
-          "prob": 0.227751,
-          "odd_justa": 4.39
-        },
-        "finalizacao": {
-          "prob": 0.124307,
-          "odd_justa": 8.04
-        },
-        "decisao": {
-          "prob": 0.179571,
-          "odd_justa": 5.57
-        }
-      },
-      "b": {
         "vitoria": {
           "prob": 0.468372,
           "odd_justa": 2.14
@@ -4752,10 +4734,28 @@
           "prob": 0.200601,
           "odd_justa": 4.99
         }
+      },
+      "b": {
+        "vitoria": {
+          "prob": 0.531628,
+          "odd_justa": 1.88
+        },
+        "ko_tko": {
+          "prob": 0.227751,
+          "odd_justa": 4.39
+        },
+        "finalizacao": {
+          "prob": 0.124307,
+          "odd_justa": 8.04
+        },
+        "decisao": {
+          "prob": 0.179571,
+          "odd_justa": 5.57
+        }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4805,7 +4805,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-11-28T18:03:54.452830+00:00",
+    "previsto_em": "2026-11-29T02:55:59.099260+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   }
