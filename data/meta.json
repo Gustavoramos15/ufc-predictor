@@ -1,6 +1,6 @@
 {
   "versao_dados": 1,
-  "gerado_em": "2026-11-29T18:37:36.171652+00:00",
+  "gerado_em": "2026-11-30T03:16:37.202494+00:00",
   "historico": {
     "fonte": "UFCStats.com via github.com/Greco1899/scrape_ufc_stats (GPL-3.0)",
     "atualizado_com_sucesso": true,
@@ -12,10 +12,10 @@
   "proximos_eventos": {
     "fonte": "ESPN (API pública não oficial)",
     "atualizado_com_sucesso": true,
-    "atualizado_em": "2026-11-29T18:37:36.171652+00:00",
+    "atualizado_em": "2026-11-30T03:16:37.202494+00:00",
     "total_eventos": 4,
-    "total_lutas": 37,
-    "lutas_com_dados_suficientes": 21
+    "total_lutas": 45,
+    "lutas_com_dados_suficientes": 23
   },
   "modelo": {
     "versao": "elo-logistica-v1",
@@ -27,14 +27,13 @@
       "log_loss": 0.6315902155201483,
       "brier": 0.2205426742208512
     },
-    "previsoes_registradas": 75,
+    "previsoes_registradas": 78,
     "aviso": "Probabilidades estimadas por modelo estatístico. Odds justas = 1 / probabilidade; não são cotações de casas de apostas e não garantem resultado."
   },
   "avisos": [
     "2 luta(s) do evento 'UFC - Road to UFC 4.6' sem data no arquivo de eventos foram ignoradas.",
     "14 luta(s) do evento 'UFC Fight Night: Lopes vs. Silva' sem data no arquivo de eventos foram ignoradas.",
     "11 luta(s) do evento 'UFC Fight Night: Grasso vs. Shevchenko 2' sem data no arquivo de eventos foram ignoradas.",
-    "21 luta(s) do histórico sem estatísticas de golpes; usadas só no cartel e no Elo.",
-    "ESPN: falha ao buscar cartel completo no MMA em 2 caso(s)."
+    "21 luta(s) do histórico sem estatísticas de golpes; usadas só no cartel e no Elo."
   ]
 }
