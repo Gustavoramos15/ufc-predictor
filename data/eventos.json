@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T03:07:44.969248+00:00",
+  "gerado_em": "2026-12-06T18:38:08.723697+00:00",
   "eventos": [
     {
       "id": "600062700",
@@ -194,7 +194,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.61,
               "abertura": 1.64
@@ -393,7 +393,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.74,
               "abertura": 1.58
@@ -592,7 +592,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.76,
               "abertura": 1.67
@@ -779,7 +779,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 2.3,
               "abertura": 2.8
@@ -916,7 +916,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 3.25,
               "abertura": 3.45
@@ -1092,7 +1092,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.45,
               "abertura": 1.52
@@ -1226,7 +1226,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.64,
               "abertura": 1.9
@@ -1413,7 +1413,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.48,
               "abertura": 1.67
@@ -1615,7 +1615,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.67,
               "abertura": 1.67
@@ -1726,7 +1726,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.9,
               "abertura": 2.2
@@ -2011,7 +2011,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.7,
               "abertura": 1.76
@@ -2331,7 +2331,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.32,
               "abertura": 1.44
@@ -2543,16 +2543,20 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
-              "atual": 1.7,
+              "atual": 1.67,
               "abertura": 1.55
             },
             "b": {
-              "atual": 2.2,
+              "atual": 2.24,
               "abertura": 2.5
             },
-            "total_rounds": null
+            "total_rounds": {
+              "linha": 2.5,
+              "mais": 2.1,
+              "menos": 1.71
+            }
           }
         },
         {
@@ -2741,7 +2745,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 2.8,
               "abertura": 2.14
@@ -2750,7 +2754,11 @@
               "atual": 1.45,
               "abertura": 1.74
             },
-            "total_rounds": null
+            "total_rounds": {
+              "linha": 1.5,
+              "mais": 1.95,
+              "menos": 1.8
+            }
           }
         },
         {
@@ -2939,23 +2947,27 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
-              "atual": 1.48,
+              "atual": 1.43,
               "abertura": 1.48
             },
             "b": {
-              "atual": 2.7,
+              "atual": 2.9,
               "abertura": 2.7
             },
-            "total_rounds": null
+            "total_rounds": {
+              "linha": 2.5,
+              "mais": 1.28,
+              "menos": 3.5
+            }
           }
         },
         {
           "id": "401938150",
           "numero": 4,
           "segmento": "principal",
-          "categoria": "Middleweight",
+          "categoria": "Light Heavyweight",
           "status": "STATUS_SCHEDULED",
           "vencedor": null,
           "lutador_a": {
@@ -3072,7 +3084,7 @@
         {
           "id": "401936138",
           "numero": 5,
-          "segmento": "principal",
+          "segmento": "preliminar",
           "categoria": "Bantamweight",
           "status": "STATUS_SCHEDULED",
           "vencedor": null,
@@ -3252,7 +3264,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 3.25,
               "abertura": 3.25
@@ -3261,12 +3273,16 @@
               "atual": 1.35,
               "abertura": 1.35
             },
-            "total_rounds": null
+            "total_rounds": {
+              "linha": 2.5,
+              "mais": 1.47,
+              "menos": 2.6
+            }
           }
         },
         {
           "id": "401937587",
-          "numero": 7,
+          "numero": 6,
           "segmento": "preliminar",
           "categoria": "Lightweight",
           "status": "STATUS_SCHEDULED",
@@ -3450,154 +3466,21 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
-              "atual": 2.95,
+              "atual": 2.9,
               "abertura": 2.85
             },
             "b": {
-              "atual": 1.42,
+              "atual": 1.43,
               "abertura": 1.44
             },
             "total_rounds": null
           }
         },
         {
-          "id": "401930356",
-          "numero": 8,
-          "segmento": "preliminar_antecipada",
-          "categoria": "Light Heavyweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
-          "lutador_a": {
-            "espn_id": "5307124",
-            "nome": "Quentin Pasley",
-            "cartel_espn": "4-0-0",
-            "pais": "USA",
-            "status_dados": "nao_encontrado",
-            "historico_ufc": null,
-            "estatisticas": null,
-            "carreira_mma": {
-              "cartel": "4-0-0",
-              "vitorias": 4,
-              "derrotas": 0,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 4,
-                "finalizacao": 0,
-                "decisao_ou_outro": 0
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 0,
-                "finalizacao": 0,
-                "decisao_ou_outro": 0
-              }
-            },
-            "medias_fora_ufc": {
-              "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
-              "eventos": [
-                "Dana White's Contender Series: Season 10, Week 5"
-              ],
-              "minutos_com_estatisticas": 4.7,
-              "golpes_sig_por_min": 5.979,
-              "precisao_golpes": 0.622,
-              "quedas_por_15min": 3.203,
-              "precisao_quedas": 1.0,
-              "knockdowns_por_15min": 0.0
-            }
-          },
-          "lutador_b": {
-            "espn_id": "5122234",
-            "nome": "Junior Tafa",
-            "cartel_espn": "7-6-0",
-            "pais": "Australia",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Junior Tafa",
-              "lutas": 9,
-              "vitorias": 3,
-              "derrotas": 6,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 3,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 2,
-                "FINALIZACAO": 3,
-                "DECISAO": 1,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2023-04-22",
-              "ultima_luta": "2026-06-06",
-              "ultimos_5": [
-                "D",
-                "V",
-                "D",
-                "D",
-                "V"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1437,
-              "minutos_com_estatisticas": 56.6,
-              "golpes_sig_por_min": 3.53,
-              "golpes_sig_sofridos_por_min": 2.701,
-              "precisao_golpes": 0.521,
-              "defesa_golpes": 0.525,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": null,
-              "defesa_quedas": 0.727,
-              "controle_por_15min_s": 12.974,
-              "tentativas_finalizacao_por_15min": 0.0,
-              "idade": 30.2,
-              "envergadura_cm": 190
-            },
-            "carreira_mma": {
-              "cartel": "7-6-0",
-              "vitorias": 7,
-              "derrotas": 6,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 7,
-                "finalizacao": 0,
-                "decisao_ou_outro": 0
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 2,
-                "finalizacao": 3,
-                "decisao_ou_outro": 1
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "avisos": [
-            "Quentin Pasley: sem histórico no UFCStats (provável estreia no UFC ou grafia diferente do nome)."
-          ],
-          "previsao_possivel": false,
-          "previsao": null,
-          "odds_casa": {
-            "casa": "DraftKings",
-            "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
-            "a": {
-              "atual": 1.28,
-              "abertura": 1.28
-            },
-            "b": {
-              "atual": 3.8,
-              "abertura": 3.8
-            },
-            "total_rounds": null
-          }
-        },
-        {
           "id": "401937588",
-          "numero": 8,
+          "numero": 7,
           "segmento": "preliminar",
           "categoria": "Bantamweight",
           "status": "STATUS_SCHEDULED",
@@ -3778,7 +3661,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 3.6,
               "abertura": 3.85
@@ -3791,8 +3674,141 @@
           }
         },
         {
+          "id": "401930356",
+          "numero": 8,
+          "segmento": "preliminar",
+          "categoria": "Light Heavyweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "5307124",
+            "nome": "Quentin Pasley",
+            "cartel_espn": "4-0-0",
+            "pais": "USA",
+            "status_dados": "nao_encontrado",
+            "historico_ufc": null,
+            "estatisticas": null,
+            "carreira_mma": {
+              "cartel": "4-0-0",
+              "vitorias": 4,
+              "derrotas": 0,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 4,
+                "finalizacao": 0,
+                "decisao_ou_outro": 0
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 0,
+                "finalizacao": 0,
+                "decisao_ou_outro": 0
+              }
+            },
+            "medias_fora_ufc": {
+              "fonte": "ESPN (lutas transmitidas com estatísticas)",
+              "lutas_com_estatisticas": 1,
+              "eventos": [
+                "Dana White's Contender Series: Season 10, Week 5"
+              ],
+              "minutos_com_estatisticas": 4.7,
+              "golpes_sig_por_min": 5.979,
+              "precisao_golpes": 0.622,
+              "quedas_por_15min": 3.203,
+              "precisao_quedas": 1.0,
+              "knockdowns_por_15min": 0.0
+            }
+          },
+          "lutador_b": {
+            "espn_id": "5122234",
+            "nome": "Junior Tafa",
+            "cartel_espn": "7-6-0",
+            "pais": "Australia",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Junior Tafa",
+              "lutas": 9,
+              "vitorias": 3,
+              "derrotas": 6,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 3,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 2,
+                "FINALIZACAO": 3,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2023-04-22",
+              "ultima_luta": "2026-06-06",
+              "ultimos_5": [
+                "D",
+                "V",
+                "D",
+                "D",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1437,
+              "minutos_com_estatisticas": 56.6,
+              "golpes_sig_por_min": 3.53,
+              "golpes_sig_sofridos_por_min": 2.701,
+              "precisao_golpes": 0.521,
+              "defesa_golpes": 0.525,
+              "quedas_por_15min": 0.0,
+              "precisao_quedas": null,
+              "defesa_quedas": 0.727,
+              "controle_por_15min_s": 12.974,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": 30.2,
+              "envergadura_cm": 190
+            },
+            "carreira_mma": {
+              "cartel": "7-6-0",
+              "vitorias": 7,
+              "derrotas": 6,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 7,
+                "finalizacao": 0,
+                "decisao_ou_outro": 0
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 2,
+                "finalizacao": 3,
+                "decisao_ou_outro": 1
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "avisos": [
+            "Quentin Pasley: sem histórico no UFCStats (provável estreia no UFC ou grafia diferente do nome)."
+          ],
+          "previsao_possivel": false,
+          "previsao": null,
+          "odds_casa": {
+            "casa": "DraftKings",
+            "fonte": "ESPN (API não oficial)",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
+            "a": {
+              "atual": 1.28,
+              "abertura": 1.28
+            },
+            "b": {
+              "atual": 3.75,
+              "abertura": 3.8
+            },
+            "total_rounds": null
+          }
+        },
+        {
           "id": "401936998",
-          "numero": 10,
+          "numero": 9,
           "segmento": "preliminar_antecipada",
           "categoria": "W Bantamweight",
           "status": "STATUS_SCHEDULED",
@@ -3973,7 +3989,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 2.3,
               "abertura": 2.2
@@ -3987,7 +4003,7 @@
         },
         {
           "id": "401936140",
-          "numero": 11,
+          "numero": 10,
           "segmento": "preliminar_antecipada",
           "categoria": "Flyweight",
           "status": "STATUS_SCHEDULED",
@@ -6556,7 +6572,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.64,
               "abertura": 1.64
@@ -8234,7 +8250,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.74,
               "abertura": 1.86
@@ -8432,7 +8448,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "consultado_em": "2026-12-06T18:38:08.723697+00:00",
             "a": {
               "atual": 1.55,
               "abertura": 1.57
