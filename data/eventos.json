@@ -1,24 +1,24 @@
 {
-  "gerado_em": "2026-12-05T18:43:34.212997+00:00",
+  "gerado_em": "2026-12-06T03:07:44.969248+00:00",
   "eventos": [
     {
       "id": "600062700",
       "nome": "UFC Fight Night: Adesanya vs Kopylov",
       "data": "2026-12-05T15:00Z",
       "fim_estimado": "2026-12-05T22:00:00+00:00",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINAL",
       "lutas": [
         {
           "id": "401938020",
           "numero": 1,
           "segmento": "principal",
           "categoria": "Middleweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
+          "status": "STATUS_FINAL",
+          "vencedor": "b",
           "lutador_a": {
             "espn_id": "4285679",
             "nome": "Israel Adesanya",
-            "cartel_espn": "24-6-0",
+            "cartel_espn": "24-7-0",
             "pais": "Nigeria",
             "status_dados": "ok",
             "historico_ufc": {
@@ -66,9 +66,9 @@
               "envergadura_cm": 203
             },
             "carreira_mma": {
-              "cartel": "24-6-0",
+              "cartel": "24-7-0",
               "vitorias": 24,
-              "derrotas": 6,
+              "derrotas": 7,
               "empates": 0,
               "vitorias_por_metodo": {
                 "ko_tko": 16,
@@ -78,7 +78,7 @@
               "derrotas_por_metodo": {
                 "ko_tko": 3,
                 "finalizacao": 1,
-                "decisao_ou_outro": 2
+                "decisao_ou_outro": 3
               }
             },
             "medias_fora_ufc": null
@@ -86,7 +86,7 @@
           "lutador_b": {
             "espn_id": "4300149",
             "nome": "Roman Kopylov",
-            "cartel_espn": "16-5-0",
+            "cartel_espn": "17-5-0",
             "pais": "Russia",
             "status_dados": "ok",
             "historico_ufc": {
@@ -134,14 +134,14 @@
               "envergadura_cm": 190
             },
             "carreira_mma": {
-              "cartel": "16-5-0",
-              "vitorias": 16,
+              "cartel": "17-5-0",
+              "vitorias": 17,
               "derrotas": 5,
               "empates": 0,
               "vitorias_por_metodo": {
                 "ko_tko": 13,
                 "finalizacao": 0,
-                "decisao_ou_outro": 3
+                "decisao_ou_outro": 4
               },
               "derrotas_por_metodo": {
                 "ko_tko": 0,
@@ -194,13 +194,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
-              "atual": 1.64,
+              "atual": 1.61,
               "abertura": 1.64
             },
             "b": {
-              "atual": 2.3,
+              "atual": 2.36,
               "abertura": 2.3
             },
             "total_rounds": {
@@ -215,12 +215,12 @@
           "numero": 2,
           "segmento": "principal",
           "categoria": "Welterweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
+          "status": "STATUS_FINAL",
+          "vencedor": "a",
           "lutador_a": {
             "espn_id": "4738092",
             "nome": "Ian Machado Garry",
-            "cartel_espn": "17-2-0",
+            "cartel_espn": "18-2-0",
             "pais": "Ireland",
             "status_dados": "ok",
             "historico_ufc": {
@@ -268,12 +268,12 @@
               "envergadura_cm": 188
             },
             "carreira_mma": {
-              "cartel": "17-2-0",
-              "vitorias": 17,
+              "cartel": "18-2-0",
+              "vitorias": 18,
               "derrotas": 2,
               "empates": 0,
               "vitorias_por_metodo": {
-                "ko_tko": 7,
+                "ko_tko": 8,
                 "finalizacao": 1,
                 "decisao_ou_outro": 9
               },
@@ -288,7 +288,7 @@
           "lutador_b": {
             "espn_id": "4275020",
             "nome": "Yaroslav Amosov",
-            "cartel_espn": "30-1-0",
+            "cartel_espn": "30-2-0",
             "pais": "Ukraine",
             "status_dados": "ok",
             "historico_ufc": {
@@ -333,9 +333,9 @@
               "envergadura_cm": null
             },
             "carreira_mma": {
-              "cartel": "30-1-0",
+              "cartel": "30-2-0",
               "vitorias": 30,
-              "derrotas": 1,
+              "derrotas": 2,
               "empates": 0,
               "vitorias_por_metodo": {
                 "ko_tko": 9,
@@ -343,7 +343,7 @@
                 "decisao_ou_outro": 8
               },
               "derrotas_por_metodo": {
-                "ko_tko": 1,
+                "ko_tko": 2,
                 "finalizacao": 0,
                 "decisao_ou_outro": 0
               }
@@ -393,7 +393,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.74,
               "abertura": 1.58
@@ -414,12 +414,12 @@
           "numero": 3,
           "segmento": "principal",
           "categoria": "Featherweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
+          "status": "STATUS_FINAL",
+          "vencedor": "a",
           "lutador_a": {
             "espn_id": "5146696",
             "nome": "Luke Riley",
-            "cartel_espn": "14-0-0",
+            "cartel_espn": "15-0-0",
             "pais": "England",
             "status_dados": "ok",
             "historico_ufc": {
@@ -465,14 +465,14 @@
               "envergadura_cm": null
             },
             "carreira_mma": {
-              "cartel": "14-0-0",
-              "vitorias": 14,
+              "cartel": "15-0-0",
+              "vitorias": 15,
               "derrotas": 0,
               "empates": 0,
               "vitorias_por_metodo": {
                 "ko_tko": 10,
                 "finalizacao": 0,
-                "decisao_ou_outro": 4
+                "decisao_ou_outro": 5
               },
               "derrotas_por_metodo": {
                 "ko_tko": 0,
@@ -485,7 +485,7 @@
           "lutador_b": {
             "espn_id": "5109762",
             "nome": "Gabriel Santos",
-            "cartel_espn": "12-2-0",
+            "cartel_espn": "12-3-0",
             "pais": "Brazil",
             "status_dados": "ok",
             "historico_ufc": {
@@ -532,9 +532,9 @@
               "envergadura_cm": 178
             },
             "carreira_mma": {
-              "cartel": "12-2-0",
+              "cartel": "12-3-0",
               "vitorias": 12,
-              "derrotas": 2,
+              "derrotas": 3,
               "empates": 0,
               "vitorias_por_metodo": {
                 "ko_tko": 3,
@@ -544,7 +544,7 @@
               "derrotas_por_metodo": {
                 "ko_tko": 1,
                 "finalizacao": 0,
-                "decisao_ou_outro": 1
+                "decisao_ou_outro": 2
               }
             },
             "medias_fora_ufc": null
@@ -592,19 +592,19 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
-              "atual": 1.81,
+              "atual": 1.76,
               "abertura": 1.67
             },
             "b": {
-              "atual": 2.02,
+              "atual": 2.1,
               "abertura": 2.24
             },
             "total_rounds": {
               "linha": 2.5,
-              "mais": 1.9,
-              "menos": 1.83
+              "mais": 1.76,
+              "menos": 2.0
             }
           }
         },
@@ -613,12 +613,12 @@
           "numero": 4,
           "segmento": "principal",
           "categoria": "Welterweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
+          "status": "STATUS_FINAL",
+          "vencedor": "a",
           "lutador_a": {
             "espn_id": "4867651",
             "nome": "Levan Chokheli",
-            "cartel_espn": "15-3-0",
+            "cartel_espn": "16-3-0",
             "pais": "Georgia",
             "status_dados": "insuficiente",
             "historico_ufc": {
@@ -662,14 +662,14 @@
               "envergadura_cm": 183
             },
             "carreira_mma": {
-              "cartel": "15-3-0",
-              "vitorias": 15,
+              "cartel": "16-3-0",
+              "vitorias": 16,
               "derrotas": 3,
               "empates": 0,
               "vitorias_por_metodo": {
                 "ko_tko": 12,
                 "finalizacao": 0,
-                "decisao_ou_outro": 3
+                "decisao_ou_outro": 4
               },
               "derrotas_por_metodo": {
                 "ko_tko": 1,
@@ -679,22 +679,23 @@
             },
             "medias_fora_ufc": {
               "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
+              "lutas_com_estatisticas": 2,
               "eventos": [
+                "UFC Fight Night: Adesanya vs Kopylov",
                 "UFC Fight Night: Kape vs. Horiguchi 2"
               ],
-              "minutos_com_estatisticas": 0.4,
-              "golpes_sig_por_min": 15.652,
-              "precisao_golpes": 0.545,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": null,
-              "knockdowns_por_15min": 39.13
+              "minutos_com_estatisticas": 15.4,
+              "golpes_sig_por_min": 4.55,
+              "precisao_golpes": 0.511,
+              "quedas_por_15min": 2.925,
+              "precisao_quedas": 1.0,
+              "knockdowns_por_15min": 1.95
             }
           },
           "lutador_b": {
             "espn_id": "5212748",
             "nome": "Islam Dulatov",
-            "cartel_espn": "12-1-0",
+            "cartel_espn": "12-2-0",
             "pais": "Germany",
             "status_dados": "insuficiente",
             "historico_ufc": {
@@ -738,9 +739,9 @@
               "envergadura_cm": 190
             },
             "carreira_mma": {
-              "cartel": "12-1-0",
+              "cartel": "12-2-0",
               "vitorias": 12,
-              "derrotas": 1,
+              "derrotas": 2,
               "empates": 0,
               "vitorias_por_metodo": {
                 "ko_tko": 8,
@@ -750,22 +751,23 @@
               "derrotas_por_metodo": {
                 "ko_tko": 0,
                 "finalizacao": 0,
-                "decisao_ou_outro": 1
+                "decisao_ou_outro": 2
               }
             },
             "medias_fora_ufc": {
               "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 2,
+              "lutas_com_estatisticas": 3,
               "eventos": [
+                "UFC Fight Night: Adesanya vs Kopylov",
                 "UFC 318: Holloway vs. Poirier 3",
                 "Dana White's Contender Series: Season 8, Week 9"
               ],
-              "minutos_com_estatisticas": 6.8,
-              "golpes_sig_por_min": 8.78,
-              "precisao_golpes": 0.545,
-              "quedas_por_15min": 2.195,
+              "minutos_com_estatisticas": 21.8,
+              "golpes_sig_por_min": 4.58,
+              "precisao_golpes": 0.465,
+              "quedas_por_15min": 0.687,
               "precisao_quedas": 1.0,
-              "knockdowns_por_15min": 4.39
+              "knockdowns_por_15min": 1.374
             }
           },
           "avisos": [
@@ -777,19 +779,19 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
-              "atual": 2.36,
+              "atual": 2.3,
               "abertura": 2.8
             },
             "b": {
-              "atual": 1.61,
+              "atual": 1.64,
               "abertura": 1.45
             },
             "total_rounds": {
               "linha": 1.5,
-              "mais": 2.3,
-              "menos": 1.6
+              "mais": 2.24,
+              "menos": 1.62
             }
           }
         },
@@ -798,12 +800,12 @@
           "numero": 5,
           "segmento": "principal",
           "categoria": "Lightweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
+          "status": "STATUS_FINAL",
+          "vencedor": "a",
           "lutador_a": {
             "espn_id": "4914573",
             "nome": "Mairon Santos",
-            "cartel_espn": "18-1-0",
+            "cartel_espn": "19-1-0",
             "pais": "Brazil",
             "status_dados": "ok",
             "historico_ufc": {
@@ -850,12 +852,12 @@
               "envergadura_cm": 183
             },
             "carreira_mma": {
-              "cartel": "18-1-0",
-              "vitorias": 18,
+              "cartel": "19-1-0",
+              "vitorias": 19,
               "derrotas": 1,
               "empates": 0,
               "vitorias_por_metodo": {
-                "ko_tko": 9,
+                "ko_tko": 10,
                 "finalizacao": 0,
                 "decisao_ou_outro": 9
               },
@@ -870,15 +872,15 @@
           "lutador_b": {
             "espn_id": "5210077",
             "nome": "Akbar Abdullaev",
-            "cartel_espn": "14-0-0",
+            "cartel_espn": "14-1-0",
             "pais": "Kyrgyzstan",
             "status_dados": "nao_encontrado",
             "historico_ufc": null,
             "estatisticas": null,
             "carreira_mma": {
-              "cartel": "14-0-0",
+              "cartel": "14-1-0",
               "vitorias": 14,
-              "derrotas": 0,
+              "derrotas": 1,
               "empates": 0,
               "vitorias_por_metodo": {
                 "ko_tko": 13,
@@ -886,23 +888,24 @@
                 "decisao_ou_outro": 0
               },
               "derrotas_por_metodo": {
-                "ko_tko": 0,
+                "ko_tko": 1,
                 "finalizacao": 0,
                 "decisao_ou_outro": 0
               }
             },
             "medias_fora_ufc": {
               "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
+              "lutas_com_estatisticas": 2,
               "eventos": [
+                "UFC Fight Night: Adesanya vs Kopylov",
                 "Dana White's Contender Series: Season 10, Week 6"
               ],
-              "minutos_com_estatisticas": 0.3,
-              "golpes_sig_por_min": 9.474,
-              "precisao_golpes": 1.0,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": null,
-              "knockdowns_por_15min": 47.368
+              "minutos_com_estatisticas": 6.0,
+              "golpes_sig_por_min": 7.603,
+              "precisao_golpes": 0.605,
+              "quedas_por_15min": 2.479,
+              "precisao_quedas": 0.5,
+              "knockdowns_por_15min": 2.479
             }
           },
           "avisos": [
@@ -913,7 +916,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 3.25,
               "abertura": 3.45
@@ -934,12 +937,12 @@
           "numero": 6,
           "segmento": "principal",
           "categoria": "Light Heavyweight",
-          "status": "STATUS_IN_PROGRESS_2",
-          "vencedor": null,
+          "status": "STATUS_FINAL",
+          "vencedor": "a",
           "lutador_a": {
             "espn_id": "5360467",
             "nome": "Magomed Tuchalov",
-            "cartel_espn": "7-0-0",
+            "cartel_espn": "8-0-0",
             "pais": "Russia",
             "status_dados": "insuficiente",
             "historico_ufc": {
@@ -983,14 +986,14 @@
               "envergadura_cm": null
             },
             "carreira_mma": {
-              "cartel": "7-0-0",
-              "vitorias": 7,
+              "cartel": "8-0-0",
+              "vitorias": 8,
               "derrotas": 0,
               "empates": 0,
               "vitorias_por_metodo": {
                 "ko_tko": 5,
                 "finalizacao": 1,
-                "decisao_ou_outro": 1
+                "decisao_ou_outro": 2
               },
               "derrotas_por_metodo": {
                 "ko_tko": 0,
@@ -1000,22 +1003,23 @@
             },
             "medias_fora_ufc": {
               "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
+              "lutas_com_estatisticas": 2,
               "eventos": [
+                "UFC Fight Night: Adesanya vs Kopylov",
                 "UFC Fight Night: Ankalaev vs. Guskov"
               ],
-              "minutos_com_estatisticas": 15.0,
-              "golpes_sig_por_min": 2.333,
-              "precisao_golpes": 0.438,
-              "quedas_por_15min": 8.0,
-              "precisao_quedas": 0.571,
+              "minutos_com_estatisticas": 30.0,
+              "golpes_sig_por_min": 2.3,
+              "precisao_golpes": 0.445,
+              "quedas_por_15min": 5.5,
+              "precisao_quedas": 0.55,
               "knockdowns_por_15min": 0.0
             }
           },
           "lutador_b": {
             "espn_id": "3994033",
             "nome": "Ion Cutelaba",
-            "cartel_espn": "20-12-1",
+            "cartel_espn": "20-13-1",
             "pais": "Moldova",
             "status_dados": "ok",
             "historico_ufc": {
@@ -1063,9 +1067,9 @@
               "envergadura_cm": 190
             },
             "carreira_mma": {
-              "cartel": "20-12-1",
+              "cartel": "20-13-1",
               "vitorias": 20,
-              "derrotas": 12,
+              "derrotas": 13,
               "empates": 1,
               "vitorias_por_metodo": {
                 "ko_tko": 13,
@@ -1075,7 +1079,7 @@
               "derrotas_por_metodo": {
                 "ko_tko": 4,
                 "finalizacao": 4,
-                "decisao_ou_outro": 4
+                "decisao_ou_outro": 5
               }
             },
             "medias_fora_ufc": null
@@ -1088,7 +1092,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.45,
               "abertura": 1.52
@@ -1207,8 +1211,8 @@
                 "UFC Fight Night: Adesanya vs Kopylov"
               ],
               "minutos_com_estatisticas": 9.1,
-              "golpes_sig_por_min": 2.652,
-              "precisao_golpes": 0.462,
+              "golpes_sig_por_min": 2.431,
+              "precisao_golpes": 0.537,
               "quedas_por_15min": 0.0,
               "precisao_quedas": null,
               "knockdowns_por_15min": 0.0
@@ -1222,7 +1226,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.64,
               "abertura": 1.9
@@ -1315,8 +1319,8 @@
                 "UFC Fight Night: Ankalaev vs. Guskov"
               ],
               "minutos_com_estatisticas": 28.1,
-              "golpes_sig_por_min": 5.94,
-              "precisao_golpes": 0.623,
+              "golpes_sig_por_min": 5.619,
+              "precisao_golpes": 0.56,
               "quedas_por_15min": 3.734,
               "precisao_quedas": 0.467,
               "knockdowns_por_15min": 0.533
@@ -1393,8 +1397,8 @@
                 "Dana White's Contender Series: Season 9, Week 6"
               ],
               "minutos_com_estatisticas": 45.0,
-              "golpes_sig_por_min": 4.644,
-              "precisao_golpes": 0.417,
+              "golpes_sig_por_min": 4.467,
+              "precisao_golpes": 0.421,
               "quedas_por_15min": 1.333,
               "precisao_quedas": 0.364,
               "knockdowns_por_15min": 0.0
@@ -1409,7 +1413,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.48,
               "abertura": 1.67
@@ -1611,7 +1615,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.67,
               "abertura": 1.67
@@ -1722,7 +1726,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.9,
               "abertura": 2.2
@@ -1771,8 +1775,9 @@
             },
             "medias_fora_ufc": {
               "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 17,
+              "lutas_com_estatisticas": 18,
               "eventos": [
+                "UFC Fight Night: Adesanya vs Kopylov",
                 "UFC Fight Night: Muhammad vs. Bonfim",
                 "UFC Fight Night: Emmett vs. Vallejos",
                 "UFC Fight Night: de Ridder vs. Allen",
@@ -1791,12 +1796,12 @@
                 "CF: Corumbatai Fight",
                 "AFU: Arena Fight Uberlandia 4"
               ],
-              "minutos_com_estatisticas": 186.7,
-              "golpes_sig_por_min": 2.62,
-              "precisao_golpes": 0.514,
-              "quedas_por_15min": 1.286,
-              "precisao_quedas": 0.242,
-              "knockdowns_por_15min": 0.563
+              "minutos_com_estatisticas": 190.0,
+              "golpes_sig_por_min": 2.6,
+              "precisao_golpes": 0.512,
+              "quedas_por_15min": 1.342,
+              "precisao_quedas": 0.254,
+              "knockdowns_por_15min": 0.553
             }
           },
           "lutador_b": {
@@ -1945,15 +1950,16 @@
             },
             "medias_fora_ufc": {
               "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
+              "lutas_com_estatisticas": 2,
               "eventos": [
+                "UFC Fight Night: Adesanya vs Kopylov",
                 "UFC Fight Night: Hooker vs. Parnasse"
               ],
-              "minutos_com_estatisticas": 15.0,
-              "golpes_sig_por_min": 3.333,
-              "precisao_golpes": 0.476,
-              "quedas_por_15min": 4.0,
-              "precisao_quedas": 0.211,
+              "minutos_com_estatisticas": 30.0,
+              "golpes_sig_por_min": 2.8,
+              "precisao_golpes": 0.459,
+              "quedas_por_15min": 6.0,
+              "precisao_quedas": 0.273,
               "knockdowns_por_15min": 0.0
             }
           },
@@ -1983,16 +1989,17 @@
             },
             "medias_fora_ufc": {
               "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
+              "lutas_com_estatisticas": 2,
               "eventos": [
+                "UFC Fight Night: Adesanya vs Kopylov",
                 "UFC Fight Night: Rosas Jr. vs. Barcelos"
               ],
-              "minutos_com_estatisticas": 2.3,
-              "golpes_sig_por_min": 2.59,
-              "precisao_golpes": 0.462,
+              "minutos_com_estatisticas": 17.3,
+              "golpes_sig_por_min": 2.714,
+              "precisao_golpes": 0.412,
               "quedas_por_15min": 0.0,
-              "precisao_quedas": null,
-              "knockdowns_por_15min": 0.0
+              "precisao_quedas": 0.0,
+              "knockdowns_por_15min": 0.866
             }
           },
           "avisos": [
@@ -2004,7 +2011,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.7,
               "abertura": 1.76
@@ -2235,7 +2242,19 @@
                 "decisao_ou_outro": 1
               }
             },
-            "medias_fora_ufc": null
+            "medias_fora_ufc": {
+              "fonte": "ESPN (lutas transmitidas com estatísticas)",
+              "lutas_com_estatisticas": 1,
+              "eventos": [
+                "UFC Fight Night: Adesanya vs Kopylov"
+              ],
+              "minutos_com_estatisticas": 15.0,
+              "golpes_sig_por_min": 5.533,
+              "precisao_golpes": 0.58,
+              "quedas_por_15min": 3.0,
+              "precisao_quedas": 0.429,
+              "knockdowns_por_15min": 0.0
+            }
           },
           "lutador_b": {
             "espn_id": "4341572",
@@ -2312,7 +2331,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.32,
               "abertura": 1.44
@@ -2524,7 +2543,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.7,
               "abertura": 1.55
@@ -2722,7 +2741,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 2.8,
               "abertura": 2.14
@@ -2920,13 +2939,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
-              "atual": 1.45,
+              "atual": 1.48,
               "abertura": 1.48
             },
             "b": {
-              "atual": 2.8,
+              "atual": 2.7,
               "abertura": 2.7
             },
             "total_rounds": null
@@ -3233,7 +3252,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 3.25,
               "abertura": 3.25
@@ -3247,7 +3266,7 @@
         },
         {
           "id": "401937587",
-          "numero": 6,
+          "numero": 7,
           "segmento": "preliminar",
           "categoria": "Lightweight",
           "status": "STATUS_SCHEDULED",
@@ -3428,11 +3447,157 @@
               }
             }
           },
-          "odds_casa": null
+          "odds_casa": {
+            "casa": "DraftKings",
+            "fonte": "ESPN (API não oficial)",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "a": {
+              "atual": 2.95,
+              "abertura": 2.85
+            },
+            "b": {
+              "atual": 1.42,
+              "abertura": 1.44
+            },
+            "total_rounds": null
+          }
+        },
+        {
+          "id": "401930356",
+          "numero": 8,
+          "segmento": "preliminar_antecipada",
+          "categoria": "Light Heavyweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "5307124",
+            "nome": "Quentin Pasley",
+            "cartel_espn": "4-0-0",
+            "pais": "USA",
+            "status_dados": "nao_encontrado",
+            "historico_ufc": null,
+            "estatisticas": null,
+            "carreira_mma": {
+              "cartel": "4-0-0",
+              "vitorias": 4,
+              "derrotas": 0,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 4,
+                "finalizacao": 0,
+                "decisao_ou_outro": 0
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 0,
+                "finalizacao": 0,
+                "decisao_ou_outro": 0
+              }
+            },
+            "medias_fora_ufc": {
+              "fonte": "ESPN (lutas transmitidas com estatísticas)",
+              "lutas_com_estatisticas": 1,
+              "eventos": [
+                "Dana White's Contender Series: Season 10, Week 5"
+              ],
+              "minutos_com_estatisticas": 4.7,
+              "golpes_sig_por_min": 5.979,
+              "precisao_golpes": 0.622,
+              "quedas_por_15min": 3.203,
+              "precisao_quedas": 1.0,
+              "knockdowns_por_15min": 0.0
+            }
+          },
+          "lutador_b": {
+            "espn_id": "5122234",
+            "nome": "Junior Tafa",
+            "cartel_espn": "7-6-0",
+            "pais": "Australia",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Junior Tafa",
+              "lutas": 9,
+              "vitorias": 3,
+              "derrotas": 6,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 3,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 2,
+                "FINALIZACAO": 3,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2023-04-22",
+              "ultima_luta": "2026-06-06",
+              "ultimos_5": [
+                "D",
+                "V",
+                "D",
+                "D",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1437,
+              "minutos_com_estatisticas": 56.6,
+              "golpes_sig_por_min": 3.53,
+              "golpes_sig_sofridos_por_min": 2.701,
+              "precisao_golpes": 0.521,
+              "defesa_golpes": 0.525,
+              "quedas_por_15min": 0.0,
+              "precisao_quedas": null,
+              "defesa_quedas": 0.727,
+              "controle_por_15min_s": 12.974,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": 30.2,
+              "envergadura_cm": 190
+            },
+            "carreira_mma": {
+              "cartel": "7-6-0",
+              "vitorias": 7,
+              "derrotas": 6,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 7,
+                "finalizacao": 0,
+                "decisao_ou_outro": 0
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 2,
+                "finalizacao": 3,
+                "decisao_ou_outro": 1
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "avisos": [
+            "Quentin Pasley: sem histórico no UFCStats (provável estreia no UFC ou grafia diferente do nome)."
+          ],
+          "previsao_possivel": false,
+          "previsao": null,
+          "odds_casa": {
+            "casa": "DraftKings",
+            "fonte": "ESPN (API não oficial)",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "a": {
+              "atual": 1.28,
+              "abertura": 1.28
+            },
+            "b": {
+              "atual": 3.8,
+              "abertura": 3.8
+            },
+            "total_rounds": null
+          }
         },
         {
           "id": "401937588",
-          "numero": 7,
+          "numero": 8,
           "segmento": "preliminar",
           "categoria": "Bantamweight",
           "status": "STATUS_SCHEDULED",
@@ -3610,131 +3775,24 @@
               }
             }
           },
-          "odds_casa": null
-        },
-        {
-          "id": "401930356",
-          "numero": 8,
-          "segmento": "preliminar",
-          "categoria": "Light Heavyweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
-          "lutador_a": {
-            "espn_id": "5307124",
-            "nome": "Quentin Pasley",
-            "cartel_espn": "4-0-0",
-            "pais": "USA",
-            "status_dados": "nao_encontrado",
-            "historico_ufc": null,
-            "estatisticas": null,
-            "carreira_mma": {
-              "cartel": "4-0-0",
-              "vitorias": 4,
-              "derrotas": 0,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 4,
-                "finalizacao": 0,
-                "decisao_ou_outro": 0
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 0,
-                "finalizacao": 0,
-                "decisao_ou_outro": 0
-              }
+          "odds_casa": {
+            "casa": "DraftKings",
+            "fonte": "ESPN (API não oficial)",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "a": {
+              "atual": 3.6,
+              "abertura": 3.85
             },
-            "medias_fora_ufc": {
-              "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
-              "eventos": [
-                "Dana White's Contender Series: Season 10, Week 5"
-              ],
-              "minutos_com_estatisticas": 4.7,
-              "golpes_sig_por_min": 5.979,
-              "precisao_golpes": 0.622,
-              "quedas_por_15min": 3.203,
-              "precisao_quedas": 1.0,
-              "knockdowns_por_15min": 0.0
-            }
-          },
-          "lutador_b": {
-            "espn_id": "5122234",
-            "nome": "Junior Tafa",
-            "cartel_espn": "7-6-0",
-            "pais": "Australia",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Junior Tafa",
-              "lutas": 9,
-              "vitorias": 3,
-              "derrotas": 6,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 3,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 2,
-                "FINALIZACAO": 3,
-                "DECISAO": 1,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2023-04-22",
-              "ultima_luta": "2026-06-06",
-              "ultimos_5": [
-                "D",
-                "V",
-                "D",
-                "D",
-                "V"
-              ]
+            "b": {
+              "atual": 1.3,
+              "abertura": 1.27
             },
-            "estatisticas": {
-              "elo": 1437,
-              "minutos_com_estatisticas": 56.6,
-              "golpes_sig_por_min": 3.53,
-              "golpes_sig_sofridos_por_min": 2.701,
-              "precisao_golpes": 0.521,
-              "defesa_golpes": 0.525,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": null,
-              "defesa_quedas": 0.727,
-              "controle_por_15min_s": 12.974,
-              "tentativas_finalizacao_por_15min": 0.0,
-              "idade": 30.2,
-              "envergadura_cm": 190
-            },
-            "carreira_mma": {
-              "cartel": "7-6-0",
-              "vitorias": 7,
-              "derrotas": 6,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 7,
-                "finalizacao": 0,
-                "decisao_ou_outro": 0
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 2,
-                "finalizacao": 3,
-                "decisao_ou_outro": 1
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "avisos": [
-            "Quentin Pasley: sem histórico no UFCStats (provável estreia no UFC ou grafia diferente do nome)."
-          ],
-          "previsao_possivel": false,
-          "previsao": null,
-          "odds_casa": null
+            "total_rounds": null
+          }
         },
         {
           "id": "401936998",
-          "numero": 9,
+          "numero": 10,
           "segmento": "preliminar_antecipada",
           "categoria": "W Bantamweight",
           "status": "STATUS_SCHEDULED",
@@ -3912,11 +3970,24 @@
               }
             }
           },
-          "odds_casa": null
+          "odds_casa": {
+            "casa": "DraftKings",
+            "fonte": "ESPN (API não oficial)",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
+            "a": {
+              "atual": 2.3,
+              "abertura": 2.2
+            },
+            "b": {
+              "atual": 1.64,
+              "abertura": 1.7
+            },
+            "total_rounds": null
+          }
         },
         {
           "id": "401936140",
-          "numero": 10,
+          "numero": 11,
           "segmento": "preliminar_antecipada",
           "categoria": "Flyweight",
           "status": "STATUS_SCHEDULED",
@@ -6485,7 +6556,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.64,
               "abertura": 1.64
@@ -8163,9 +8234,9 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
-              "atual": 1.8,
+              "atual": 1.74,
               "abertura": 1.86
             },
             "b": {
@@ -8361,7 +8432,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-05T18:43:34.212997+00:00",
+            "consultado_em": "2026-12-06T03:07:44.969248+00:00",
             "a": {
               "atual": 1.55,
               "abertura": 1.57
