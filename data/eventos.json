@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T03:14:01.215747+00:00",
+  "gerado_em": "2026-12-07T23:43:08.169565+00:00",
   "eventos": [
     {
       "id": "600061401",
@@ -194,13 +194,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
-              "atual": 1.67,
+              "atual": 1.7,
               "abertura": 1.55
             },
             "b": {
-              "atual": 2.24,
+              "atual": 2.2,
               "abertura": 2.5
             },
             "total_rounds": {
@@ -396,7 +396,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
               "atual": 2.8,
               "abertura": 2.14
@@ -407,8 +407,8 @@
             },
             "total_rounds": {
               "linha": 1.5,
-              "mais": 1.95,
-              "menos": 1.86
+              "mais": 1.9,
+              "menos": 1.83
             }
           }
         },
@@ -598,7 +598,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
               "atual": 1.42,
               "abertura": 1.48
@@ -609,8 +609,8 @@
             },
             "total_rounds": {
               "linha": 2.5,
-              "mais": 1.28,
-              "menos": 3.5
+              "mais": 1.25,
+              "menos": 3.8
             }
           }
         },
@@ -696,17 +696,17 @@
             "historico_ufc": null,
             "estatisticas": null,
             "carreira_mma": {
-              "cartel": "7-1-0",
-              "vitorias": 7,
-              "derrotas": 1,
+              "cartel": "9-2-0",
+              "vitorias": 9,
+              "derrotas": 2,
               "empates": 0,
               "vitorias_por_metodo": {
-                "ko_tko": 5,
+                "ko_tko": 7,
                 "finalizacao": 0,
                 "decisao_ou_outro": 2
               },
               "derrotas_por_metodo": {
-                "ko_tko": 0,
+                "ko_tko": 1,
                 "finalizacao": 0,
                 "decisao_ou_outro": 1
               }
@@ -730,11 +730,28 @@
           ],
           "previsao_possivel": false,
           "previsao": null,
-          "odds_casa": null
+          "odds_casa": {
+            "casa": "DraftKings",
+            "fonte": "ESPN (API não oficial)",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
+            "a": {
+              "atual": 1.12,
+              "abertura": 1.12
+            },
+            "b": {
+              "atual": 6.5,
+              "abertura": 6.5
+            },
+            "total_rounds": {
+              "linha": 1.5,
+              "mais": 3.3,
+              "menos": 1.31
+            }
+          }
         },
         {
           "id": "401936138",
-          "numero": 5,
+          "numero": 6,
           "segmento": "preliminar",
           "categoria": "Bantamweight",
           "status": "STATUS_SCHEDULED",
@@ -915,13 +932,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
-              "atual": 3.25,
+              "atual": 3.2,
               "abertura": 3.25
             },
             "b": {
-              "atual": 1.35,
+              "atual": 1.37,
               "abertura": 1.35
             },
             "total_rounds": {
@@ -933,7 +950,7 @@
         },
         {
           "id": "401937587",
-          "numero": 6,
+          "numero": 7,
           "segmento": "preliminar",
           "categoria": "Lightweight",
           "status": "STATUS_SCHEDULED",
@@ -1117,21 +1134,25 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
-              "atual": 3.0,
+              "atual": 2.54,
               "abertura": 2.85
             },
             "b": {
-              "atual": 1.4,
+              "atual": 1.54,
               "abertura": 1.44
             },
-            "total_rounds": null
+            "total_rounds": {
+              "linha": 1.5,
+              "mais": 1.71,
+              "menos": 2.1
+            }
           }
         },
         {
           "id": "401937588",
-          "numero": 7,
+          "numero": 8,
           "segmento": "preliminar",
           "categoria": "Bantamweight",
           "status": "STATUS_SCHEDULED",
@@ -1312,21 +1333,25 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
-              "atual": 3.7,
+              "atual": 3.75,
               "abertura": 3.85
             },
             "b": {
-              "atual": 1.29,
+              "atual": 1.28,
               "abertura": 1.27
             },
-            "total_rounds": null
+            "total_rounds": {
+              "linha": 2.5,
+              "mais": 1.55,
+              "menos": 2.4
+            }
           }
         },
         {
           "id": "401930356",
-          "numero": 8,
+          "numero": 9,
           "segmento": "preliminar",
           "categoria": "Light Heavyweight",
           "status": "STATUS_SCHEDULED",
@@ -1445,21 +1470,25 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
-              "atual": 1.28,
+              "atual": 1.27,
               "abertura": 1.28
             },
             "b": {
-              "atual": 3.75,
+              "atual": 3.85,
               "abertura": 3.8
             },
-            "total_rounds": null
+            "total_rounds": {
+              "linha": 1.5,
+              "mais": 3.2,
+              "menos": 1.33
+            }
           }
         },
         {
           "id": "401936998",
-          "numero": 9,
+          "numero": 10,
           "segmento": "preliminar_antecipada",
           "categoria": "W Bantamweight",
           "status": "STATUS_SCHEDULED",
@@ -1640,21 +1669,25 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
-              "atual": 2.3,
+              "atual": 2.36,
               "abertura": 2.2
             },
             "b": {
-              "atual": 1.64,
+              "atual": 1.61,
               "abertura": 1.7
             },
-            "total_rounds": null
+            "total_rounds": {
+              "linha": 2.5,
+              "mais": 1.43,
+              "menos": 2.75
+            }
           }
         },
         {
           "id": "401936140",
-          "numero": 11,
+          "numero": 13,
           "segmento": "preliminar_antecipada",
           "categoria": "Flyweight",
           "status": "STATUS_SCHEDULED",
@@ -4223,7 +4256,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
               "atual": 1.64,
               "abertura": 1.64
@@ -5901,7 +5934,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
               "atual": 1.74,
               "abertura": 1.86
@@ -6099,13 +6132,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-07T03:14:01.215747+00:00",
+            "consultado_em": "2026-12-07T23:43:08.169565+00:00",
             "a": {
-              "atual": 1.55,
+              "atual": 1.54,
               "abertura": 1.57
             },
             "b": {
-              "atual": 2.5,
+              "atual": 2.54,
               "abertura": 2.45
             },
             "total_rounds": null
