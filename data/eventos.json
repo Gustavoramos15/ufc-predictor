@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T00:43:58.961352+00:00",
+  "gerado_em": "2026-12-11T03:13:25.002830+00:00",
   "eventos": [
     {
       "id": "600061401",
@@ -156,45 +156,45 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.604706,
+                "prob": 0.606026,
                 "odd_justa": 1.65
               },
               "ko_tko": {
-                "prob": 0.088993,
-                "odd_justa": 11.24
+                "prob": 0.089321,
+                "odd_justa": 11.2
               },
               "finalizacao": {
-                "prob": 0.221808,
-                "odd_justa": 4.51
+                "prob": 0.222251,
+                "odd_justa": 4.5
               },
               "decisao": {
-                "prob": 0.293905,
+                "prob": 0.294455,
                 "odd_justa": 3.4
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.395294,
-                "odd_justa": 2.53
+                "prob": 0.393974,
+                "odd_justa": 2.54
               },
               "ko_tko": {
-                "prob": 0.186782,
-                "odd_justa": 5.35
+                "prob": 0.186226,
+                "odd_justa": 5.37
               },
               "finalizacao": {
-                "prob": 0.099077,
-                "odd_justa": 10.09
+                "prob": 0.098725,
+                "odd_justa": 10.13
               },
               "decisao": {
-                "prob": 0.109435,
-                "odd_justa": 9.14
+                "prob": 0.109022,
+                "odd_justa": 9.17
               }
             }
           },
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.64,
               "abertura": 1.55
@@ -358,51 +358,51 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.455342,
-                "odd_justa": 2.2
+                "prob": 0.456357,
+                "odd_justa": 2.19
               },
               "ko_tko": {
-                "prob": 0.310537,
-                "odd_justa": 3.22
+                "prob": 0.311229,
+                "odd_justa": 3.21
               },
               "finalizacao": {
-                "prob": 0.019305,
-                "odd_justa": 51.8
+                "prob": 0.01935,
+                "odd_justa": 51.68
               },
               "decisao": {
-                "prob": 0.1255,
-                "odd_justa": 7.97
+                "prob": 0.125778,
+                "odd_justa": 7.95
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.544658,
+                "prob": 0.543643,
                 "odd_justa": 1.84
               },
               "ko_tko": {
-                "prob": 0.365361,
+                "prob": 0.36468,
                 "odd_justa": 2.74
               },
               "finalizacao": {
-                "prob": 0.02371,
-                "odd_justa": 42.18
+                "prob": 0.023668,
+                "odd_justa": 42.25
               },
               "decisao": {
-                "prob": 0.155587,
-                "odd_justa": 6.43
+                "prob": 0.155295,
+                "odd_justa": 6.44
               }
             }
           },
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
-              "atual": 2.6,
+              "atual": 2.54,
               "abertura": 2.14
             },
             "b": {
-              "atual": 1.52,
+              "atual": 1.54,
               "abertura": 1.74
             },
             "total_rounds": {
@@ -560,37 +560,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.611669,
+                "prob": 0.612043,
                 "odd_justa": 1.63
               },
               "ko_tko": {
-                "prob": 0.126941,
+                "prob": 0.126958,
                 "odd_justa": 7.88
               },
               "finalizacao": {
-                "prob": 0.123782,
-                "odd_justa": 8.08
+                "prob": 0.124054,
+                "odd_justa": 8.06
               },
               "decisao": {
-                "prob": 0.360946,
+                "prob": 0.361031,
                 "odd_justa": 2.77
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.388331,
+                "prob": 0.387957,
                 "odd_justa": 2.58
               },
               "ko_tko": {
-                "prob": 0.093797,
-                "odd_justa": 10.66
+                "prob": 0.093664,
+                "odd_justa": 10.68
               },
               "finalizacao": {
-                "prob": 0.0347,
-                "odd_justa": 28.82
+                "prob": 0.034804,
+                "odd_justa": 28.73
               },
               "decisao": {
-                "prob": 0.259834,
+                "prob": 0.259489,
                 "odd_justa": 3.85
               }
             }
@@ -598,7 +598,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.42,
               "abertura": 1.48
@@ -762,37 +762,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.605295,
+                "prob": 0.605963,
                 "odd_justa": 1.65
               },
               "ko_tko": {
-                "prob": 0.219115,
+                "prob": 0.219355,
                 "odd_justa": 4.56
               },
               "finalizacao": {
-                "prob": 0.120231,
-                "odd_justa": 8.32
+                "prob": 0.120411,
+                "odd_justa": 8.3
               },
               "decisao": {
-                "prob": 0.26595,
+                "prob": 0.266197,
                 "odd_justa": 3.76
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.394705,
-                "odd_justa": 2.53
+                "prob": 0.394037,
+                "odd_justa": 2.54
               },
               "ko_tko": {
-                "prob": 0.153822,
-                "odd_justa": 6.5
+                "prob": 0.153561,
+                "odd_justa": 6.51
               },
               "finalizacao": {
-                "prob": 0.025625,
-                "odd_justa": 39.02
+                "prob": 0.025616,
+                "odd_justa": 39.04
               },
               "decisao": {
-                "prob": 0.215258,
+                "prob": 0.21486,
                 "odd_justa": 4.65
               }
             }
@@ -800,13 +800,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
-              "atual": 1.42,
+              "atual": 1.43,
               "abertura": 1.37
             },
             "b": {
-              "atual": 2.95,
+              "atual": 2.9,
               "abertura": 3.15
             },
             "total_rounds": {
@@ -923,7 +923,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.07,
               "abertura": 1.12
@@ -1084,47 +1084,47 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.442231,
+                "prob": 0.44163,
                 "odd_justa": 2.26
               },
               "ko_tko": {
-                "prob": 0.102539,
-                "odd_justa": 9.75
+                "prob": 0.102216,
+                "odd_justa": 9.78
               },
               "finalizacao": {
-                "prob": 0.083535,
-                "odd_justa": 11.97
+                "prob": 0.083288,
+                "odd_justa": 12.01
               },
               "decisao": {
-                "prob": 0.256157,
+                "prob": 0.256126,
                 "odd_justa": 3.9
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.557769,
+                "prob": 0.55837,
                 "odd_justa": 1.79
               },
               "ko_tko": {
-                "prob": 0.1327,
+                "prob": 0.132688,
                 "odd_justa": 7.54
               },
               "finalizacao": {
-                "prob": 0.046999,
-                "odd_justa": 21.28
+                "prob": 0.046938,
+                "odd_justa": 21.3
               },
               "decisao": {
-                "prob": 0.378069,
-                "odd_justa": 2.65
+                "prob": 0.378745,
+                "odd_justa": 2.64
               }
             }
           },
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
-              "atual": 3.25,
+              "atual": 3.3,
               "abertura": 3.25
             },
             "b": {
@@ -1286,37 +1286,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.489472,
+                "prob": 0.489636,
                 "odd_justa": 2.04
               },
               "ko_tko": {
-                "prob": 0.133687,
-                "odd_justa": 7.48
+                "prob": 0.133999,
+                "odd_justa": 7.46
               },
               "finalizacao": {
-                "prob": 0.174679,
-                "odd_justa": 5.72
+                "prob": 0.174655,
+                "odd_justa": 5.73
               },
               "decisao": {
-                "prob": 0.181106,
-                "odd_justa": 5.52
+                "prob": 0.180982,
+                "odd_justa": 5.53
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.510528,
+                "prob": 0.510364,
                 "odd_justa": 1.96
               },
               "ko_tko": {
-                "prob": 0.227311,
+                "prob": 0.227373,
                 "odd_justa": 4.4
               },
               "finalizacao": {
-                "prob": 0.104924,
-                "odd_justa": 9.53
+                "prob": 0.104849,
+                "odd_justa": 9.54
               },
               "decisao": {
-                "prob": 0.178293,
+                "prob": 0.178142,
                 "odd_justa": 5.61
               }
             }
@@ -1324,7 +1324,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 2.54,
               "abertura": 2.85
@@ -1485,37 +1485,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.371892,
+                "prob": 0.372276,
                 "odd_justa": 2.69
               },
               "ko_tko": {
-                "prob": 0.105274,
+                "prob": 0.105238,
                 "odd_justa": 9.5
               },
               "finalizacao": {
-                "prob": 0.043872,
-                "odd_justa": 22.79
+                "prob": 0.043812,
+                "odd_justa": 22.82
               },
               "decisao": {
-                "prob": 0.222747,
-                "odd_justa": 4.49
+                "prob": 0.223227,
+                "odd_justa": 4.48
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.628108,
+                "prob": 0.627724,
                 "odd_justa": 1.59
               },
               "ko_tko": {
-                "prob": 0.149434,
-                "odd_justa": 6.69
+                "prob": 0.149168,
+                "odd_justa": 6.7
               },
               "finalizacao": {
-                "prob": 0.105269,
-                "odd_justa": 9.5
+                "prob": 0.105078,
+                "odd_justa": 9.52
               },
               "decisao": {
-                "prob": 0.373405,
+                "prob": 0.373477,
                 "odd_justa": 2.68
               }
             }
@@ -1523,13 +1523,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
-              "atual": 3.7,
+              "atual": 3.8,
               "abertura": 3.85
             },
             "b": {
-              "atual": 1.29,
+              "atual": 1.28,
               "abertura": 1.27
             },
             "total_rounds": {
@@ -1660,19 +1660,19 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.28,
               "abertura": 1.28
             },
             "b": {
-              "atual": 3.8,
+              "atual": 3.75,
               "abertura": 3.8
             },
             "total_rounds": {
               "linha": 1.5,
-              "mais": 3.1,
-              "menos": 1.35
+              "mais": 3.0,
+              "menos": 1.37
             }
           }
         },
@@ -1821,45 +1821,45 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.707332,
+                "prob": 0.708398,
                 "odd_justa": 1.41
               },
               "ko_tko": {
-                "prob": 0.105446,
-                "odd_justa": 9.48
+                "prob": 0.105605,
+                "odd_justa": 9.47
               },
               "finalizacao": {
-                "prob": 0.082692,
-                "odd_justa": 12.09
+                "prob": 0.082835,
+                "odd_justa": 12.07
               },
               "decisao": {
-                "prob": 0.519193,
-                "odd_justa": 1.93
+                "prob": 0.519959,
+                "odd_justa": 1.92
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.292668,
-                "odd_justa": 3.42
+                "prob": 0.291602,
+                "odd_justa": 3.43
               },
               "ko_tko": {
-                "prob": 0.03959,
-                "odd_justa": 25.26
+                "prob": 0.039446,
+                "odd_justa": 25.35
               },
               "finalizacao": {
-                "prob": 0.031047,
-                "odd_justa": 32.21
+                "prob": 0.030941,
+                "odd_justa": 32.32
               },
               "decisao": {
-                "prob": 0.222031,
-                "odd_justa": 4.5
+                "prob": 0.221215,
+                "odd_justa": 4.52
               }
             }
           },
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 2.36,
               "abertura": 2.2
@@ -1870,8 +1870,8 @@
             },
             "total_rounds": {
               "linha": 2.5,
-              "mais": 1.43,
-              "menos": 2.75
+              "mais": 1.4,
+              "menos": 2.9
             }
           }
         },
@@ -2021,37 +2021,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.448134,
+                "prob": 0.448867,
                 "odd_justa": 2.23
               },
               "ko_tko": {
-                "prob": 0.180139,
-                "odd_justa": 5.55
+                "prob": 0.180358,
+                "odd_justa": 5.54
               },
               "finalizacao": {
-                "prob": 0.093942,
-                "odd_justa": 10.64
+                "prob": 0.094057,
+                "odd_justa": 10.63
               },
               "decisao": {
-                "prob": 0.174053,
-                "odd_justa": 5.75
+                "prob": 0.174453,
+                "odd_justa": 5.73
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.551866,
+                "prob": 0.551133,
                 "odd_justa": 1.81
               },
               "ko_tko": {
-                "prob": 0.236625,
+                "prob": 0.236212,
                 "odd_justa": 4.23
               },
               "finalizacao": {
-                "prob": 0.105004,
-                "odd_justa": 9.52
+                "prob": 0.104813,
+                "odd_justa": 9.54
               },
               "decisao": {
-                "prob": 0.210236,
+                "prob": 0.210107,
                 "odd_justa": 4.76
               }
             }
@@ -2059,7 +2059,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.61,
               "abertura": 1.57
@@ -2070,8 +2070,8 @@
             },
             "total_rounds": {
               "linha": 2.5,
-              "mais": 1.95,
-              "menos": 1.8
+              "mais": 1.9,
+              "menos": 1.83
             }
           }
         },
@@ -2220,37 +2220,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.185378,
-                "odd_justa": 5.39
+                "prob": 0.18477,
+                "odd_justa": 5.41
               },
               "ko_tko": {
-                "prob": 0.027649,
-                "odd_justa": 36.17
+                "prob": 0.027558,
+                "odd_justa": 36.29
               },
               "finalizacao": {
-                "prob": 0.026599,
-                "odd_justa": 37.6
+                "prob": 0.026514,
+                "odd_justa": 37.72
               },
               "decisao": {
-                "prob": 0.13113,
-                "odd_justa": 7.63
+                "prob": 0.130697,
+                "odd_justa": 7.65
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.814622,
+                "prob": 0.81523,
                 "odd_justa": 1.23
               },
               "ko_tko": {
-                "prob": 0.241999,
+                "prob": 0.242179,
                 "odd_justa": 4.13
               },
               "finalizacao": {
-                "prob": 0.094921,
-                "odd_justa": 10.54
+                "prob": 0.094999,
+                "odd_justa": 10.53
               },
               "decisao": {
-                "prob": 0.477702,
+                "prob": 0.478052,
                 "odd_justa": 2.09
               }
             }
@@ -2258,7 +2258,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 3.2,
               "abertura": 3.0
@@ -2269,8 +2269,8 @@
             },
             "total_rounds": {
               "linha": 2.5,
-              "mais": 1.3,
-              "menos": 3.4
+              "mais": 1.26,
+              "menos": 3.7
             }
           }
         },
@@ -2405,7 +2405,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.45,
               "abertura": 1.45
@@ -2578,37 +2578,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.389616,
+                "prob": 0.389687,
                 "odd_justa": 2.57
               },
               "ko_tko": {
-                "prob": 0.170658,
+                "prob": 0.170653,
                 "odd_justa": 5.86
               },
               "finalizacao": {
-                "prob": 0.033247,
-                "odd_justa": 30.08
+                "prob": 0.033234,
+                "odd_justa": 30.09
               },
               "decisao": {
-                "prob": 0.18571,
+                "prob": 0.185799,
                 "odd_justa": 5.38
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.610384,
+                "prob": 0.610313,
                 "odd_justa": 1.64
               },
               "ko_tko": {
-                "prob": 0.364839,
+                "prob": 0.364742,
                 "odd_justa": 2.74
               },
               "finalizacao": {
-                "prob": 0.078416,
-                "odd_justa": 12.75
+                "prob": 0.078378,
+                "odd_justa": 12.76
               },
               "decisao": {
-                "prob": 0.16713,
+                "prob": 0.167193,
                 "odd_justa": 5.98
               }
             }
@@ -2924,38 +2924,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.372135,
-                "odd_justa": 2.69
+                "prob": 0.370859,
+                "odd_justa": 2.7
               },
               "ko_tko": {
-                "prob": 0.106699,
-                "odd_justa": 9.37
+                "prob": 0.106358,
+                "odd_justa": 9.4
               },
               "finalizacao": {
-                "prob": 0.020185,
-                "odd_justa": 49.54
+                "prob": 0.020089,
+                "odd_justa": 49.78
               },
               "decisao": {
-                "prob": 0.24525,
-                "odd_justa": 4.08
+                "prob": 0.244413,
+                "odd_justa": 4.09
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.627865,
+                "prob": 0.629141,
                 "odd_justa": 1.59
               },
               "ko_tko": {
-                "prob": 0.248585,
-                "odd_justa": 4.02
+                "prob": 0.249126,
+                "odd_justa": 4.01
               },
               "finalizacao": {
-                "prob": 0.144265,
-                "odd_justa": 6.93
+                "prob": 0.144518,
+                "odd_justa": 6.92
               },
               "decisao": {
-                "prob": 0.235015,
-                "odd_justa": 4.26
+                "prob": 0.235497,
+                "odd_justa": 4.25
               }
             }
           },
@@ -3109,37 +3109,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.604915,
+                "prob": 0.604786,
                 "odd_justa": 1.65
               },
               "ko_tko": {
-                "prob": 0.244414,
+                "prob": 0.244394,
                 "odd_justa": 4.09
               },
               "finalizacao": {
-                "prob": 0.057567,
-                "odd_justa": 17.37
+                "prob": 0.057517,
+                "odd_justa": 17.39
               },
               "decisao": {
-                "prob": 0.302935,
+                "prob": 0.302874,
                 "odd_justa": 3.3
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.395085,
+                "prob": 0.395214,
                 "odd_justa": 2.53
               },
               "ko_tko": {
-                "prob": 0.157065,
-                "odd_justa": 6.37
+                "prob": 0.157139,
+                "odd_justa": 6.36
               },
               "finalizacao": {
-                "prob": 0.043061,
-                "odd_justa": 23.22
+                "prob": 0.043051,
+                "odd_justa": 23.23
               },
               "decisao": {
-                "prob": 0.194958,
+                "prob": 0.195025,
                 "odd_justa": 5.13
               }
             }
@@ -3293,38 +3293,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.498886,
+                "prob": 0.501065,
                 "odd_justa": 2.0
               },
               "ko_tko": {
-                "prob": 0.207196,
-                "odd_justa": 4.83
+                "prob": 0.208101,
+                "odd_justa": 4.81
               },
               "finalizacao": {
-                "prob": 0.204076,
-                "odd_justa": 4.9
+                "prob": 0.20497,
+                "odd_justa": 4.88
               },
               "decisao": {
-                "prob": 0.087613,
-                "odd_justa": 11.41
+                "prob": 0.087994,
+                "odd_justa": 11.36
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.501114,
+                "prob": 0.498935,
                 "odd_justa": 2.0
               },
               "ko_tko": {
-                "prob": 0.228208,
-                "odd_justa": 4.38
+                "prob": 0.227216,
+                "odd_justa": 4.4
               },
               "finalizacao": {
-                "prob": 0.089006,
-                "odd_justa": 11.24
+                "prob": 0.088622,
+                "odd_justa": 11.28
               },
               "decisao": {
-                "prob": 0.1839,
-                "odd_justa": 5.44
+                "prob": 0.183097,
+                "odd_justa": 5.46
               }
             }
           },
@@ -3475,38 +3475,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.736611,
+                "prob": 0.736746,
                 "odd_justa": 1.36
               },
               "ko_tko": {
-                "prob": 0.540399,
+                "prob": 0.540498,
                 "odd_justa": 1.85
               },
               "finalizacao": {
-                "prob": 0.075409,
+                "prob": 0.075427,
                 "odd_justa": 13.26
               },
               "decisao": {
-                "prob": 0.120803,
+                "prob": 0.120821,
                 "odd_justa": 8.28
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.263389,
+                "prob": 0.263254,
                 "odd_justa": 3.8
               },
               "ko_tko": {
-                "prob": 0.128346,
-                "odd_justa": 7.79
+                "prob": 0.12828,
+                "odd_justa": 7.8
               },
               "finalizacao": {
-                "prob": 0.053351,
-                "odd_justa": 18.74
+                "prob": 0.053326,
+                "odd_justa": 18.75
               },
               "decisao": {
-                "prob": 0.081691,
-                "odd_justa": 12.24
+                "prob": 0.081648,
+                "odd_justa": 12.25
               }
             }
           },
@@ -3660,38 +3660,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.572777,
+                "prob": 0.570628,
                 "odd_justa": 1.75
               },
               "ko_tko": {
-                "prob": 0.356835,
-                "odd_justa": 2.8
+                "prob": 0.355163,
+                "odd_justa": 2.82
               },
               "finalizacao": {
-                "prob": 0.055561,
-                "odd_justa": 18.0
+                "prob": 0.055169,
+                "odd_justa": 18.13
               },
               "decisao": {
-                "prob": 0.160382,
+                "prob": 0.160297,
                 "odd_justa": 6.24
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.427223,
-                "odd_justa": 2.34
+                "prob": 0.429372,
+                "odd_justa": 2.33
               },
               "ko_tko": {
-                "prob": 0.15935,
-                "odd_justa": 6.28
+                "prob": 0.159901,
+                "odd_justa": 6.25
               },
               "finalizacao": {
-                "prob": 0.19097,
-                "odd_justa": 5.24
+                "prob": 0.191792,
+                "odd_justa": 5.21
               },
               "decisao": {
-                "prob": 0.076903,
-                "odd_justa": 13.0
+                "prob": 0.077679,
+                "odd_justa": 12.87
               }
             }
           },
@@ -4002,37 +4002,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.381976,
+                "prob": 0.381392,
                 "odd_justa": 2.62
               },
               "ko_tko": {
-                "prob": 0.141411,
+                "prob": 0.141399,
                 "odd_justa": 7.07
               },
               "finalizacao": {
-                "prob": 0.077715,
-                "odd_justa": 12.87
+                "prob": 0.077533,
+                "odd_justa": 12.9
               },
               "decisao": {
-                "prob": 0.162849,
-                "odd_justa": 6.14
+                "prob": 0.16246,
+                "odd_justa": 6.16
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.618024,
+                "prob": 0.618608,
                 "odd_justa": 1.62
               },
               "ko_tko": {
-                "prob": 0.241779,
-                "odd_justa": 4.14
+                "prob": 0.242166,
+                "odd_justa": 4.13
               },
               "finalizacao": {
-                "prob": 0.037652,
-                "odd_justa": 26.56
+                "prob": 0.037638,
+                "odd_justa": 26.57
               },
               "decisao": {
-                "prob": 0.338594,
+                "prob": 0.338803,
                 "odd_justa": 2.95
               }
             }
@@ -4630,38 +4630,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.686753,
-                "odd_justa": 1.46
+                "prob": 0.687661,
+                "odd_justa": 1.45
               },
               "ko_tko": {
-                "prob": 0.122191,
-                "odd_justa": 8.18
+                "prob": 0.122352,
+                "odd_justa": 8.17
               },
               "finalizacao": {
-                "prob": 0.128698,
-                "odd_justa": 7.77
+                "prob": 0.128872,
+                "odd_justa": 7.76
               },
               "decisao": {
-                "prob": 0.435863,
+                "prob": 0.436436,
                 "odd_justa": 2.29
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.313247,
-                "odd_justa": 3.19
+                "prob": 0.312339,
+                "odd_justa": 3.2
               },
               "ko_tko": {
-                "prob": 0.029996,
-                "odd_justa": 33.34
+                "prob": 0.029909,
+                "odd_justa": 33.43
               },
               "finalizacao": {
-                "prob": 0.027733,
-                "odd_justa": 36.06
+                "prob": 0.027655,
+                "odd_justa": 36.16
               },
               "decisao": {
-                "prob": 0.255518,
-                "odd_justa": 3.91
+                "prob": 0.254775,
+                "odd_justa": 3.93
               }
             }
           },
@@ -4824,37 +4824,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.531628,
+                "prob": 0.532496,
                 "odd_justa": 1.88
               },
               "ko_tko": {
-                "prob": 0.227751,
-                "odd_justa": 4.39
+                "prob": 0.228165,
+                "odd_justa": 4.38
               },
               "finalizacao": {
-                "prob": 0.124307,
-                "odd_justa": 8.04
+                "prob": 0.124461,
+                "odd_justa": 8.03
               },
               "decisao": {
-                "prob": 0.179571,
-                "odd_justa": 5.57
+                "prob": 0.179869,
+                "odd_justa": 5.56
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.468372,
+                "prob": 0.467504,
                 "odd_justa": 2.14
               },
               "ko_tko": {
-                "prob": 0.145659,
-                "odd_justa": 6.87
+                "prob": 0.145433,
+                "odd_justa": 6.88
               },
               "finalizacao": {
-                "prob": 0.122112,
-                "odd_justa": 8.19
+                "prob": 0.121835,
+                "odd_justa": 8.21
               },
               "decisao": {
-                "prob": 0.200601,
+                "prob": 0.200235,
                 "odd_justa": 4.99
               }
             }
@@ -4862,7 +4862,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.64,
               "abertura": 1.64
@@ -5022,37 +5022,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.490672,
+                "prob": 0.491186,
                 "odd_justa": 2.04
               },
               "ko_tko": {
-                "prob": 0.063272,
-                "odd_justa": 15.8
+                "prob": 0.063268,
+                "odd_justa": 15.81
               },
               "finalizacao": {
-                "prob": 0.183922,
-                "odd_justa": 5.44
+                "prob": 0.184078,
+                "odd_justa": 5.43
               },
               "decisao": {
-                "prob": 0.243478,
-                "odd_justa": 4.11
+                "prob": 0.24384,
+                "odd_justa": 4.1
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.509328,
-                "odd_justa": 1.96
+                "prob": 0.508814,
+                "odd_justa": 1.97
               },
               "ko_tko": {
-                "prob": 0.260911,
-                "odd_justa": 3.83
+                "prob": 0.260581,
+                "odd_justa": 3.84
               },
               "finalizacao": {
-                "prob": 0.033868,
-                "odd_justa": 29.53
+                "prob": 0.033798,
+                "odd_justa": 29.59
               },
               "decisao": {
-                "prob": 0.214549,
+                "prob": 0.214435,
                 "odd_justa": 4.66
               }
             }
@@ -5206,37 +5206,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.275708,
-                "odd_justa": 3.63
+                "prob": 0.275966,
+                "odd_justa": 3.62
               },
               "ko_tko": {
-                "prob": 0.091216,
-                "odd_justa": 10.96
+                "prob": 0.091335,
+                "odd_justa": 10.95
               },
               "finalizacao": {
-                "prob": 0.042853,
-                "odd_justa": 23.34
+                "prob": 0.042856,
+                "odd_justa": 23.33
               },
               "decisao": {
-                "prob": 0.141639,
-                "odd_justa": 7.06
+                "prob": 0.141776,
+                "odd_justa": 7.05
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.724292,
+                "prob": 0.724034,
                 "odd_justa": 1.38
               },
               "ko_tko": {
-                "prob": 0.27478,
+                "prob": 0.27472,
                 "odd_justa": 3.64
               },
               "finalizacao": {
-                "prob": 0.176288,
-                "odd_justa": 5.67
+                "prob": 0.176182,
+                "odd_justa": 5.68
               },
               "decisao": {
-                "prob": 0.273224,
+                "prob": 0.273131,
                 "odd_justa": 3.66
               }
             }
@@ -5390,38 +5390,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.536313,
-                "odd_justa": 1.86
+                "prob": 0.535559,
+                "odd_justa": 1.87
               },
               "ko_tko": {
-                "prob": 0.387749,
+                "prob": 0.386891,
                 "odd_justa": 2.58
               },
               "finalizacao": {
-                "prob": 0.052024,
-                "odd_justa": 19.22
+                "prob": 0.051778,
+                "odd_justa": 19.31
               },
               "decisao": {
-                "prob": 0.09654,
-                "odd_justa": 10.36
+                "prob": 0.096889,
+                "odd_justa": 10.32
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.463687,
-                "odd_justa": 2.16
+                "prob": 0.464441,
+                "odd_justa": 2.15
               },
               "ko_tko": {
-                "prob": 0.147087,
+                "prob": 0.147025,
                 "odd_justa": 6.8
               },
               "finalizacao": {
-                "prob": 0.107938,
+                "prob": 0.107947,
                 "odd_justa": 9.26
               },
               "decisao": {
-                "prob": 0.208663,
-                "odd_justa": 4.79
+                "prob": 0.20947,
+                "odd_justa": 4.77
               }
             }
           },
@@ -6502,45 +6502,45 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.621666,
+                "prob": 0.622082,
                 "odd_justa": 1.61
               },
               "ko_tko": {
-                "prob": 0.137924,
+                "prob": 0.137923,
                 "odd_justa": 7.25
               },
               "finalizacao": {
-                "prob": 0.037412,
-                "odd_justa": 26.73
+                "prob": 0.03774,
+                "odd_justa": 26.5
               },
               "decisao": {
-                "prob": 0.44633,
+                "prob": 0.44642,
                 "odd_justa": 2.24
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.378334,
-                "odd_justa": 2.64
+                "prob": 0.377918,
+                "odd_justa": 2.65
               },
               "ko_tko": {
-                "prob": 0.216823,
-                "odd_justa": 4.61
+                "prob": 0.216496,
+                "odd_justa": 4.62
               },
               "finalizacao": {
-                "prob": 0.035628,
-                "odd_justa": 28.07
+                "prob": 0.035876,
+                "odd_justa": 27.87
               },
               "decisao": {
-                "prob": 0.125883,
-                "odd_justa": 7.94
+                "prob": 0.125546,
+                "odd_justa": 7.97
               }
             }
           },
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.8,
               "abertura": 1.86
@@ -6700,37 +6700,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.319441,
+                "prob": 0.319343,
                 "odd_justa": 3.13
               },
               "ko_tko": {
-                "prob": 0.190637,
+                "prob": 0.190622,
                 "odd_justa": 5.25
               },
               "finalizacao": {
-                "prob": 0.036304,
-                "odd_justa": 27.54
+                "prob": 0.036244,
+                "odd_justa": 27.59
               },
               "decisao": {
-                "prob": 0.0925,
+                "prob": 0.092477,
                 "odd_justa": 10.81
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.680559,
+                "prob": 0.680657,
                 "odd_justa": 1.47
               },
               "ko_tko": {
-                "prob": 0.291942,
-                "odd_justa": 3.43
+                "prob": 0.292052,
+                "odd_justa": 3.42
               },
               "finalizacao": {
-                "prob": 0.056251,
-                "odd_justa": 17.78
+                "prob": 0.056183,
+                "odd_justa": 17.8
               },
               "decisao": {
-                "prob": 0.332366,
+                "prob": 0.332423,
                 "odd_justa": 3.01
               }
             }
@@ -6738,7 +6738,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.54,
               "abertura": 1.57
@@ -6895,37 +6895,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.593745,
-                "odd_justa": 1.68
+                "prob": 0.593347,
+                "odd_justa": 1.69
               },
               "ko_tko": {
-                "prob": 0.236131,
+                "prob": 0.236186,
                 "odd_justa": 4.23
               },
               "finalizacao": {
-                "prob": 0.133106,
-                "odd_justa": 7.51
+                "prob": 0.132951,
+                "odd_justa": 7.52
               },
               "decisao": {
-                "prob": 0.224508,
-                "odd_justa": 4.45
+                "prob": 0.22421,
+                "odd_justa": 4.46
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.406255,
+                "prob": 0.406653,
                 "odd_justa": 2.46
               },
               "ko_tko": {
-                "prob": 0.116427,
-                "odd_justa": 8.59
+                "prob": 0.116688,
+                "odd_justa": 8.57
               },
               "finalizacao": {
-                "prob": 0.03465,
-                "odd_justa": 28.86
+                "prob": 0.034639,
+                "odd_justa": 28.87
               },
               "decisao": {
-                "prob": 0.255177,
+                "prob": 0.255326,
                 "odd_justa": 3.92
               }
             }
@@ -7485,38 +7485,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.445442,
-                "odd_justa": 2.24
+                "prob": 0.444257,
+                "odd_justa": 2.25
               },
               "ko_tko": {
-                "prob": 0.220794,
-                "odd_justa": 4.53
+                "prob": 0.220046,
+                "odd_justa": 4.54
               },
               "finalizacao": {
-                "prob": 0.051419,
-                "odd_justa": 19.45
+                "prob": 0.051194,
+                "odd_justa": 19.53
               },
               "decisao": {
-                "prob": 0.173229,
-                "odd_justa": 5.77
+                "prob": 0.173017,
+                "odd_justa": 5.78
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.554558,
+                "prob": 0.555743,
                 "odd_justa": 1.8
               },
               "ko_tko": {
-                "prob": 0.122616,
-                "odd_justa": 8.16
+                "prob": 0.122698,
+                "odd_justa": 8.15
               },
               "finalizacao": {
-                "prob": 0.191631,
-                "odd_justa": 5.22
+                "prob": 0.191941,
+                "odd_justa": 5.21
               },
               "decisao": {
-                "prob": 0.240311,
-                "odd_justa": 4.16
+                "prob": 0.241104,
+                "odd_justa": 4.15
               }
             }
           },
@@ -7989,45 +7989,45 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.68797,
+                "prob": 0.688435,
                 "odd_justa": 1.45
               },
               "ko_tko": {
-                "prob": 0.305532,
+                "prob": 0.305925,
                 "odd_justa": 3.27
               },
               "finalizacao": {
-                "prob": 0.187336,
+                "prob": 0.187405,
                 "odd_justa": 5.34
               },
               "decisao": {
-                "prob": 0.195102,
+                "prob": 0.195106,
                 "odd_justa": 5.13
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.31203,
-                "odd_justa": 3.2
+                "prob": 0.311565,
+                "odd_justa": 3.21
               },
               "ko_tko": {
-                "prob": 0.127772,
+                "prob": 0.127752,
                 "odd_justa": 7.83
               },
               "finalizacao": {
-                "prob": 0.097172,
-                "odd_justa": 10.29
+                "prob": 0.096974,
+                "odd_justa": 10.31
               },
               "decisao": {
-                "prob": 0.087086,
-                "odd_justa": 11.48
+                "prob": 0.086838,
+                "odd_justa": 11.52
               }
             }
           },
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 1.28,
               "abertura": 1.37
@@ -8187,37 +8187,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.365951,
-                "odd_justa": 2.73
+                "prob": 0.365201,
+                "odd_justa": 2.74
               },
               "ko_tko": {
-                "prob": 0.199688,
-                "odd_justa": 5.01
+                "prob": 0.199288,
+                "odd_justa": 5.02
               },
               "finalizacao": {
-                "prob": 0.068575,
-                "odd_justa": 14.58
+                "prob": 0.06839,
+                "odd_justa": 14.62
               },
               "decisao": {
-                "prob": 0.097688,
-                "odd_justa": 10.24
+                "prob": 0.097523,
+                "odd_justa": 10.25
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.634049,
+                "prob": 0.634799,
                 "odd_justa": 1.58
               },
               "ko_tko": {
-                "prob": 0.278552,
+                "prob": 0.278898,
                 "odd_justa": 3.59
               },
               "finalizacao": {
-                "prob": 0.112467,
+                "prob": 0.112517,
                 "odd_justa": 8.89
               },
               "decisao": {
-                "prob": 0.243031,
+                "prob": 0.243384,
                 "odd_justa": 4.11
               }
             }
@@ -8225,7 +8225,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-10T00:43:58.961352+00:00",
+            "consultado_em": "2026-12-11T03:13:25.002830+00:00",
             "a": {
               "atual": 2.2,
               "abertura": 2.2
@@ -8381,38 +8381,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.591883,
+                "prob": 0.591484,
                 "odd_justa": 1.69
               },
               "ko_tko": {
-                "prob": 0.311908,
+                "prob": 0.311598,
                 "odd_justa": 3.21
               },
               "finalizacao": {
-                "prob": 0.050091,
-                "odd_justa": 19.96
+                "prob": 0.050005,
+                "odd_justa": 20.0
               },
               "decisao": {
-                "prob": 0.229885,
+                "prob": 0.229881,
                 "odd_justa": 4.35
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.408117,
+                "prob": 0.408516,
                 "odd_justa": 2.45
               },
               "ko_tko": {
-                "prob": 0.150718,
+                "prob": 0.150773,
                 "odd_justa": 6.63
               },
               "finalizacao": {
-                "prob": 0.046052,
-                "odd_justa": 21.71
+                "prob": 0.046049,
+                "odd_justa": 21.72
               },
               "decisao": {
-                "prob": 0.211347,
-                "odd_justa": 4.73
+                "prob": 0.211693,
+                "odd_justa": 4.72
               }
             }
           },
@@ -8566,38 +8566,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.26366,
-                "odd_justa": 3.79
+                "prob": 0.26295,
+                "odd_justa": 3.8
               },
               "ko_tko": {
-                "prob": 0.032056,
-                "odd_justa": 31.2
+                "prob": 0.031934,
+                "odd_justa": 31.31
               },
               "finalizacao": {
-                "prob": 0.070583,
-                "odd_justa": 14.17
+                "prob": 0.070374,
+                "odd_justa": 14.21
               },
               "decisao": {
-                "prob": 0.161021,
-                "odd_justa": 6.21
+                "prob": 0.160642,
+                "odd_justa": 6.23
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.73634,
+                "prob": 0.73705,
                 "odd_justa": 1.36
               },
               "ko_tko": {
-                "prob": 0.317645,
+                "prob": 0.317864,
                 "odd_justa": 3.15
               },
               "finalizacao": {
-                "prob": 0.154072,
+                "prob": 0.154176,
                 "odd_justa": 6.49
               },
               "decisao": {
-                "prob": 0.264624,
-                "odd_justa": 3.78
+                "prob": 0.26501,
+                "odd_justa": 3.77
               }
             }
           },
@@ -9029,37 +9029,37 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.473326,
+                "prob": 0.473142,
                 "odd_justa": 2.11
               },
               "ko_tko": {
-                "prob": 0.131625,
+                "prob": 0.131622,
                 "odd_justa": 7.6
               },
               "finalizacao": {
-                "prob": 0.086944,
-                "odd_justa": 11.5
+                "prob": 0.086856,
+                "odd_justa": 11.51
               },
               "decisao": {
-                "prob": 0.254757,
+                "prob": 0.254664,
                 "odd_justa": 3.93
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.526674,
+                "prob": 0.526858,
                 "odd_justa": 1.9
               },
               "ko_tko": {
-                "prob": 0.228039,
-                "odd_justa": 4.39
+                "prob": 0.228195,
+                "odd_justa": 4.38
               },
               "finalizacao": {
-                "prob": 0.138205,
+                "prob": 0.138168,
                 "odd_justa": 7.24
               },
               "decisao": {
-                "prob": 0.16043,
+                "prob": 0.160496,
                 "odd_justa": 6.23
               }
             }
@@ -9211,38 +9211,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.801616,
-                "odd_justa": 1.25
+                "prob": 0.80369,
+                "odd_justa": 1.24
               },
               "ko_tko": {
-                "prob": 0.364217,
-                "odd_justa": 2.75
+                "prob": 0.365159,
+                "odd_justa": 2.74
               },
               "finalizacao": {
-                "prob": 0.0656,
-                "odd_justa": 15.24
+                "prob": 0.065784,
+                "odd_justa": 15.2
               },
               "decisao": {
-                "prob": 0.371799,
-                "odd_justa": 2.69
+                "prob": 0.372747,
+                "odd_justa": 2.68
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.198384,
-                "odd_justa": 5.04
+                "prob": 0.19631,
+                "odd_justa": 5.09
               },
               "ko_tko": {
-                "prob": 0.052042,
-                "odd_justa": 19.22
+                "prob": 0.051497,
+                "odd_justa": 19.42
               },
               "finalizacao": {
-                "prob": 0.025254,
-                "odd_justa": 39.6
+                "prob": 0.024995,
+                "odd_justa": 40.01
               },
               "decisao": {
-                "prob": 0.121089,
-                "odd_justa": 8.26
+                "prob": 0.119817,
+                "odd_justa": 8.35
               }
             }
           },
@@ -9396,38 +9396,38 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.405506,
-                "odd_justa": 2.47
+                "prob": 0.407357,
+                "odd_justa": 2.45
               },
               "ko_tko": {
-                "prob": 0.189819,
-                "odd_justa": 5.27
+                "prob": 0.190695,
+                "odd_justa": 5.24
               },
               "finalizacao": {
-                "prob": 0.104253,
-                "odd_justa": 9.59
+                "prob": 0.104683,
+                "odd_justa": 9.55
               },
               "decisao": {
-                "prob": 0.111434,
-                "odd_justa": 8.97
+                "prob": 0.111979,
+                "odd_justa": 8.93
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.594494,
-                "odd_justa": 1.68
+                "prob": 0.592643,
+                "odd_justa": 1.69
               },
               "ko_tko": {
-                "prob": 0.318119,
-                "odd_justa": 3.14
+                "prob": 0.317143,
+                "odd_justa": 3.15
               },
               "finalizacao": {
-                "prob": 0.176426,
-                "odd_justa": 5.67
+                "prob": 0.175808,
+                "odd_justa": 5.69
               },
               "decisao": {
-                "prob": 0.099949,
-                "odd_justa": 10.01
+                "prob": 0.099692,
+                "odd_justa": 10.03
               }
             }
           },

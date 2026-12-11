@@ -1,18 +1,18 @@
 {
   "versao_dados": 1,
-  "gerado_em": "2026-12-10T00:43:58.961352+00:00",
+  "gerado_em": "2026-12-11T03:13:25.002830+00:00",
   "historico": {
     "fonte": "UFCStats.com via github.com/Greco1899/scrape_ufc_stats (GPL-3.0)",
     "atualizado_com_sucesso": true,
-    "atualizacao_da_fonte": "2026-11-22T18:02:59Z",
-    "luta_mais_recente": "2026-11-21",
-    "total_lutas": 9013,
-    "total_atletas": 2785
+    "atualizacao_da_fonte": "2026-12-10T15:23:29Z",
+    "luta_mais_recente": "2026-12-05",
+    "total_lutas": 9035,
+    "total_atletas": 2793
   },
   "proximos_eventos": {
     "fonte": "ESPN (API pública não oficial)",
     "atualizado_com_sucesso": true,
-    "atualizado_em": "2026-12-10T00:43:58.961352+00:00",
+    "atualizado_em": "2026-12-11T03:13:25.002830+00:00",
     "total_eventos": 5,
     "total_lutas": 57,
     "lutas_com_dados_suficientes": 33
@@ -20,12 +20,12 @@
   "modelo": {
     "versao": "elo-logistica-v1",
     "treinado": true,
-    "treinado_ate": "2026-11-21",
+    "treinado_ate": "2026-12-05",
     "teste": {
-      "n": 1036,
-      "acuracia": 0.6583011583011583,
-      "log_loss": 0.6315902155201483,
-      "brier": 0.2205426742208512
+      "n": 1042,
+      "acuracia": 0.6602687140115163,
+      "log_loss": 0.6314788767229181,
+      "brier": 0.22048979564753157
     },
     "previsoes_registradas": 95,
     "aviso": "Probabilidades estimadas por modelo estatístico. Odds justas = 1 / probabilidade; não são cotações de casas de apostas e não garantem resultado."
@@ -34,7 +34,6 @@
     "2 luta(s) do evento 'UFC - Road to UFC 4.6' sem data no arquivo de eventos foram ignoradas.",
     "14 luta(s) do evento 'UFC Fight Night: Lopes vs. Silva' sem data no arquivo de eventos foram ignoradas.",
     "11 luta(s) do evento 'UFC Fight Night: Grasso vs. Shevchenko 2' sem data no arquivo de eventos foram ignoradas.",
-    "Histórico possivelmente desatualizado: a luta mais recente registrada é de 2026-11-21.",
     "21 luta(s) do histórico sem estatísticas de golpes; usadas só no cartel e no Elo."
   ]
 }
