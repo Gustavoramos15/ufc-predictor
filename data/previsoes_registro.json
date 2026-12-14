@@ -2965,7 +2965,12 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "b",
+      "metodo": "KO/TKO",
+      "metodo_original": "KO/TKO",
+      "round": "1"
+    }
   },
   "401928327": {
     "evento_id": "600061401",
@@ -3032,7 +3037,12 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "a",
+      "metodo": "KO/TKO",
+      "metodo_original": "KO/TKO",
+      "round": "2"
+    }
   },
   "401913650": {
     "evento_id": "600061401",
@@ -3149,7 +3159,12 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "a",
+      "metodo": "DECISAO",
+      "metodo_original": "Decision - Unanimous",
+      "round": "3"
+    }
   },
   "401930355": {
     "evento_id": "600061401",
@@ -4103,43 +4118,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.389687,
+          "prob": 0.388999,
           "odd_justa": 2.57
         },
         "ko_tko": {
-          "prob": 0.170653,
-          "odd_justa": 5.86
+          "prob": 0.170316,
+          "odd_justa": 5.87
         },
         "finalizacao": {
-          "prob": 0.033234,
-          "odd_justa": 30.09
+          "prob": 0.033155,
+          "odd_justa": 30.16
         },
         "decisao": {
-          "prob": 0.185799,
-          "odd_justa": 5.38
+          "prob": 0.185527,
+          "odd_justa": 5.39
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.610313,
+          "prob": 0.611001,
           "odd_justa": 1.64
         },
         "ko_tko": {
-          "prob": 0.364742,
+          "prob": 0.365099,
           "odd_justa": 2.74
         },
         "finalizacao": {
-          "prob": 0.078378,
-          "odd_justa": 12.76
+          "prob": 0.078435,
+          "odd_justa": 12.75
         },
         "decisao": {
-          "prob": 0.167193,
-          "odd_justa": 5.98
+          "prob": 0.167467,
+          "odd_justa": 5.97
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4153,43 +4168,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.370859,
-          "odd_justa": 2.7
+          "prob": 0.371112,
+          "odd_justa": 2.69
         },
         "ko_tko": {
-          "prob": 0.106358,
+          "prob": 0.10643,
           "odd_justa": 9.4
         },
         "finalizacao": {
-          "prob": 0.020089,
-          "odd_justa": 49.78
+          "prob": 0.020102,
+          "odd_justa": 49.75
         },
         "decisao": {
-          "prob": 0.244413,
+          "prob": 0.244579,
           "odd_justa": 4.09
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.629141,
+          "prob": 0.628888,
           "odd_justa": 1.59
         },
         "ko_tko": {
-          "prob": 0.249126,
-          "odd_justa": 4.01
+          "prob": 0.249026,
+          "odd_justa": 4.02
         },
         "finalizacao": {
-          "prob": 0.144518,
+          "prob": 0.144459,
           "odd_justa": 6.92
         },
         "decisao": {
-          "prob": 0.235497,
+          "prob": 0.235402,
           "odd_justa": 4.25
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4203,43 +4218,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.604786,
+          "prob": 0.605205,
           "odd_justa": 1.65
         },
         "ko_tko": {
-          "prob": 0.244394,
+          "prob": 0.244564,
           "odd_justa": 4.09
         },
         "finalizacao": {
-          "prob": 0.057517,
-          "odd_justa": 17.39
+          "prob": 0.057557,
+          "odd_justa": 17.37
         },
         "decisao": {
-          "prob": 0.302874,
+          "prob": 0.303084,
           "odd_justa": 3.3
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.395214,
+          "prob": 0.394795,
           "odd_justa": 2.53
         },
         "ko_tko": {
-          "prob": 0.157139,
-          "odd_justa": 6.36
+          "prob": 0.156972,
+          "odd_justa": 6.37
         },
         "finalizacao": {
-          "prob": 0.043051,
-          "odd_justa": 23.23
+          "prob": 0.043005,
+          "odd_justa": 23.25
         },
         "decisao": {
-          "prob": 0.195025,
+          "prob": 0.194818,
           "odd_justa": 5.13
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4253,43 +4268,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.736746,
+          "prob": 0.736633,
           "odd_justa": 1.36
         },
         "ko_tko": {
-          "prob": 0.540498,
+          "prob": 0.540568,
           "odd_justa": 1.85
         },
         "finalizacao": {
-          "prob": 0.075427,
-          "odd_justa": 13.26
+          "prob": 0.075366,
+          "odd_justa": 13.27
         },
         "decisao": {
-          "prob": 0.120821,
-          "odd_justa": 8.28
+          "prob": 0.120698,
+          "odd_justa": 8.29
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.263254,
+          "prob": 0.263367,
           "odd_justa": 3.8
         },
         "ko_tko": {
-          "prob": 0.12828,
-          "odd_justa": 7.8
+          "prob": 0.128431,
+          "odd_justa": 7.79
         },
         "finalizacao": {
-          "prob": 0.053326,
-          "odd_justa": 18.75
+          "prob": 0.053319,
+          "odd_justa": 18.76
         },
         "decisao": {
-          "prob": 0.081648,
+          "prob": 0.081617,
           "odd_justa": 12.25
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4303,43 +4318,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.501065,
+          "prob": 0.500276,
           "odd_justa": 2.0
         },
         "ko_tko": {
-          "prob": 0.208101,
+          "prob": 0.207858,
           "odd_justa": 4.81
         },
         "finalizacao": {
-          "prob": 0.20497,
-          "odd_justa": 4.88
+          "prob": 0.20462,
+          "odd_justa": 4.89
         },
         "decisao": {
-          "prob": 0.087994,
-          "odd_justa": 11.36
+          "prob": 0.087798,
+          "odd_justa": 11.39
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.498935,
+          "prob": 0.499724,
           "odd_justa": 2.0
         },
         "ko_tko": {
-          "prob": 0.227216,
-          "odd_justa": 4.4
+          "prob": 0.227707,
+          "odd_justa": 4.39
         },
         "finalizacao": {
-          "prob": 0.088622,
-          "odd_justa": 11.28
+          "prob": 0.088721,
+          "odd_justa": 11.27
         },
         "decisao": {
-          "prob": 0.183097,
+          "prob": 0.183297,
           "odd_justa": 5.46
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4353,43 +4368,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.570628,
+          "prob": 0.57014,
           "odd_justa": 1.75
         },
         "ko_tko": {
-          "prob": 0.355163,
+          "prob": 0.35486,
           "odd_justa": 2.82
         },
         "finalizacao": {
-          "prob": 0.055169,
-          "odd_justa": 18.13
+          "prob": 0.055121,
+          "odd_justa": 18.14
         },
         "decisao": {
-          "prob": 0.160297,
+          "prob": 0.16016,
           "odd_justa": 6.24
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.429372,
+          "prob": 0.42986,
           "odd_justa": 2.33
         },
         "ko_tko": {
-          "prob": 0.159901,
+          "prob": 0.160083,
           "odd_justa": 6.25
         },
         "finalizacao": {
-          "prob": 0.191792,
+          "prob": 0.19201,
           "odd_justa": 5.21
         },
         "decisao": {
-          "prob": 0.077679,
-          "odd_justa": 12.87
+          "prob": 0.077767,
+          "odd_justa": 12.86
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4403,43 +4418,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.381392,
-          "odd_justa": 2.62
+          "prob": 0.380631,
+          "odd_justa": 2.63
         },
         "ko_tko": {
-          "prob": 0.141399,
-          "odd_justa": 7.07
+          "prob": 0.141117,
+          "odd_justa": 7.09
         },
         "finalizacao": {
-          "prob": 0.077533,
-          "odd_justa": 12.9
+          "prob": 0.077378,
+          "odd_justa": 12.92
         },
         "decisao": {
-          "prob": 0.16246,
-          "odd_justa": 6.16
+          "prob": 0.162135,
+          "odd_justa": 6.17
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.618608,
-          "odd_justa": 1.62
+          "prob": 0.619369,
+          "odd_justa": 1.61
         },
         "ko_tko": {
-          "prob": 0.242166,
-          "odd_justa": 4.13
+          "prob": 0.242465,
+          "odd_justa": 4.12
         },
         "finalizacao": {
-          "prob": 0.037638,
-          "odd_justa": 26.57
+          "prob": 0.037684,
+          "odd_justa": 26.54
         },
         "decisao": {
-          "prob": 0.338803,
+          "prob": 0.33922,
           "odd_justa": 2.95
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4453,43 +4468,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.687661,
+          "prob": 0.687512,
           "odd_justa": 1.45
         },
         "ko_tko": {
-          "prob": 0.122352,
-          "odd_justa": 8.17
+          "prob": 0.122272,
+          "odd_justa": 8.18
         },
         "finalizacao": {
-          "prob": 0.128872,
-          "odd_justa": 7.76
+          "prob": 0.128773,
+          "odd_justa": 7.77
         },
         "decisao": {
-          "prob": 0.436436,
+          "prob": 0.436467,
           "odd_justa": 2.29
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.312339,
+          "prob": 0.312488,
           "odd_justa": 3.2
         },
         "ko_tko": {
-          "prob": 0.029909,
-          "odd_justa": 33.43
+          "prob": 0.029898,
+          "odd_justa": 33.45
         },
         "finalizacao": {
-          "prob": 0.027655,
-          "odd_justa": 36.16
+          "prob": 0.027634,
+          "odd_justa": 36.19
         },
         "decisao": {
-          "prob": 0.254775,
-          "odd_justa": 3.93
+          "prob": 0.254956,
+          "odd_justa": 3.92
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4558,7 +4573,12 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "b",
+      "metodo": "DECISAO",
+      "metodo_original": "Decision - Unanimous",
+      "round": "3"
+    }
   },
   "401936139": {
     "evento_id": "600061401",
@@ -4764,45 +4784,45 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.467504,
-          "odd_justa": 2.14
+          "prob": 0.468403,
+          "odd_justa": 2.13
         },
         "ko_tko": {
-          "prob": 0.145433,
-          "odd_justa": 6.88
+          "prob": 0.145713,
+          "odd_justa": 6.86
         },
         "finalizacao": {
-          "prob": 0.121835,
-          "odd_justa": 8.21
+          "prob": 0.122069,
+          "odd_justa": 8.19
         },
         "decisao": {
-          "prob": 0.200235,
-          "odd_justa": 4.99
+          "prob": 0.20062,
+          "odd_justa": 4.98
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.532496,
+          "prob": 0.531597,
           "odd_justa": 1.88
         },
         "ko_tko": {
-          "prob": 0.228165,
-          "odd_justa": 4.38
+          "prob": 0.227781,
+          "odd_justa": 4.39
         },
         "finalizacao": {
-          "prob": 0.124461,
-          "odd_justa": 8.03
+          "prob": 0.124251,
+          "odd_justa": 8.05
         },
         "decisao": {
-          "prob": 0.179869,
-          "odd_justa": 5.56
+          "prob": 0.179566,
+          "odd_justa": 5.57
         }
       }
     },
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-13T01:56:10.082484+00:00",
+      "consultado_em": "2026-12-14T01:42:04.830579+00:00",
       "a": {
         "atual": 2.3,
         "abertura": 2.3
@@ -4813,7 +4833,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4882,7 +4902,12 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "b",
+      "metodo": "FINALIZACAO",
+      "metodo_original": "Submission",
+      "round": "2"
+    }
   },
   "401937493": {
     "evento_id": "600062900",
@@ -4894,43 +4919,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.491186,
-          "odd_justa": 2.04
+          "prob": 0.492235,
+          "odd_justa": 2.03
         },
         "ko_tko": {
-          "prob": 0.063268,
-          "odd_justa": 15.81
+          "prob": 0.063333,
+          "odd_justa": 15.79
         },
         "finalizacao": {
-          "prob": 0.184078,
-          "odd_justa": 5.43
+          "prob": 0.184432,
+          "odd_justa": 5.42
         },
         "decisao": {
-          "prob": 0.24384,
-          "odd_justa": 4.1
+          "prob": 0.24447,
+          "odd_justa": 4.09
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.508814,
+          "prob": 0.507765,
           "odd_justa": 1.97
         },
         "ko_tko": {
-          "prob": 0.260581,
-          "odd_justa": 3.84
+          "prob": 0.259978,
+          "odd_justa": 3.85
         },
         "finalizacao": {
-          "prob": 0.033798,
-          "odd_justa": 29.59
+          "prob": 0.033691,
+          "odd_justa": 29.68
         },
         "decisao": {
-          "prob": 0.214435,
-          "odd_justa": 4.66
+          "prob": 0.214097,
+          "odd_justa": 4.67
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4944,43 +4969,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.275966,
+          "prob": 0.275894,
           "odd_justa": 3.62
         },
         "ko_tko": {
-          "prob": 0.091335,
+          "prob": 0.091311,
           "odd_justa": 10.95
         },
         "finalizacao": {
-          "prob": 0.042856,
-          "odd_justa": 23.33
+          "prob": 0.042844,
+          "odd_justa": 23.34
         },
         "decisao": {
-          "prob": 0.141776,
-          "odd_justa": 7.05
+          "prob": 0.141739,
+          "odd_justa": 7.06
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.724034,
+          "prob": 0.724106,
           "odd_justa": 1.38
         },
         "ko_tko": {
-          "prob": 0.27472,
+          "prob": 0.274748,
           "odd_justa": 3.64
         },
         "finalizacao": {
-          "prob": 0.176182,
+          "prob": 0.1762,
           "odd_justa": 5.68
         },
         "decisao": {
-          "prob": 0.273131,
+          "prob": 0.273158,
           "odd_justa": 3.66
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4994,43 +5019,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.535559,
-          "odd_justa": 1.87
+          "prob": 0.536469,
+          "odd_justa": 1.86
         },
         "ko_tko": {
-          "prob": 0.386891,
+          "prob": 0.387549,
           "odd_justa": 2.58
         },
         "finalizacao": {
-          "prob": 0.051778,
-          "odd_justa": 19.31
+          "prob": 0.051865,
+          "odd_justa": 19.28
         },
         "decisao": {
-          "prob": 0.096889,
-          "odd_justa": 10.32
+          "prob": 0.097054,
+          "odd_justa": 10.3
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.464441,
-          "odd_justa": 2.15
+          "prob": 0.463531,
+          "odd_justa": 2.16
         },
         "ko_tko": {
-          "prob": 0.147025,
-          "odd_justa": 6.8
+          "prob": 0.146737,
+          "odd_justa": 6.81
         },
         "finalizacao": {
-          "prob": 0.107947,
-          "odd_justa": 9.26
+          "prob": 0.107735,
+          "odd_justa": 9.28
         },
         "decisao": {
-          "prob": 0.20947,
-          "odd_justa": 4.77
+          "prob": 0.209059,
+          "odd_justa": 4.78
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5099,7 +5124,12 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "sem_resultado",
+      "metodo": "OUTRO",
+      "metodo_original": "Could Not Continue",
+      "round": "2"
+    }
   },
   "401937588": {
     "evento_id": "600061401",
@@ -5166,112 +5196,117 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "b",
+      "metodo": "FINALIZACAO",
+      "metodo_original": "Submission",
+      "round": "2"
+    }
   },
   "401931631": {
     "evento_id": "600062191",
     "evento": "UFC 336: Van vs. Kape",
-    "data_evento": "2027-01-30T23:00Z",
+    "data_evento": "2027-01-30T21:00Z",
     "lutador_a": "Joshua Van",
     "lutador_b": "Manel Kape",
     "categoria": "Flyweight",
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.622082,
+          "prob": 0.621254,
           "odd_justa": 1.61
         },
         "ko_tko": {
-          "prob": 0.137923,
-          "odd_justa": 7.25
+          "prob": 0.137554,
+          "odd_justa": 7.27
         },
         "finalizacao": {
-          "prob": 0.03774,
-          "odd_justa": 26.5
+          "prob": 0.037522,
+          "odd_justa": 26.65
         },
         "decisao": {
-          "prob": 0.44642,
+          "prob": 0.446178,
           "odd_justa": 2.24
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.377918,
-          "odd_justa": 2.65
+          "prob": 0.378746,
+          "odd_justa": 2.64
         },
         "ko_tko": {
-          "prob": 0.216496,
-          "odd_justa": 4.62
+          "prob": 0.216793,
+          "odd_justa": 4.61
         },
         "finalizacao": {
-          "prob": 0.035876,
-          "odd_justa": 27.87
+          "prob": 0.035796,
+          "odd_justa": 27.94
         },
         "decisao": {
-          "prob": 0.125546,
-          "odd_justa": 7.97
+          "prob": 0.126157,
+          "odd_justa": 7.93
         }
       }
     },
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-13T01:56:10.082484+00:00",
+      "consultado_em": "2026-12-14T01:42:04.830579+00:00",
       "a": {
-        "atual": 1.8,
+        "atual": 1.81,
         "abertura": 1.86
       },
       "b": {
-        "atual": 2.05,
+        "atual": 2.02,
         "abertura": 1.95
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401930620": {
     "evento_id": "600062191",
     "evento": "UFC 336: Van vs. Kape",
-    "data_evento": "2027-01-30T23:00Z",
+    "data_evento": "2027-01-30T21:00Z",
     "lutador_a": "Carlos Prates",
     "lutador_b": "Michael Morales",
     "categoria": "Welterweight",
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.319343,
-          "odd_justa": 3.13
+          "prob": 0.320552,
+          "odd_justa": 3.12
         },
         "ko_tko": {
-          "prob": 0.190622,
-          "odd_justa": 5.25
+          "prob": 0.191344,
+          "odd_justa": 5.23
         },
         "finalizacao": {
-          "prob": 0.036244,
-          "odd_justa": 27.59
+          "prob": 0.036381,
+          "odd_justa": 27.49
         },
         "decisao": {
-          "prob": 0.092477,
-          "odd_justa": 10.81
+          "prob": 0.092827,
+          "odd_justa": 10.77
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.680657,
+          "prob": 0.679448,
           "odd_justa": 1.47
         },
         "ko_tko": {
-          "prob": 0.292052,
-          "odd_justa": 3.42
+          "prob": 0.291533,
+          "odd_justa": 3.43
         },
         "finalizacao": {
-          "prob": 0.056183,
-          "odd_justa": 17.8
+          "prob": 0.056082,
+          "odd_justa": 17.83
         },
         "decisao": {
-          "prob": 0.332423,
+          "prob": 0.331833,
           "odd_justa": 3.01
         }
       }
@@ -5279,7 +5314,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-13T01:56:10.082484+00:00",
+      "consultado_em": "2026-12-14T01:42:04.830579+00:00",
       "a": {
         "atual": 1.54,
         "abertura": 1.57
@@ -5290,107 +5325,107 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401930621": {
     "evento_id": "600062191",
     "evento": "UFC 336: Van vs. Kape",
-    "data_evento": "2027-01-30T23:00Z",
+    "data_evento": "2027-01-30T21:00Z",
     "lutador_a": "Lance Gibson Jr.",
     "lutador_b": "Michael Johnson",
     "categoria": "Lightweight",
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.593347,
-          "odd_justa": 1.69
+          "prob": 0.59349,
+          "odd_justa": 1.68
         },
         "ko_tko": {
-          "prob": 0.236186,
+          "prob": 0.236243,
           "odd_justa": 4.23
         },
         "finalizacao": {
-          "prob": 0.132951,
+          "prob": 0.132983,
           "odd_justa": 7.52
         },
         "decisao": {
-          "prob": 0.22421,
+          "prob": 0.224264,
           "odd_justa": 4.46
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.406653,
+          "prob": 0.40651,
           "odd_justa": 2.46
         },
         "ko_tko": {
-          "prob": 0.116688,
+          "prob": 0.116647,
           "odd_justa": 8.57
         },
         "finalizacao": {
-          "prob": 0.034639,
-          "odd_justa": 28.87
+          "prob": 0.034627,
+          "odd_justa": 28.88
         },
         "decisao": {
-          "prob": 0.255326,
+          "prob": 0.255237,
           "odd_justa": 3.92
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
   "401936293": {
     "evento_id": "600062191",
     "evento": "UFC 336: Van vs. Kape",
-    "data_evento": "2027-01-30T23:00Z",
+    "data_evento": "2027-01-30T21:00Z",
     "lutador_a": "Marc-Andre Barriault",
     "lutador_b": "Tresean Gore",
     "categoria": "Middleweight",
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.444257,
+          "prob": 0.44402,
           "odd_justa": 2.25
         },
         "ko_tko": {
-          "prob": 0.220046,
-          "odd_justa": 4.54
+          "prob": 0.219929,
+          "odd_justa": 4.55
         },
         "finalizacao": {
-          "prob": 0.051194,
-          "odd_justa": 19.53
+          "prob": 0.051166,
+          "odd_justa": 19.54
         },
         "decisao": {
-          "prob": 0.173017,
+          "prob": 0.172924,
           "odd_justa": 5.78
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.555743,
+          "prob": 0.55598,
           "odd_justa": 1.8
         },
         "ko_tko": {
-          "prob": 0.122698,
+          "prob": 0.12275,
           "odd_justa": 8.15
         },
         "finalizacao": {
-          "prob": 0.191941,
+          "prob": 0.192023,
           "odd_justa": 5.21
         },
         "decisao": {
-          "prob": 0.241104,
+          "prob": 0.241207,
           "odd_justa": 4.15
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5531,7 +5566,12 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "b",
+      "metodo": "DECISAO",
+      "metodo_original": "Decision - Unanimous",
+      "round": "3"
+    }
   },
   "401938970": {
     "evento_id": "600061401",
@@ -5598,7 +5638,12 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "b",
+      "metodo": "DECISAO",
+      "metodo_original": "Decision - Split",
+      "round": "3"
+    }
   },
   "401938971": {
     "evento_id": "600061401",
@@ -5665,7 +5710,12 @@
     },
     "previsto_em": "2026-12-12T03:08:52.527175+00:00",
     "versao_modelo": "elo-logistica-v1",
-    "resultado_real": null
+    "resultado_real": {
+      "vencedor": "a",
+      "metodo": "DECISAO",
+      "metodo_original": "Decision - Unanimous",
+      "round": "3"
+    }
   },
   "401932036": {
     "evento_id": "600062420",
@@ -5677,45 +5727,45 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.688435,
+          "prob": 0.687812,
           "odd_justa": 1.45
         },
         "ko_tko": {
-          "prob": 0.305925,
+          "prob": 0.305648,
           "odd_justa": 3.27
         },
         "finalizacao": {
-          "prob": 0.187405,
+          "prob": 0.187235,
           "odd_justa": 5.34
         },
         "decisao": {
-          "prob": 0.195106,
+          "prob": 0.194929,
           "odd_justa": 5.13
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.311565,
-          "odd_justa": 3.21
+          "prob": 0.312188,
+          "odd_justa": 3.2
         },
         "ko_tko": {
-          "prob": 0.127752,
-          "odd_justa": 7.83
+          "prob": 0.128008,
+          "odd_justa": 7.81
         },
         "finalizacao": {
-          "prob": 0.096974,
-          "odd_justa": 10.31
+          "prob": 0.097168,
+          "odd_justa": 10.29
         },
         "decisao": {
-          "prob": 0.086838,
-          "odd_justa": 11.52
+          "prob": 0.087012,
+          "odd_justa": 11.49
         }
       }
     },
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-13T01:56:10.082484+00:00",
+      "consultado_em": "2026-12-14T01:42:04.830579+00:00",
       "a": {
         "atual": 1.28,
         "abertura": 1.37
@@ -5726,7 +5776,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5740,37 +5790,37 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.365201,
-          "odd_justa": 2.74
+          "prob": 0.365908,
+          "odd_justa": 2.73
         },
         "ko_tko": {
-          "prob": 0.199288,
-          "odd_justa": 5.02
+          "prob": 0.199743,
+          "odd_justa": 5.01
         },
         "finalizacao": {
-          "prob": 0.06839,
-          "odd_justa": 14.62
+          "prob": 0.0685,
+          "odd_justa": 14.6
         },
         "decisao": {
-          "prob": 0.097523,
-          "odd_justa": 10.25
+          "prob": 0.097665,
+          "odd_justa": 10.24
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.634799,
+          "prob": 0.634092,
           "odd_justa": 1.58
         },
         "ko_tko": {
-          "prob": 0.278898,
+          "prob": 0.278718,
           "odd_justa": 3.59
         },
         "finalizacao": {
-          "prob": 0.112517,
-          "odd_justa": 8.89
+          "prob": 0.112349,
+          "odd_justa": 8.9
         },
         "decisao": {
-          "prob": 0.243384,
+          "prob": 0.243025,
           "odd_justa": 4.11
         }
       }
@@ -5778,7 +5828,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-13T01:56:10.082484+00:00",
+      "consultado_em": "2026-12-14T01:42:04.830579+00:00",
       "a": {
         "atual": 2.2,
         "abertura": 2.2
@@ -5789,7 +5839,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5803,43 +5853,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.591484,
+          "prob": 0.590568,
           "odd_justa": 1.69
         },
         "ko_tko": {
-          "prob": 0.311598,
-          "odd_justa": 3.21
+          "prob": 0.311017,
+          "odd_justa": 3.22
         },
         "finalizacao": {
-          "prob": 0.050005,
-          "odd_justa": 20.0
+          "prob": 0.049872,
+          "odd_justa": 20.05
         },
         "decisao": {
-          "prob": 0.229881,
+          "prob": 0.229679,
           "odd_justa": 4.35
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.408516,
-          "odd_justa": 2.45
+          "prob": 0.409432,
+          "odd_justa": 2.44
         },
         "ko_tko": {
-          "prob": 0.150773,
-          "odd_justa": 6.63
+          "prob": 0.151021,
+          "odd_justa": 6.62
         },
         "finalizacao": {
-          "prob": 0.046049,
-          "odd_justa": 21.72
+          "prob": 0.046101,
+          "odd_justa": 21.69
         },
         "decisao": {
-          "prob": 0.211693,
-          "odd_justa": 4.72
+          "prob": 0.21231,
+          "odd_justa": 4.71
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5853,43 +5903,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.26295,
-          "odd_justa": 3.8
+          "prob": 0.262792,
+          "odd_justa": 3.81
         },
         "ko_tko": {
-          "prob": 0.031934,
-          "odd_justa": 31.31
+          "prob": 0.03188,
+          "odd_justa": 31.37
         },
         "finalizacao": {
-          "prob": 0.070374,
-          "odd_justa": 14.21
+          "prob": 0.070312,
+          "odd_justa": 14.22
         },
         "decisao": {
-          "prob": 0.160642,
+          "prob": 0.1606,
           "odd_justa": 6.23
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.73705,
+          "prob": 0.737208,
           "odd_justa": 1.36
         },
         "ko_tko": {
-          "prob": 0.317864,
+          "prob": 0.317846,
           "odd_justa": 3.15
         },
         "finalizacao": {
-          "prob": 0.154176,
+          "prob": 0.15416,
           "odd_justa": 6.49
         },
         "decisao": {
-          "prob": 0.26501,
+          "prob": 0.265202,
           "odd_justa": 3.77
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5903,43 +5953,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.473142,
+          "prob": 0.473395,
           "odd_justa": 2.11
         },
         "ko_tko": {
-          "prob": 0.131622,
-          "odd_justa": 7.6
+          "prob": 0.131692,
+          "odd_justa": 7.59
         },
         "finalizacao": {
-          "prob": 0.086856,
+          "prob": 0.086902,
           "odd_justa": 11.51
         },
         "decisao": {
-          "prob": 0.254664,
-          "odd_justa": 3.93
+          "prob": 0.2548,
+          "odd_justa": 3.92
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.526858,
+          "prob": 0.526605,
           "odd_justa": 1.9
         },
         "ko_tko": {
-          "prob": 0.228195,
+          "prob": 0.228086,
           "odd_justa": 4.38
         },
         "finalizacao": {
-          "prob": 0.138168,
+          "prob": 0.138101,
           "odd_justa": 7.24
         },
         "decisao": {
-          "prob": 0.160496,
+          "prob": 0.160419,
           "odd_justa": 6.23
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5953,43 +6003,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.80369,
+          "prob": 0.803657,
           "odd_justa": 1.24
         },
         "ko_tko": {
-          "prob": 0.365159,
+          "prob": 0.364843,
           "odd_justa": 2.74
         },
         "finalizacao": {
-          "prob": 0.065784,
-          "odd_justa": 15.2
+          "prob": 0.066851,
+          "odd_justa": 14.96
         },
         "decisao": {
-          "prob": 0.372747,
-          "odd_justa": 2.68
+          "prob": 0.371964,
+          "odd_justa": 2.69
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.19631,
+          "prob": 0.196343,
           "odd_justa": 5.09
         },
         "ko_tko": {
-          "prob": 0.051497,
-          "odd_justa": 19.42
+          "prob": 0.051392,
+          "odd_justa": 19.46
         },
         "finalizacao": {
-          "prob": 0.024995,
-          "odd_justa": 40.01
+          "prob": 0.025406,
+          "odd_justa": 39.36
         },
         "decisao": {
-          "prob": 0.119817,
-          "odd_justa": 8.35
+          "prob": 0.119546,
+          "odd_justa": 8.37
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6003,43 +6053,43 @@
     "previsao": {
       "a": {
         "vitoria": {
-          "prob": 0.407357,
+          "prob": 0.407609,
           "odd_justa": 2.45
         },
         "ko_tko": {
-          "prob": 0.190695,
+          "prob": 0.190885,
           "odd_justa": 5.24
         },
         "finalizacao": {
-          "prob": 0.104683,
+          "prob": 0.104724,
           "odd_justa": 9.55
         },
         "decisao": {
-          "prob": 0.111979,
+          "prob": 0.112,
           "odd_justa": 8.93
         }
       },
       "b": {
         "vitoria": {
-          "prob": 0.592643,
+          "prob": 0.592391,
           "odd_justa": 1.69
         },
         "ko_tko": {
-          "prob": 0.317143,
+          "prob": 0.317117,
           "odd_justa": 3.15
         },
         "finalizacao": {
-          "prob": 0.175808,
+          "prob": 0.175697,
           "odd_justa": 5.69
         },
         "decisao": {
-          "prob": 0.099692,
-          "odd_justa": 10.03
+          "prob": 0.099577,
+          "odd_justa": 10.04
         }
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-13T01:56:10.082484+00:00",
+    "previsto_em": "2026-12-14T01:42:04.830579+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   }

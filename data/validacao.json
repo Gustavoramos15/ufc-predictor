@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-13T01:56:10.082484+00:00",
+  "gerado_em": "2026-12-14T01:42:04.830579+00:00",
   "versao_modelo": "elo-logistica-v1",
   "periodos": {
     "treino": "até 2023-01-01 (exclusive)",
@@ -15,28 +15,28 @@
   "teste": {
     "criterio": "lutas em que os dois atletas tinham ao menos 2 lutas no UFC antes",
     "modelo": {
-      "n": 1042,
-      "acuracia": 0.6602687140115163,
-      "log_loss": 0.6314788767229181,
-      "brier": 0.22048979564753157
+      "n": 1051,
+      "acuracia": 0.6584205518553758,
+      "log_loss": 0.6334003211936274,
+      "brier": 0.22136646787802852
     },
     "so_elo": {
-      "n": 1042,
-      "acuracia": 0.5527831094049904,
-      "log_loss": 0.6793460316215888,
-      "brier": 0.24326578936840837
+      "n": 1051,
+      "acuracia": 0.5518553758325404,
+      "log_loss": 0.6802729446583035,
+      "brier": 0.2437068404678213
     },
     "moeda_50_50": {
-      "n": 1042,
+      "n": 1051,
       "acuracia": 0.5,
       "log_loss": 0.6931471805599453,
       "brier": 0.25
     },
     "todas_as_lutas_modelo": {
-      "n": 1553,
-      "acuracia": 0.6342562781712814,
-      "log_loss": 0.6421404684356583,
-      "brier": 0.22538493090471406
+      "n": 1565,
+      "acuracia": 0.6338658146964856,
+      "log_loss": 0.6430691067725534,
+      "brier": 0.22580485210213233
     },
     "calibracao_todas_as_faixas": [
       {
@@ -47,39 +47,39 @@
       },
       {
         "faixa": "20-30%",
-        "n": 138,
-        "prob_media_prevista": 0.26348618519462574,
-        "frequencia_real": 0.18840579710144928
+        "n": 140,
+        "prob_media_prevista": 0.2632711003921117,
+        "frequencia_real": 0.2
       },
       {
         "faixa": "30-40%",
-        "n": 345,
-        "prob_media_prevista": 0.3554367267000098,
-        "frequencia_real": 0.3188405797101449
+        "n": 349,
+        "prob_media_prevista": 0.3558758121509495,
+        "frequencia_real": 0.3209169054441261
       },
       {
         "faixa": "40-50%",
-        "n": 545,
-        "prob_media_prevista": 0.4481195862799193,
-        "frequencia_real": 0.3963302752293578
+        "n": 548,
+        "prob_media_prevista": 0.4481628709556301,
+        "frequencia_real": 0.395985401459854
       },
       {
         "faixa": "50-60%",
-        "n": 545,
-        "prob_media_prevista": 0.5518804137200807,
-        "frequencia_real": 0.6036697247706422
+        "n": 548,
+        "prob_media_prevista": 0.5518371290443699,
+        "frequencia_real": 0.6040145985401459
       },
       {
         "faixa": "60-70%",
-        "n": 345,
-        "prob_media_prevista": 0.6445632732999902,
-        "frequencia_real": 0.6811594202898551
+        "n": 349,
+        "prob_media_prevista": 0.6441241878490506,
+        "frequencia_real": 0.6790830945558739
       },
       {
         "faixa": "70-80%",
-        "n": 138,
-        "prob_media_prevista": 0.7365138148053743,
-        "frequencia_real": 0.8115942028985508
+        "n": 140,
+        "prob_media_prevista": 0.7367288996078883,
+        "frequencia_real": 0.8
       },
       {
         "faixa": "80-90%",
@@ -89,29 +89,29 @@
       }
     ],
     "metodo_dado_vencedor": {
-      "n": 1041,
-      "log_loss_modelo": 0.9331106623801958,
-      "log_loss_media_da_divisao": 0.9887313757799939
+      "n": 1050,
+      "log_loss_modelo": 0.9328012396771882,
+      "log_loss_media_da_divisao": 0.988101130115239
     }
   },
   "coeficientes": {
-    "elo": 0.1547,
-    "experiencia": 0.0924,
-    "forma_recente": -0.0309,
-    "golpes_por_min": 0.1046,
-    "golpes_sofridos_por_min": -0.1896,
-    "precisao_golpes": 0.0947,
-    "defesa_golpes": 0.1183,
-    "quedas_por_15min": 0.1918,
-    "precisao_quedas": -0.0476,
-    "defesa_quedas": 0.0651,
-    "controle": -0.0539,
-    "tentativas_finalizacao_por_15min": -0.0001,
-    "knockdowns_por_15min": -0.0074,
+    "elo": 0.1529,
+    "experiencia": 0.0929,
+    "forma_recente": -0.0306,
+    "golpes_por_min": 0.1033,
+    "golpes_sofridos_por_min": -0.1884,
+    "precisao_golpes": 0.0949,
+    "defesa_golpes": 0.1175,
+    "quedas_por_15min": 0.1906,
+    "precisao_quedas": -0.0468,
+    "defesa_quedas": 0.0663,
+    "controle": -0.0519,
+    "tentativas_finalizacao_por_15min": -0.0009,
+    "knockdowns_por_15min": -0.0069,
     "taxa_vitorias_antes_do_fim": 0.0753,
-    "taxa_derrotas_antes_do_fim": -0.1032,
-    "idade": -0.3307,
-    "envergadura": 0.0799,
-    "inatividade": -0.0374
+    "taxa_derrotas_antes_do_fim": -0.1041,
+    "idade": -0.3301,
+    "envergadura": 0.079,
+    "inatividade": -0.0376
   }
 }
