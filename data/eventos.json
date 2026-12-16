@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-15T07:30:07.093867+00:00",
+  "gerado_em": "2026-12-16T04:42:24.596327+00:00",
   "eventos": [
     {
       "id": "600062421",
@@ -191,7 +191,20 @@
               }
             }
           },
-          "odds_casa": null
+          "odds_casa": {
+            "casa": "DraftKings",
+            "fonte": "ESPN (API não oficial)",
+            "consultado_em": "2026-12-16T04:42:24.596327+00:00",
+            "a": {
+              "atual": 1.95,
+              "abertura": 1.86
+            },
+            "b": {
+              "atual": 1.86,
+              "abertura": 1.95
+            },
+            "total_rounds": null
+          }
         },
         {
           "id": "401934435",
@@ -2262,74 +2275,6 @@
           "status": "STATUS_SCHEDULED",
           "vencedor": null,
           "lutador_a": {
-            "espn_id": "4295192",
-            "nome": "Sean Brady",
-            "cartel_espn": "19-2-0",
-            "pais": "USA",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Sean Brady",
-              "lutas": 11,
-              "vitorias": 9,
-              "derrotas": 2,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 4,
-                "DECISAO": 5,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 2,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2019-10-18",
-              "ultima_luta": "2026-05-09",
-              "ultimos_5": [
-                "V",
-                "D",
-                "V",
-                "V",
-                "V"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1751,
-              "minutos_com_estatisticas": 146.8,
-              "golpes_sig_por_min": 4.079,
-              "golpes_sig_sofridos_por_min": 2.772,
-              "precisao_golpes": 0.532,
-              "defesa_golpes": 0.599,
-              "quedas_por_15min": 3.575,
-              "precisao_quedas": 0.515,
-              "defesa_quedas": 0.867,
-              "controle_por_15min_s": 426.864,
-              "tentativas_finalizacao_por_15min": 0.817,
-              "idade": 34.2,
-              "envergadura_cm": 183
-            },
-            "carreira_mma": {
-              "cartel": "19-2-0",
-              "vitorias": 19,
-              "derrotas": 2,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 3,
-                "finalizacao": 6,
-                "decisao_ou_outro": 10
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 2,
-                "finalizacao": 0,
-                "decisao_ou_outro": 0
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "lutador_b": {
             "espn_id": "4921516",
             "nome": "Gabriel Bonfim",
             "cartel_espn": "20-1-0",
@@ -2397,28 +2342,78 @@
             },
             "medias_fora_ufc": null
           },
+          "lutador_b": {
+            "espn_id": "4295192",
+            "nome": "Sean Brady",
+            "cartel_espn": "19-2-0",
+            "pais": "USA",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Sean Brady",
+              "lutas": 11,
+              "vitorias": 9,
+              "derrotas": 2,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 4,
+                "DECISAO": 5,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 2,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2019-10-18",
+              "ultima_luta": "2026-05-09",
+              "ultimos_5": [
+                "V",
+                "D",
+                "V",
+                "V",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1751,
+              "minutos_com_estatisticas": 146.8,
+              "golpes_sig_por_min": 4.079,
+              "golpes_sig_sofridos_por_min": 2.772,
+              "precisao_golpes": 0.532,
+              "defesa_golpes": 0.599,
+              "quedas_por_15min": 3.575,
+              "precisao_quedas": 0.515,
+              "defesa_quedas": 0.867,
+              "controle_por_15min_s": 426.864,
+              "tentativas_finalizacao_por_15min": 0.817,
+              "idade": 34.2,
+              "envergadura_cm": 183
+            },
+            "carreira_mma": {
+              "cartel": "19-2-0",
+              "vitorias": 19,
+              "derrotas": 2,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 3,
+                "finalizacao": 6,
+                "decisao_ou_outro": 10
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 2,
+                "finalizacao": 0,
+                "decisao_ou_outro": 0
+              }
+            },
+            "medias_fora_ufc": null
+          },
           "avisos": [],
           "previsao_possivel": true,
           "previsao": {
             "a": {
-              "vitoria": {
-                "prob": 0.468403,
-                "odd_justa": 2.13
-              },
-              "ko_tko": {
-                "prob": 0.145713,
-                "odd_justa": 6.86
-              },
-              "finalizacao": {
-                "prob": 0.122069,
-                "odd_justa": 8.19
-              },
-              "decisao": {
-                "prob": 0.20062,
-                "odd_justa": 4.98
-              }
-            },
-            "b": {
               "vitoria": {
                 "prob": 0.531597,
                 "odd_justa": 1.88
@@ -2435,19 +2430,37 @@
                 "prob": 0.179566,
                 "odd_justa": 5.57
               }
+            },
+            "b": {
+              "vitoria": {
+                "prob": 0.468403,
+                "odd_justa": 2.13
+              },
+              "ko_tko": {
+                "prob": 0.145713,
+                "odd_justa": 6.86
+              },
+              "finalizacao": {
+                "prob": 0.122069,
+                "odd_justa": 8.19
+              },
+              "decisao": {
+                "prob": 0.20062,
+                "odd_justa": 4.98
+              }
             }
           },
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-15T07:30:07.093867+00:00",
+            "consultado_em": "2026-12-16T04:42:24.596327+00:00",
             "a": {
-              "atual": 2.3,
-              "abertura": 2.3
-            },
-            "b": {
               "atual": 1.64,
               "abertura": 1.64
+            },
+            "b": {
+              "atual": 2.3,
+              "abertura": 2.3
             },
             "total_rounds": null
           }
@@ -4118,7 +4131,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-15T07:30:07.093867+00:00",
+            "consultado_em": "2026-12-16T04:42:24.596327+00:00",
             "a": {
               "atual": 1.74,
               "abertura": 1.86
@@ -4316,7 +4329,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-15T07:30:07.093867+00:00",
+            "consultado_em": "2026-12-16T04:42:24.596327+00:00",
             "a": {
               "atual": 1.54,
               "abertura": 1.57
@@ -5605,7 +5618,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-15T07:30:07.093867+00:00",
+            "consultado_em": "2026-12-16T04:42:24.596327+00:00",
             "a": {
               "atual": 1.28,
               "abertura": 1.37
@@ -5803,7 +5816,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-15T07:30:07.093867+00:00",
+            "consultado_em": "2026-12-16T04:42:24.596327+00:00",
             "a": {
               "atual": 2.2,
               "abertura": 2.2
@@ -7547,120 +7560,188 @@
           "odds_casa": null
         },
         {
-          "id": "401940409",
+          "id": "401944368",
           "numero": 4,
           "segmento": "principal",
-          "categoria": "Featherweight",
+          "categoria": "W Flyweight",
           "status": "STATUS_SCHEDULED",
           "vencedor": null,
           "lutador_a": {
-            "espn_id": "5369439",
-            "nome": "Taner Trembley",
-            "cartel_espn": "7-1-0",
-            "pais": "USA",
-            "status_dados": "nao_encontrado",
-            "historico_ufc": null,
-            "estatisticas": null,
-            "carreira_mma": {
-              "cartel": "7-1-0",
-              "vitorias": 7,
-              "derrotas": 1,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 2,
-                "finalizacao": 5,
-                "decisao_ou_outro": 0
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 0,
-                "finalizacao": 0,
-                "decisao_ou_outro": 1
-              }
-            },
-            "medias_fora_ufc": {
-              "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
-              "eventos": [
-                "Dana White's Contender Series: Season 10, Week 2"
-              ],
-              "minutos_com_estatisticas": 15.0,
-              "golpes_sig_por_min": 9.2,
-              "precisao_golpes": 0.457,
-              "quedas_por_15min": 1.0,
-              "precisao_quedas": 0.091,
-              "knockdowns_por_15min": 0.0
-            }
-          },
-          "lutador_b": {
-            "espn_id": "5157247",
-            "nome": "Manolo Zecchini",
-            "cartel_espn": "11-5-0",
-            "pais": "Italy",
+            "espn_id": "4608674",
+            "nome": "Manon Fiorot",
+            "cartel_espn": "13-3-0",
+            "pais": "France",
             "status_dados": "ok",
             "historico_ufc": {
-              "nome_ufcstats": "Manolo Zecchini",
-              "lutas": 2,
-              "vitorias": 0,
+              "nome_ufcstats": "Manon Fiorot",
+              "lutas": 10,
+              "vitorias": 8,
               "derrotas": 2,
               "empates": 0,
               "sem_resultado": 0,
               "vitorias_por_metodo": {
-                "KO/TKO": 0,
+                "KO/TKO": 3,
                 "FINALIZACAO": 0,
-                "DECISAO": 0,
+                "DECISAO": 5,
                 "OUTRO": 0
               },
               "derrotas_por_metodo": {
-                "KO/TKO": 2,
+                "KO/TKO": 0,
                 "FINALIZACAO": 0,
-                "DECISAO": 0,
+                "DECISAO": 2,
                 "OUTRO": 0
               },
-              "primeira_luta": "2023-09-02",
-              "ultima_luta": "2026-04-04",
+              "primeira_luta": "2021-01-20",
+              "ultima_luta": "2026-09-12",
               "ultimos_5": [
                 "D",
-                "D"
+                "V",
+                "D",
+                "V",
+                "V"
               ]
             },
             "estatisticas": {
-              "elo": 1439,
-              "minutos_com_estatisticas": 7.8,
-              "golpes_sig_por_min": 3.718,
-              "golpes_sig_sofridos_por_min": 12.821,
-              "precisao_golpes": 0.284,
-              "defesa_golpes": 0.454,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": null,
-              "defesa_quedas": null,
-              "controle_por_15min_s": 28.846,
+              "elo": 1687,
+              "minutos_com_estatisticas": 143.4,
+              "golpes_sig_por_min": 5.566,
+              "golpes_sig_sofridos_por_min": 3.76,
+              "precisao_golpes": 0.409,
+              "defesa_golpes": 0.66,
+              "quedas_por_15min": 0.942,
+              "precisao_quedas": 0.29,
+              "defesa_quedas": 0.875,
+              "controle_por_15min_s": 110.172,
               "tentativas_finalizacao_por_15min": 0.0,
-              "idade": 30.3,
-              "envergadura_cm": 173
+              "idade": 37.0,
+              "envergadura_cm": 165
             },
             "carreira_mma": {
-              "cartel": "11-5-0",
-              "vitorias": 11,
-              "derrotas": 5,
+              "cartel": "13-3-0",
+              "vitorias": 13,
+              "derrotas": 3,
               "empates": 0,
               "vitorias_por_metodo": {
-                "ko_tko": 9,
-                "finalizacao": 1,
-                "decisao_ou_outro": 1
+                "ko_tko": 7,
+                "finalizacao": 0,
+                "decisao_ou_outro": 6
               },
               "derrotas_por_metodo": {
-                "ko_tko": 3,
+                "ko_tko": 0,
+                "finalizacao": 0,
+                "decisao_ou_outro": 3
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "lutador_b": {
+            "espn_id": "4215200",
+            "nome": "Wang Cong",
+            "cartel_espn": "10-2-0",
+            "pais": "China",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Wang Cong",
+              "lutas": 7,
+              "vitorias": 5,
+              "derrotas": 2,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 1,
+                "FINALIZACAO": 0,
+                "DECISAO": 4,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 1,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2024-08-24",
+              "ultima_luta": "2026-10-03",
+              "ultimos_5": [
+                "D",
+                "V",
+                "V",
+                "V",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1601,
+              "minutos_com_estatisticas": 94.8,
+              "golpes_sig_por_min": 6.073,
+              "golpes_sig_sofridos_por_min": 3.226,
+              "precisao_golpes": 0.558,
+              "defesa_golpes": 0.571,
+              "quedas_por_15min": 0.316,
+              "precisao_quedas": 0.667,
+              "defesa_quedas": 0.788,
+              "controle_por_15min_s": 71.639,
+              "tentativas_finalizacao_por_15min": 0.158,
+              "idade": 34.7,
+              "envergadura_cm": 168
+            },
+            "carreira_mma": {
+              "cartel": "10-2-0",
+              "vitorias": 10,
+              "derrotas": 2,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 2,
+                "finalizacao": 2,
+                "decisao_ou_outro": 6
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 0,
                 "finalizacao": 1,
                 "decisao_ou_outro": 1
               }
             },
             "medias_fora_ufc": null
           },
-          "avisos": [
-            "Taner Trembley: sem histórico no UFCStats (provável estreia no UFC ou grafia diferente do nome)."
-          ],
-          "previsao_possivel": false,
-          "previsao": null,
+          "avisos": [],
+          "previsao_possivel": true,
+          "previsao": {
+            "a": {
+              "vitoria": {
+                "prob": 0.559034,
+                "odd_justa": 1.79
+              },
+              "ko_tko": {
+                "prob": 0.119871,
+                "odd_justa": 8.34
+              },
+              "finalizacao": {
+                "prob": 0.108636,
+                "odd_justa": 9.21
+              },
+              "decisao": {
+                "prob": 0.330527,
+                "odd_justa": 3.03
+              }
+            },
+            "b": {
+              "vitoria": {
+                "prob": 0.440966,
+                "odd_justa": 2.27
+              },
+              "ko_tko": {
+                "prob": 0.063385,
+                "odd_justa": 15.78
+              },
+              "finalizacao": {
+                "prob": 0.034315,
+                "odd_justa": 29.14
+              },
+              "decisao": {
+                "prob": 0.343266,
+                "odd_justa": 2.91
+              }
+            }
+          },
           "odds_casa": null
         },
         {
@@ -8155,6 +8236,123 @@
           },
           "avisos": [
             "Cezary Oleksiejczuk: menos de 2 lutas no UFC registradas."
+          ],
+          "previsao_possivel": false,
+          "previsao": null,
+          "odds_casa": null
+        },
+        {
+          "id": "401940409",
+          "numero": 8,
+          "segmento": "preliminar",
+          "categoria": "Featherweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "5369439",
+            "nome": "Taner Trembley",
+            "cartel_espn": "7-1-0",
+            "pais": "USA",
+            "status_dados": "nao_encontrado",
+            "historico_ufc": null,
+            "estatisticas": null,
+            "carreira_mma": {
+              "cartel": "7-1-0",
+              "vitorias": 7,
+              "derrotas": 1,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 2,
+                "finalizacao": 5,
+                "decisao_ou_outro": 0
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 0,
+                "finalizacao": 0,
+                "decisao_ou_outro": 1
+              }
+            },
+            "medias_fora_ufc": {
+              "fonte": "ESPN (lutas transmitidas com estatísticas)",
+              "lutas_com_estatisticas": 1,
+              "eventos": [
+                "Dana White's Contender Series: Season 10, Week 2"
+              ],
+              "minutos_com_estatisticas": 15.0,
+              "golpes_sig_por_min": 9.2,
+              "precisao_golpes": 0.457,
+              "quedas_por_15min": 1.0,
+              "precisao_quedas": 0.091,
+              "knockdowns_por_15min": 0.0
+            }
+          },
+          "lutador_b": {
+            "espn_id": "5157247",
+            "nome": "Manolo Zecchini",
+            "cartel_espn": "11-5-0",
+            "pais": "Italy",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Manolo Zecchini",
+              "lutas": 2,
+              "vitorias": 0,
+              "derrotas": 2,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 2,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2023-09-02",
+              "ultima_luta": "2026-04-04",
+              "ultimos_5": [
+                "D",
+                "D"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1439,
+              "minutos_com_estatisticas": 7.8,
+              "golpes_sig_por_min": 3.718,
+              "golpes_sig_sofridos_por_min": 12.821,
+              "precisao_golpes": 0.284,
+              "defesa_golpes": 0.454,
+              "quedas_por_15min": 0.0,
+              "precisao_quedas": null,
+              "defesa_quedas": null,
+              "controle_por_15min_s": 28.846,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": 30.3,
+              "envergadura_cm": 173
+            },
+            "carreira_mma": {
+              "cartel": "11-5-0",
+              "vitorias": 11,
+              "derrotas": 5,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 9,
+                "finalizacao": 1,
+                "decisao_ou_outro": 1
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 3,
+                "finalizacao": 1,
+                "decisao_ou_outro": 1
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "avisos": [
+            "Taner Trembley: sem histórico no UFCStats (provável estreia no UFC ou grafia diferente do nome)."
           ],
           "previsao_possivel": false,
           "previsao": null,
