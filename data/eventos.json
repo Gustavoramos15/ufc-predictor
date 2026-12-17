@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T02:09:38.991034+00:00",
+  "gerado_em": "2026-12-17T16:25:07.244110+00:00",
   "eventos": [
     {
       "id": "600062421",
@@ -194,7 +194,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-17T02:09:38.991034+00:00",
+            "consultado_em": "2026-12-17T16:25:07.244110+00:00",
             "a": {
               "atual": 2.05,
               "abertura": 1.86
@@ -2453,7 +2453,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-17T02:09:38.991034+00:00",
+            "consultado_em": "2026-12-17T16:25:07.244110+00:00",
             "a": {
               "atual": 1.64,
               "abertura": 1.64
@@ -4131,7 +4131,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-17T02:09:38.991034+00:00",
+            "consultado_em": "2026-12-17T16:25:07.244110+00:00",
             "a": {
               "atual": 1.74,
               "abertura": 1.86
@@ -4329,7 +4329,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-17T02:09:38.991034+00:00",
+            "consultado_em": "2026-12-17T16:25:07.244110+00:00",
             "a": {
               "atual": 1.52,
               "abertura": 1.57
@@ -5618,7 +5618,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-17T02:09:38.991034+00:00",
+            "consultado_em": "2026-12-17T16:25:07.244110+00:00",
             "a": {
               "atual": 1.28,
               "abertura": 1.37
@@ -5816,7 +5816,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-17T02:09:38.991034+00:00",
+            "consultado_em": "2026-12-17T16:25:07.244110+00:00",
             "a": {
               "atual": 2.2,
               "abertura": 2.2
