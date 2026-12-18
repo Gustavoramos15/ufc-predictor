@@ -1,10 +1,10 @@
 {
   "versao_dados": 1,
-  "gerado_em": "2026-12-17T16:25:07.244110+00:00",
+  "gerado_em": "2026-12-18T01:20:03.264953+00:00",
   "historico": {
     "fonte": "UFCStats.com via github.com/Greco1899/scrape_ufc_stats (GPL-3.0)",
     "atualizado_com_sucesso": true,
-    "atualizacao_da_fonte": null,
+    "atualizacao_da_fonte": "2026-12-13T18:03:55Z",
     "luta_mais_recente": "2026-12-12",
     "total_lutas": 9048,
     "total_atletas": 2796
@@ -12,10 +12,10 @@
   "proximos_eventos": {
     "fonte": "ESPN (API pública não oficial)",
     "atualizado_com_sucesso": true,
-    "atualizado_em": "2026-12-17T16:25:07.244110+00:00",
+    "atualizado_em": "2026-12-18T01:20:03.264953+00:00",
     "total_eventos": 5,
-    "total_lutas": 52,
-    "lutas_com_dados_suficientes": 27
+    "total_lutas": 55,
+    "lutas_com_dados_suficientes": 28
   },
   "modelo": {
     "versao": "elo-logistica-v1",
@@ -27,7 +27,7 @@
       "log_loss": 0.6334003211936274,
       "brier": 0.22136646787802852
     },
-    "previsoes_registradas": 99,
+    "previsoes_registradas": 100,
     "aviso": "Probabilidades estimadas por modelo estatístico. Odds justas = 1 / probabilidade; não são cotações de casas de apostas e não garantem resultado."
   },
   "avisos": [
