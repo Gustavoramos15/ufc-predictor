@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T15:26:02.658233+00:00",
+  "gerado_em": "2026-12-20T00:40:15.984664+00:00",
   "eventos": [
     {
       "id": "600062421",
@@ -194,7 +194,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-19T15:26:02.658233+00:00",
+            "consultado_em": "2026-12-20T00:40:15.984664+00:00",
             "a": {
               "atual": 2.14,
               "abertura": 1.86
@@ -2453,7 +2453,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-19T15:26:02.658233+00:00",
+            "consultado_em": "2026-12-20T00:40:15.984664+00:00",
             "a": {
               "atual": 1.67,
               "abertura": 1.64
@@ -4249,13 +4249,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-19T15:26:02.658233+00:00",
+            "consultado_em": "2026-12-20T00:40:15.984664+00:00",
             "a": {
-              "atual": 1.74,
+              "atual": 1.76,
               "abertura": 1.86
             },
             "b": {
-              "atual": 2.14,
+              "atual": 2.1,
               "abertura": 1.95
             },
             "total_rounds": null
@@ -4447,7 +4447,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-19T15:26:02.658233+00:00",
+            "consultado_em": "2026-12-20T00:40:15.984664+00:00",
             "a": {
               "atual": 1.52,
               "abertura": 1.57
@@ -5736,13 +5736,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-19T15:26:02.658233+00:00",
+            "consultado_em": "2026-12-20T00:40:15.984664+00:00",
             "a": {
-              "atual": 1.28,
+              "atual": 1.29,
               "abertura": 1.37
             },
             "b": {
-              "atual": 3.75,
+              "atual": 3.7,
               "abertura": 3.15
             },
             "total_rounds": null
@@ -5934,7 +5934,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-19T15:26:02.658233+00:00",
+            "consultado_em": "2026-12-20T00:40:15.984664+00:00",
             "a": {
               "atual": 2.2,
               "abertura": 2.2
@@ -8787,6 +8787,191 @@
           ],
           "previsao_possivel": false,
           "previsao": null,
+          "odds_casa": null
+        },
+        {
+          "id": "401946505",
+          "numero": 9,
+          "segmento": "preliminar",
+          "categoria": "Middleweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "4012999",
+            "nome": "Michal Oleksiejczuk",
+            "cartel_espn": "22-10-0",
+            "pais": "Poland",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Michal Oleksiejczuk",
+              "lutas": 19,
+              "vitorias": 10,
+              "derrotas": 8,
+              "empates": 0,
+              "sem_resultado": 1,
+              "vitorias_por_metodo": {
+                "KO/TKO": 8,
+                "FINALIZACAO": 0,
+                "DECISAO": 2,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 6,
+                "DECISAO": 2,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2017-12-30",
+              "ultima_luta": "2026-06-27",
+              "ultimos_5": [
+                "D",
+                "V",
+                "V",
+                "V",
+                "D"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1554,
+              "minutos_com_estatisticas": 121.2,
+              "golpes_sig_por_min": 5.725,
+              "golpes_sig_sofridos_por_min": 4.455,
+              "precisao_golpes": 0.528,
+              "defesa_golpes": 0.6,
+              "quedas_por_15min": 0.99,
+              "precisao_quedas": 0.421,
+              "defesa_quedas": 0.529,
+              "controle_por_15min_s": 85.384,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": 32.0,
+              "envergadura_cm": 188
+            },
+            "carreira_mma": {
+              "cartel": "22-10-0",
+              "vitorias": 22,
+              "derrotas": 10,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 16,
+                "finalizacao": 1,
+                "decisao_ou_outro": 5
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 1,
+                "finalizacao": 7,
+                "decisao_ou_outro": 2
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "lutador_b": {
+            "espn_id": "3045887",
+            "nome": "Vicente Luque",
+            "cartel_espn": "24-13-1",
+            "pais": "Brazil",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Vicente Luque",
+              "lutas": 26,
+              "vitorias": 17,
+              "derrotas": 9,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 8,
+                "FINALIZACAO": 7,
+                "DECISAO": 2,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 2,
+                "FINALIZACAO": 1,
+                "DECISAO": 6,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2015-07-12",
+              "ultima_luta": "2026-08-15",
+              "ultimos_5": [
+                "D",
+                "V",
+                "D",
+                "D",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1622,
+              "minutos_com_estatisticas": 251.7,
+              "golpes_sig_por_min": 4.692,
+              "golpes_sig_sofridos_por_min": 5.189,
+              "precisao_golpes": 0.502,
+              "defesa_golpes": 0.516,
+              "quedas_por_15min": 0.834,
+              "precisao_quedas": 0.467,
+              "defesa_quedas": 0.609,
+              "controle_por_15min_s": 124.859,
+              "tentativas_finalizacao_por_15min": 0.715,
+              "idade": 35.2,
+              "envergadura_cm": 190
+            },
+            "carreira_mma": {
+              "cartel": "24-13-1",
+              "vitorias": 24,
+              "derrotas": 13,
+              "empates": 1,
+              "vitorias_por_metodo": {
+                "ko_tko": 11,
+                "finalizacao": 10,
+                "decisao_ou_outro": 3
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 2,
+                "finalizacao": 3,
+                "decisao_ou_outro": 8
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "avisos": [],
+          "previsao_possivel": true,
+          "previsao": {
+            "a": {
+              "vitoria": {
+                "prob": 0.525804,
+                "odd_justa": 1.9
+              },
+              "ko_tko": {
+                "prob": 0.258169,
+                "odd_justa": 3.87
+              },
+              "finalizacao": {
+                "prob": 0.043584,
+                "odd_justa": 22.94
+              },
+              "decisao": {
+                "prob": 0.224051,
+                "odd_justa": 4.46
+              }
+            },
+            "b": {
+              "vitoria": {
+                "prob": 0.474196,
+                "odd_justa": 2.11
+              },
+              "ko_tko": {
+                "prob": 0.127561,
+                "odd_justa": 7.84
+              },
+              "finalizacao": {
+                "prob": 0.245161,
+                "odd_justa": 4.08
+              },
+              "decisao": {
+                "prob": 0.101475,
+                "odd_justa": 9.85
+              }
+            }
+          },
           "odds_casa": null
         }
       ]
