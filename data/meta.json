@@ -1,10 +1,10 @@
 {
   "versao_dados": 1,
-  "gerado_em": "2026-12-23T17:09:20.101852+00:00",
+  "gerado_em": "2026-12-24T02:21:13.170789+00:00",
   "historico": {
     "fonte": "UFCStats.com via github.com/Greco1899/scrape_ufc_stats (GPL-3.0)",
     "atualizado_com_sucesso": true,
-    "atualizacao_da_fonte": "2026-12-13T18:03:55Z",
+    "atualizacao_da_fonte": null,
     "luta_mais_recente": "2026-12-12",
     "total_lutas": 9048,
     "total_atletas": 2796
@@ -12,7 +12,7 @@
   "proximos_eventos": {
     "fonte": "ESPN (API pública não oficial)",
     "atualizado_com_sucesso": true,
-    "atualizado_em": "2026-12-23T17:09:20.101852+00:00",
+    "atualizado_em": "2026-12-24T02:21:13.170789+00:00",
     "total_eventos": 6,
     "total_lutas": 67,
     "lutas_com_dados_suficientes": 36
