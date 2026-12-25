@@ -4156,7 +4156,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-24T17:08:51.631976+00:00",
+      "consultado_em": "2026-12-25T02:20:36.838633+00:00",
       "a": {
         "atual": 2.14,
         "abertura": 1.86
@@ -4167,7 +4167,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4217,7 +4217,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4267,7 +4267,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4317,7 +4317,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4367,7 +4367,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4417,7 +4417,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4467,7 +4467,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4517,7 +4517,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4791,29 +4791,11 @@
     "evento_id": "600062900",
     "evento": "UFC Fight Night: Brady vs. Bonfim",
     "data_evento": "2027-01-23T22:00Z",
-    "lutador_a": "Gabriel Bonfim",
-    "lutador_b": "Sean Brady",
+    "lutador_a": "Sean Brady",
+    "lutador_b": "Gabriel Bonfim",
     "categoria": "Welterweight",
     "previsao": {
       "a": {
-        "vitoria": {
-          "prob": 0.531597,
-          "odd_justa": 1.88
-        },
-        "ko_tko": {
-          "prob": 0.227781,
-          "odd_justa": 4.39
-        },
-        "finalizacao": {
-          "prob": 0.124251,
-          "odd_justa": 8.05
-        },
-        "decisao": {
-          "prob": 0.179566,
-          "odd_justa": 5.57
-        }
-      },
-      "b": {
         "vitoria": {
           "prob": 0.468403,
           "odd_justa": 2.13
@@ -4830,23 +4812,41 @@
           "prob": 0.20062,
           "odd_justa": 4.98
         }
+      },
+      "b": {
+        "vitoria": {
+          "prob": 0.531597,
+          "odd_justa": 1.88
+        },
+        "ko_tko": {
+          "prob": 0.227781,
+          "odd_justa": 4.39
+        },
+        "finalizacao": {
+          "prob": 0.124251,
+          "odd_justa": 8.05
+        },
+        "decisao": {
+          "prob": 0.179566,
+          "odd_justa": 5.57
+        }
       }
     },
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-24T17:08:51.631976+00:00",
+      "consultado_em": "2026-12-25T02:20:36.838633+00:00",
       "a": {
-        "atual": 1.67,
-        "abertura": 1.64
-      },
-      "b": {
         "atual": 2.24,
         "abertura": 2.3
       },
+      "b": {
+        "atual": 1.67,
+        "abertura": 1.64
+      },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -4968,7 +4968,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5018,7 +5018,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5068,7 +5068,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5264,7 +5264,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-24T17:08:51.631976+00:00",
+      "consultado_em": "2026-12-25T02:20:36.838633+00:00",
       "a": {
         "atual": 1.67,
         "abertura": 1.86
@@ -5275,7 +5275,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5327,18 +5327,18 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-24T17:08:51.631976+00:00",
+      "consultado_em": "2026-12-25T02:20:36.838633+00:00",
       "a": {
-        "atual": 1.54,
+        "atual": 1.52,
         "abertura": 1.57
       },
       "b": {
-        "atual": 2.54,
+        "atual": 2.6,
         "abertura": 2.45
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5388,7 +5388,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5438,7 +5438,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5778,7 +5778,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-24T17:08:51.631976+00:00",
+      "consultado_em": "2026-12-25T02:20:36.838633+00:00",
       "a": {
         "atual": 1.29,
         "abertura": 1.37
@@ -5789,7 +5789,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5841,7 +5841,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-24T17:08:51.631976+00:00",
+      "consultado_em": "2026-12-25T02:20:36.838633+00:00",
       "a": {
         "atual": 2.2,
         "abertura": 2.2
@@ -5852,7 +5852,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5902,7 +5902,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -5952,7 +5952,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6002,7 +6002,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6052,7 +6052,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6102,7 +6102,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6152,7 +6152,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6202,7 +6202,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6252,7 +6252,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6302,7 +6302,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6352,7 +6352,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6402,7 +6402,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6454,7 +6454,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-24T17:08:51.631976+00:00",
+      "consultado_em": "2026-12-25T02:20:36.838633+00:00",
       "a": {
         "atual": 1.8,
         "abertura": 1.76
@@ -6465,7 +6465,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6517,7 +6517,7 @@
     "odds_casa": {
       "casa": "DraftKings",
       "fonte": "ESPN (API não oficial)",
-      "consultado_em": "2026-12-24T17:08:51.631976+00:00",
+      "consultado_em": "2026-12-25T02:20:36.838633+00:00",
       "a": {
         "atual": 2.54,
         "abertura": 2.2
@@ -6528,7 +6528,7 @@
       },
       "total_rounds": null
     },
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6578,7 +6578,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6628,7 +6628,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6678,7 +6678,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6728,7 +6728,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   },
@@ -6778,7 +6778,7 @@
       }
     },
     "odds_casa": null,
-    "previsto_em": "2026-12-24T17:08:51.631976+00:00",
+    "previsto_em": "2026-12-25T02:20:36.838633+00:00",
     "versao_modelo": "elo-logistica-v1",
     "resultado_real": null
   }
