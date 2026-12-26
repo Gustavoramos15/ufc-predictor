@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T17:10:12.805709+00:00",
+  "gerado_em": "2026-12-26T02:09:48.733580+00:00",
   "eventos": [
     {
       "id": "600062421",
@@ -194,7 +194,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-25T17:10:12.805709+00:00",
+            "consultado_em": "2026-12-26T02:09:48.733580+00:00",
             "a": {
               "atual": 2.14,
               "abertura": 1.86
@@ -368,193 +368,8 @@
           "odds_casa": null
         },
         {
-          "id": "401936033",
-          "numero": 3,
-          "segmento": "principal",
-          "categoria": "Welterweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
-          "lutador_a": {
-            "espn_id": "3111997",
-            "nome": "Geoff Neal",
-            "cartel_espn": "16-8-0",
-            "pais": "USA",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Geoff Neal",
-              "lutas": 14,
-              "vitorias": 8,
-              "derrotas": 6,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 5,
-                "FINALIZACAO": 1,
-                "DECISAO": 2,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 2,
-                "FINALIZACAO": 1,
-                "DECISAO": 3,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2018-02-18",
-              "ultima_luta": "2026-02-21",
-              "ultimos_5": [
-                "D",
-                "D",
-                "V",
-                "D",
-                "D"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1585,
-              "minutos_com_estatisticas": 137.4,
-              "golpes_sig_por_min": 4.999,
-              "golpes_sig_sofridos_por_min": 5.559,
-              "precisao_golpes": 0.507,
-              "defesa_golpes": 0.57,
-              "quedas_por_15min": 0.546,
-              "precisao_quedas": 0.455,
-              "defesa_quedas": 0.897,
-              "controle_por_15min_s": 130.427,
-              "tentativas_finalizacao_por_15min": 0.109,
-              "idade": 36.4,
-              "envergadura_cm": 190
-            },
-            "carreira_mma": {
-              "cartel": "16-8-0",
-              "vitorias": 16,
-              "derrotas": 8,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 10,
-                "finalizacao": 2,
-                "decisao_ou_outro": 4
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 3,
-                "finalizacao": 2,
-                "decisao_ou_outro": 3
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "lutador_b": {
-            "espn_id": "2984770",
-            "nome": "Chris Curtis",
-            "cartel_espn": "32-13-0",
-            "pais": "USA",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Chris Curtis",
-              "lutas": 12,
-              "vitorias": 6,
-              "derrotas": 5,
-              "empates": 0,
-              "sem_resultado": 1,
-              "vitorias_por_metodo": {
-                "KO/TKO": 3,
-                "FINALIZACAO": 0,
-                "DECISAO": 3,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 1,
-                "FINALIZACAO": 0,
-                "DECISAO": 4,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2021-11-06",
-              "ultima_luta": "2026-03-14",
-              "ultimos_5": [
-                "D",
-                "V",
-                "D",
-                "D",
-                "V"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1555,
-              "minutos_com_estatisticas": 157.3,
-              "golpes_sig_por_min": 5.392,
-              "golpes_sig_sofridos_por_min": 5.786,
-              "precisao_golpes": 0.493,
-              "defesa_golpes": 0.538,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": 0.0,
-              "defesa_quedas": 0.646,
-              "controle_por_15min_s": 17.739,
-              "tentativas_finalizacao_por_15min": 0.0,
-              "idade": 39.5,
-              "envergadura_cm": 190
-            },
-            "carreira_mma": {
-              "cartel": "32-13-0",
-              "vitorias": 32,
-              "derrotas": 13,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 17,
-                "finalizacao": 1,
-                "decisao_ou_outro": 14
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 2,
-                "finalizacao": 1,
-                "decisao_ou_outro": 10
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "avisos": [],
-          "previsao_possivel": true,
-          "previsao": {
-            "a": {
-              "vitoria": {
-                "prob": 0.605205,
-                "odd_justa": 1.65
-              },
-              "ko_tko": {
-                "prob": 0.244564,
-                "odd_justa": 4.09
-              },
-              "finalizacao": {
-                "prob": 0.057557,
-                "odd_justa": 17.37
-              },
-              "decisao": {
-                "prob": 0.303084,
-                "odd_justa": 3.3
-              }
-            },
-            "b": {
-              "vitoria": {
-                "prob": 0.394795,
-                "odd_justa": 2.53
-              },
-              "ko_tko": {
-                "prob": 0.156972,
-                "odd_justa": 6.37
-              },
-              "finalizacao": {
-                "prob": 0.043005,
-                "odd_justa": 23.25
-              },
-              "decisao": {
-                "prob": 0.194818,
-                "odd_justa": 5.13
-              }
-            }
-          },
-          "odds_casa": null
-        },
-        {
           "id": "401934436",
-          "numero": 4,
+          "numero": 3,
           "segmento": "principal",
           "categoria": "Welterweight",
           "status": "STATUS_SCHEDULED",
@@ -738,510 +553,144 @@
           "odds_casa": null
         },
         {
-          "id": "401936034",
-          "numero": 5,
+          "id": "401936033",
+          "numero": 4,
           "segmento": "principal",
-          "categoria": "Heavyweight",
+          "categoria": "Welterweight",
           "status": "STATUS_SCHEDULED",
           "vencedor": null,
           "lutador_a": {
-            "espn_id": "3887606",
-            "nome": "Ryan Spann",
-            "cartel_espn": "24-12-0",
+            "espn_id": "3111997",
+            "nome": "Geoff Neal",
+            "cartel_espn": "16-8-0",
             "pais": "USA",
             "status_dados": "ok",
             "historico_ufc": {
-              "nome_ufcstats": "Ryan Spann",
-              "lutas": 17,
-              "vitorias": 10,
-              "derrotas": 7,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 4,
-                "FINALIZACAO": 4,
-                "DECISAO": 2,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 4,
-                "FINALIZACAO": 2,
-                "DECISAO": 1,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2018-09-22",
-              "ultima_luta": "2026-09-05",
-              "ultimos_5": [
-                "D",
-                "V",
-                "V",
-                "D",
-                "V"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1558,
-              "minutos_com_estatisticas": 104.7,
-              "golpes_sig_por_min": 3.029,
-              "golpes_sig_sofridos_por_min": 4.089,
-              "precisao_golpes": 0.394,
-              "defesa_golpes": 0.422,
-              "quedas_por_15min": 1.146,
-              "precisao_quedas": 0.333,
-              "defesa_quedas": 0.5,
-              "controle_por_15min_s": 202.643,
-              "tentativas_finalizacao_por_15min": 1.576,
-              "idade": 35.4,
-              "envergadura_cm": 201
-            },
-            "carreira_mma": {
-              "cartel": "24-12-0",
-              "vitorias": 24,
-              "derrotas": 12,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 7,
-                "finalizacao": 14,
-                "decisao_ou_outro": 3
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 6,
-                "finalizacao": 3,
-                "decisao_ou_outro": 3
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "lutador_b": {
-            "espn_id": "5080572",
-            "nome": "Louie Sutherland",
-            "cartel_espn": "11-6-0",
-            "pais": "England",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Louie Sutherland",
-              "lutas": 4,
-              "vitorias": 1,
-              "derrotas": 3,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 0,
-                "DECISAO": 1,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 1,
-                "FINALIZACAO": 2,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2025-10-25",
-              "ultima_luta": "2026-08-08",
-              "ultimos_5": [
-                "D",
-                "V",
-                "D",
-                "D"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1453,
-              "minutos_com_estatisticas": 20.0,
-              "golpes_sig_por_min": 1.797,
-              "golpes_sig_sofridos_por_min": 1.947,
-              "precisao_golpes": 0.692,
-              "defesa_golpes": 0.35,
-              "quedas_por_15min": 4.493,
-              "precisao_quedas": 0.4,
-              "defesa_quedas": 0.333,
-              "controle_por_15min_s": 566.057,
-              "tentativas_finalizacao_por_15min": 0.0,
-              "idade": 32.9,
-              "envergadura_cm": 193
-            },
-            "carreira_mma": {
-              "cartel": "11-6-0",
-              "vitorias": 11,
+              "nome_ufcstats": "Geoff Neal",
+              "lutas": 14,
+              "vitorias": 8,
               "derrotas": 6,
               "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 8,
-                "finalizacao": 0,
-                "decisao_ou_outro": 3
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 1,
-                "finalizacao": 2,
-                "decisao_ou_outro": 3
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "avisos": [],
-          "previsao_possivel": true,
-          "previsao": {
-            "a": {
-              "vitoria": {
-                "prob": 0.500276,
-                "odd_justa": 2.0
-              },
-              "ko_tko": {
-                "prob": 0.207858,
-                "odd_justa": 4.81
-              },
-              "finalizacao": {
-                "prob": 0.20462,
-                "odd_justa": 4.89
-              },
-              "decisao": {
-                "prob": 0.087798,
-                "odd_justa": 11.39
-              }
-            },
-            "b": {
-              "vitoria": {
-                "prob": 0.499724,
-                "odd_justa": 2.0
-              },
-              "ko_tko": {
-                "prob": 0.227707,
-                "odd_justa": 4.39
-              },
-              "finalizacao": {
-                "prob": 0.088721,
-                "odd_justa": 11.27
-              },
-              "decisao": {
-                "prob": 0.183297,
-                "odd_justa": 5.46
-              }
-            }
-          },
-          "odds_casa": null
-        },
-        {
-          "id": "401932035",
-          "numero": 6,
-          "segmento": "preliminar",
-          "categoria": "Heavyweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
-          "lutador_a": {
-            "espn_id": "4245094",
-            "nome": "Kennedy Nzechukwu",
-            "cartel_espn": "14-7-1",
-            "pais": "Nigeria",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Kennedy Nzechukwu",
-              "lutas": 16,
-              "vitorias": 8,
-              "derrotas": 7,
-              "empates": 1,
               "sem_resultado": 0,
               "vitorias_por_metodo": {
-                "KO/TKO": 6,
+                "KO/TKO": 5,
                 "FINALIZACAO": 1,
-                "DECISAO": 1,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 3,
-                "FINALIZACAO": 2,
                 "DECISAO": 2,
                 "OUTRO": 0
               },
-              "primeira_luta": "2019-03-30",
-              "ultima_luta": "2026-08-22",
-              "ultimos_5": [
-                "D",
-                "E",
-                "D",
-                "V",
-                "V"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1497,
-              "minutos_com_estatisticas": 134.8,
-              "golpes_sig_por_min": 4.652,
-              "golpes_sig_sofridos_por_min": 4.489,
-              "precisao_golpes": 0.496,
-              "defesa_golpes": 0.512,
-              "quedas_por_15min": 0.557,
-              "precisao_quedas": 0.455,
-              "defesa_quedas": 0.808,
-              "controle_por_15min_s": 160.388,
-              "tentativas_finalizacao_por_15min": 0.223,
-              "idade": 34.6,
-              "envergadura_cm": 211
-            },
-            "carreira_mma": {
-              "cartel": "14-7-1",
-              "vitorias": 14,
-              "derrotas": 7,
-              "empates": 1,
-              "vitorias_por_metodo": {
-                "ko_tko": 10,
-                "finalizacao": 1,
-                "decisao_ou_outro": 3
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 3,
-                "finalizacao": 2,
-                "decisao_ou_outro": 2
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "lutador_b": {
-            "espn_id": "5293987",
-            "nome": "Elisha Ellison",
-            "cartel_espn": "5-3-0",
-            "pais": "USA",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Elisha Ellison",
-              "lutas": 2,
-              "vitorias": 0,
-              "derrotas": 2,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 2,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2025-09-27",
-              "ultima_luta": "2026-07-11",
-              "ultimos_5": [
-                "D",
-                "D"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1439,
-              "minutos_com_estatisticas": 4.4,
-              "golpes_sig_por_min": 3.609,
-              "golpes_sig_sofridos_por_min": 15.789,
-              "precisao_golpes": 0.381,
-              "defesa_golpes": 0.34,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": 0.0,
-              "defesa_quedas": 1.0,
-              "controle_por_15min_s": 43.985,
-              "tentativas_finalizacao_por_15min": 0.0,
-              "idade": 29.9,
-              "envergadura_cm": 198
-            },
-            "carreira_mma": {
-              "cartel": "5-3-0",
-              "vitorias": 5,
-              "derrotas": 3,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 4,
-                "finalizacao": 1,
-                "decisao_ou_outro": 0
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 2,
-                "finalizacao": 1,
-                "decisao_ou_outro": 0
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "avisos": [],
-          "previsao_possivel": true,
-          "previsao": {
-            "a": {
-              "vitoria": {
-                "prob": 0.736633,
-                "odd_justa": 1.36
-              },
-              "ko_tko": {
-                "prob": 0.540568,
-                "odd_justa": 1.85
-              },
-              "finalizacao": {
-                "prob": 0.075366,
-                "odd_justa": 13.27
-              },
-              "decisao": {
-                "prob": 0.120698,
-                "odd_justa": 8.29
-              }
-            },
-            "b": {
-              "vitoria": {
-                "prob": 0.263367,
-                "odd_justa": 3.8
-              },
-              "ko_tko": {
-                "prob": 0.128431,
-                "odd_justa": 7.79
-              },
-              "finalizacao": {
-                "prob": 0.053319,
-                "odd_justa": 18.76
-              },
-              "decisao": {
-                "prob": 0.081617,
-                "odd_justa": 12.25
-              }
-            }
-          },
-          "odds_casa": null
-        },
-        {
-          "id": "401936035",
-          "numero": 7,
-          "segmento": "preliminar",
-          "categoria": "Middleweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
-          "lutador_a": {
-            "espn_id": "4375574",
-            "nome": "Gilbert Urbina",
-            "cartel_espn": "8-5-0",
-            "pais": "USA",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Gilbert Urbina",
-              "lutas": 5,
-              "vitorias": 2,
-              "derrotas": 3,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 2,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
               "derrotas_por_metodo": {
                 "KO/TKO": 2,
                 "FINALIZACAO": 1,
-                "DECISAO": 0,
+                "DECISAO": 3,
                 "OUTRO": 0
               },
-              "primeira_luta": "2021-08-28",
-              "ultima_luta": "2026-08-01",
+              "primeira_luta": "2018-02-18",
+              "ultima_luta": "2026-02-21",
               "ultimos_5": [
-                "V",
                 "D",
                 "D",
                 "V",
+                "D",
                 "D"
               ]
             },
             "estatisticas": {
-              "elo": 1483,
-              "minutos_com_estatisticas": 22.0,
-              "golpes_sig_por_min": 6.677,
-              "golpes_sig_sofridos_por_min": 4.724,
-              "precisao_golpes": 0.579,
-              "defesa_golpes": 0.477,
-              "quedas_por_15min": 2.725,
-              "precisao_quedas": 0.444,
-              "defesa_quedas": 0.0,
-              "controle_por_15min_s": 255.488,
-              "tentativas_finalizacao_por_15min": 0.681,
-              "idade": 30.8,
+              "elo": 1585,
+              "minutos_com_estatisticas": 137.4,
+              "golpes_sig_por_min": 4.999,
+              "golpes_sig_sofridos_por_min": 5.559,
+              "precisao_golpes": 0.507,
+              "defesa_golpes": 0.57,
+              "quedas_por_15min": 0.546,
+              "precisao_quedas": 0.455,
+              "defesa_quedas": 0.897,
+              "controle_por_15min_s": 130.427,
+              "tentativas_finalizacao_por_15min": 0.109,
+              "idade": 36.4,
               "envergadura_cm": 190
             },
             "carreira_mma": {
-              "cartel": "8-5-0",
-              "vitorias": 8,
-              "derrotas": 5,
+              "cartel": "16-8-0",
+              "vitorias": 16,
+              "derrotas": 8,
               "empates": 0,
               "vitorias_por_metodo": {
-                "ko_tko": 3,
+                "ko_tko": 10,
                 "finalizacao": 2,
-                "decisao_ou_outro": 3
+                "decisao_ou_outro": 4
               },
               "derrotas_por_metodo": {
                 "ko_tko": 3,
-                "finalizacao": 1,
-                "decisao_ou_outro": 1
+                "finalizacao": 2,
+                "decisao_ou_outro": 3
               }
             },
             "medias_fora_ufc": null
           },
           "lutador_b": {
-            "espn_id": "4686237",
-            "nome": "Robert Valentin",
-            "cartel_espn": "13-6-0",
-            "pais": "Switzerland",
+            "espn_id": "2984770",
+            "nome": "Chris Curtis",
+            "cartel_espn": "32-13-0",
+            "pais": "USA",
             "status_dados": "ok",
             "historico_ufc": {
-              "nome_ufcstats": "Robert Valentin",
-              "lutas": 5,
-              "vitorias": 2,
-              "derrotas": 3,
+              "nome_ufcstats": "Chris Curtis",
+              "lutas": 12,
+              "vitorias": 6,
+              "derrotas": 5,
               "empates": 0,
-              "sem_resultado": 0,
+              "sem_resultado": 1,
               "vitorias_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 2,
-                "DECISAO": 0,
+                "KO/TKO": 3,
+                "FINALIZACAO": 0,
+                "DECISAO": 3,
                 "OUTRO": 0
               },
               "derrotas_por_metodo": {
-                "KO/TKO": 2,
+                "KO/TKO": 1,
                 "FINALIZACAO": 0,
-                "DECISAO": 1,
+                "DECISAO": 4,
                 "OUTRO": 0
               },
-              "primeira_luta": "2024-08-24",
-              "ultima_luta": "2026-08-01",
+              "primeira_luta": "2021-11-06",
+              "ultima_luta": "2026-03-14",
               "ultimos_5": [
-                "V",
+                "D",
                 "V",
                 "D",
                 "D",
-                "D"
+                "V"
               ]
             },
             "estatisticas": {
-              "elo": 1486,
-              "minutos_com_estatisticas": 29.6,
-              "golpes_sig_por_min": 1.149,
-              "golpes_sig_sofridos_por_min": 2.366,
-              "precisao_golpes": 0.548,
-              "defesa_golpes": 0.327,
-              "quedas_por_15min": 1.014,
-              "precisao_quedas": 0.667,
-              "defesa_quedas": 0.522,
-              "controle_por_15min_s": 189.127,
-              "tentativas_finalizacao_por_15min": 2.535,
-              "idade": 31.8,
-              "envergadura_cm": 196
+              "elo": 1555,
+              "minutos_com_estatisticas": 157.3,
+              "golpes_sig_por_min": 5.392,
+              "golpes_sig_sofridos_por_min": 5.786,
+              "precisao_golpes": 0.493,
+              "defesa_golpes": 0.538,
+              "quedas_por_15min": 0.0,
+              "precisao_quedas": 0.0,
+              "defesa_quedas": 0.646,
+              "controle_por_15min_s": 17.739,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": 39.5,
+              "envergadura_cm": 190
             },
             "carreira_mma": {
-              "cartel": "13-6-0",
-              "vitorias": 13,
-              "derrotas": 6,
+              "cartel": "32-13-0",
+              "vitorias": 32,
+              "derrotas": 13,
               "empates": 0,
               "vitorias_por_metodo": {
-                "ko_tko": 3,
-                "finalizacao": 9,
-                "decisao_ou_outro": 1
+                "ko_tko": 17,
+                "finalizacao": 1,
+                "decisao_ou_outro": 14
               },
               "derrotas_por_metodo": {
-                "ko_tko": 3,
+                "ko_tko": 2,
                 "finalizacao": 1,
-                "decisao_ou_outro": 2
+                "decisao_ou_outro": 10
               }
             },
             "medias_fora_ufc": null
@@ -1251,204 +700,47 @@
           "previsao": {
             "a": {
               "vitoria": {
-                "prob": 0.57014,
-                "odd_justa": 1.75
+                "prob": 0.605205,
+                "odd_justa": 1.65
               },
               "ko_tko": {
-                "prob": 0.35486,
-                "odd_justa": 2.82
+                "prob": 0.244564,
+                "odd_justa": 4.09
               },
               "finalizacao": {
-                "prob": 0.055121,
-                "odd_justa": 18.14
+                "prob": 0.057557,
+                "odd_justa": 17.37
               },
               "decisao": {
-                "prob": 0.16016,
-                "odd_justa": 6.24
+                "prob": 0.303084,
+                "odd_justa": 3.3
               }
             },
             "b": {
               "vitoria": {
-                "prob": 0.42986,
-                "odd_justa": 2.33
+                "prob": 0.394795,
+                "odd_justa": 2.53
               },
               "ko_tko": {
-                "prob": 0.160083,
-                "odd_justa": 6.25
+                "prob": 0.156972,
+                "odd_justa": 6.37
               },
               "finalizacao": {
-                "prob": 0.19201,
-                "odd_justa": 5.21
+                "prob": 0.043005,
+                "odd_justa": 23.25
               },
               "decisao": {
-                "prob": 0.077767,
-                "odd_justa": 12.86
+                "prob": 0.194818,
+                "odd_justa": 5.13
               }
             }
           },
-          "odds_casa": null
-        },
-        {
-          "id": "401936036",
-          "numero": 8,
-          "segmento": "preliminar",
-          "categoria": "Flyweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
-          "lutador_a": {
-            "espn_id": "5099732",
-            "nome": "Alden Coria",
-            "cartel_espn": "13-4-0",
-            "pais": "USA",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Alden Coria",
-              "lutas": 4,
-              "vitorias": 3,
-              "derrotas": 1,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 1,
-                "FINALIZACAO": 0,
-                "DECISAO": 2,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 1,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2025-09-13",
-              "ultima_luta": "2026-10-03",
-              "ultimos_5": [
-                "D",
-                "V",
-                "V",
-                "V"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1539,
-              "minutos_com_estatisticas": 44.0,
-              "golpes_sig_por_min": 3.844,
-              "golpes_sig_sofridos_por_min": 2.502,
-              "precisao_golpes": 0.408,
-              "defesa_golpes": 0.678,
-              "quedas_por_15min": 2.047,
-              "precisao_quedas": 0.545,
-              "defesa_quedas": 0.529,
-              "controle_por_15min_s": 149.09,
-              "tentativas_finalizacao_por_15min": 1.365,
-              "idade": 28.7,
-              "envergadura_cm": 170
-            },
-            "carreira_mma": {
-              "cartel": "13-4-0",
-              "vitorias": 13,
-              "derrotas": 4,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 5,
-                "finalizacao": 4,
-                "decisao_ou_outro": 4
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 1,
-                "finalizacao": 1,
-                "decisao_ou_outro": 2
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "lutador_b": {
-            "espn_id": "5142304",
-            "nome": "Michael Aljarouj",
-            "cartel_espn": "13-4-0",
-            "pais": "France",
-            "status_dados": "insuficiente",
-            "historico_ufc": {
-              "nome_ufcstats": "Michael Aljarouj",
-              "lutas": 1,
-              "vitorias": 0,
-              "derrotas": 1,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 0,
-                "DECISAO": 1,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2026-09-05",
-              "ultima_luta": "2026-09-05",
-              "ultimos_5": [
-                "D"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1468,
-              "minutos_com_estatisticas": 15.0,
-              "golpes_sig_por_min": 0.667,
-              "golpes_sig_sofridos_por_min": 1.867,
-              "precisao_golpes": 0.312,
-              "defesa_golpes": 0.429,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": 0.0,
-              "defesa_quedas": 0.625,
-              "controle_por_15min_s": 264.0,
-              "tentativas_finalizacao_por_15min": 1.0,
-              "idade": 29.4,
-              "envergadura_cm": null
-            },
-            "carreira_mma": {
-              "cartel": "13-4-0",
-              "vitorias": 13,
-              "derrotas": 4,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 7,
-                "finalizacao": 3,
-                "decisao_ou_outro": 3
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 2,
-                "finalizacao": 0,
-                "decisao_ou_outro": 2
-              }
-            },
-            "medias_fora_ufc": {
-              "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
-              "eventos": [
-                "UFC Fight Night: Hooker vs. Parnasse"
-              ],
-              "minutos_com_estatisticas": 15.0,
-              "golpes_sig_por_min": 0.667,
-              "precisao_golpes": 0.312,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": 0.0,
-              "knockdowns_por_15min": 0.0
-            }
-          },
-          "avisos": [
-            "Michael Aljarouj: menos de 2 lutas no UFC registradas."
-          ],
-          "previsao_possivel": false,
-          "previsao": null,
           "odds_casa": null
         },
         {
           "id": "401936037",
-          "numero": 9,
-          "segmento": "preliminar",
+          "numero": 5,
+          "segmento": "principal",
           "categoria": "Lightweight",
           "status": "STATUS_SCHEDULED",
           "vencedor": null,
@@ -1632,8 +924,8 @@
         },
         {
           "id": "401936038",
-          "numero": 10,
-          "segmento": "preliminar",
+          "numero": 6,
+          "segmento": "principal",
           "categoria": "Lightweight",
           "status": "STATUS_SCHEDULED",
           "vencedor": null,
@@ -1761,165 +1053,8 @@
           "odds_casa": null
         },
         {
-          "id": "401936039",
-          "numero": 11,
-          "segmento": "preliminar",
-          "categoria": "Bantamweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
-          "lutador_a": {
-            "espn_id": "5369414",
-            "nome": "John Garza",
-            "cartel_espn": "6-2-0",
-            "pais": "USA",
-            "status_dados": "insuficiente",
-            "historico_ufc": {
-              "nome_ufcstats": "John Garza",
-              "lutas": 1,
-              "vitorias": 0,
-              "derrotas": 1,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 0,
-                "DECISAO": 1,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2026-07-11",
-              "ultima_luta": "2026-07-11",
-              "ultimos_5": [
-                "D"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1483,
-              "minutos_com_estatisticas": 15.0,
-              "golpes_sig_por_min": 5.467,
-              "golpes_sig_sofridos_por_min": 5.733,
-              "precisao_golpes": 0.439,
-              "defesa_golpes": 0.358,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": null,
-              "defesa_quedas": 0.773,
-              "controle_por_15min_s": 13.0,
-              "tentativas_finalizacao_por_15min": 0.0,
-              "idade": 24.2,
-              "envergadura_cm": 173
-            },
-            "carreira_mma": {
-              "cartel": "6-2-0",
-              "vitorias": 6,
-              "derrotas": 2,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 3,
-                "finalizacao": 1,
-                "decisao_ou_outro": 2
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 1,
-                "finalizacao": 0,
-                "decisao_ou_outro": 1
-              }
-            },
-            "medias_fora_ufc": {
-              "fonte": "ESPN (lutas transmitidas com estatísticas)",
-              "lutas_com_estatisticas": 1,
-              "eventos": [
-                "UFC 329: McGregor vs. Holloway 2"
-              ],
-              "minutos_com_estatisticas": 15.0,
-              "golpes_sig_por_min": 5.467,
-              "precisao_golpes": 0.439,
-              "quedas_por_15min": 0.0,
-              "precisao_quedas": null,
-              "knockdowns_por_15min": 0.0
-            }
-          },
-          "lutador_b": {
-            "espn_id": "5068617",
-            "nome": "Toshiomi Kazama",
-            "cartel_espn": "11-5-0",
-            "pais": "Japan",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Toshiomi Kazama",
-              "lutas": 4,
-              "vitorias": 1,
-              "derrotas": 3,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 1,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 3,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2023-02-04",
-              "ultima_luta": "2025-08-09",
-              "ultimos_5": [
-                "D",
-                "V",
-                "D",
-                "D"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1444,
-              "minutos_com_estatisticas": 15.9,
-              "golpes_sig_por_min": 1.321,
-              "golpes_sig_sofridos_por_min": 7.484,
-              "precisao_golpes": 0.457,
-              "defesa_golpes": 0.36,
-              "quedas_por_15min": 1.887,
-              "precisao_quedas": 0.167,
-              "defesa_quedas": null,
-              "controle_por_15min_s": 249.057,
-              "tentativas_finalizacao_por_15min": 1.887,
-              "idade": 29.7,
-              "envergadura_cm": 175
-            },
-            "carreira_mma": {
-              "cartel": "11-5-0",
-              "vitorias": 11,
-              "derrotas": 5,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 3,
-                "finalizacao": 6,
-                "decisao_ou_outro": 2
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 4,
-                "finalizacao": 0,
-                "decisao_ou_outro": 1
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "avisos": [
-            "John Garza: menos de 2 lutas no UFC registradas."
-          ],
-          "previsao_possivel": false,
-          "previsao": null,
-          "odds_casa": null
-        },
-        {
           "id": "401936040",
-          "numero": 12,
+          "numero": 7,
           "segmento": "preliminar",
           "categoria": "Heavyweight",
           "status": "STATUS_SCHEDULED",
@@ -2074,8 +1209,716 @@
           "odds_casa": null
         },
         {
+          "id": "401936035",
+          "numero": 8,
+          "segmento": "preliminar",
+          "categoria": "Middleweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "4375574",
+            "nome": "Gilbert Urbina",
+            "cartel_espn": "8-5-0",
+            "pais": "USA",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Gilbert Urbina",
+              "lutas": 5,
+              "vitorias": 2,
+              "derrotas": 3,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 2,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 2,
+                "FINALIZACAO": 1,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2021-08-28",
+              "ultima_luta": "2026-08-01",
+              "ultimos_5": [
+                "V",
+                "D",
+                "D",
+                "V",
+                "D"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1483,
+              "minutos_com_estatisticas": 22.0,
+              "golpes_sig_por_min": 6.677,
+              "golpes_sig_sofridos_por_min": 4.724,
+              "precisao_golpes": 0.579,
+              "defesa_golpes": 0.477,
+              "quedas_por_15min": 2.725,
+              "precisao_quedas": 0.444,
+              "defesa_quedas": 0.0,
+              "controle_por_15min_s": 255.488,
+              "tentativas_finalizacao_por_15min": 0.681,
+              "idade": 30.8,
+              "envergadura_cm": 190
+            },
+            "carreira_mma": {
+              "cartel": "8-5-0",
+              "vitorias": 8,
+              "derrotas": 5,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 3,
+                "finalizacao": 2,
+                "decisao_ou_outro": 3
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 3,
+                "finalizacao": 1,
+                "decisao_ou_outro": 1
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "lutador_b": {
+            "espn_id": "4686237",
+            "nome": "Robert Valentin",
+            "cartel_espn": "13-6-0",
+            "pais": "Switzerland",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Robert Valentin",
+              "lutas": 5,
+              "vitorias": 2,
+              "derrotas": 3,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 2,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 2,
+                "FINALIZACAO": 0,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2024-08-24",
+              "ultima_luta": "2026-08-01",
+              "ultimos_5": [
+                "V",
+                "V",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1486,
+              "minutos_com_estatisticas": 29.6,
+              "golpes_sig_por_min": 1.149,
+              "golpes_sig_sofridos_por_min": 2.366,
+              "precisao_golpes": 0.548,
+              "defesa_golpes": 0.327,
+              "quedas_por_15min": 1.014,
+              "precisao_quedas": 0.667,
+              "defesa_quedas": 0.522,
+              "controle_por_15min_s": 189.127,
+              "tentativas_finalizacao_por_15min": 2.535,
+              "idade": 31.8,
+              "envergadura_cm": 196
+            },
+            "carreira_mma": {
+              "cartel": "13-6-0",
+              "vitorias": 13,
+              "derrotas": 6,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 3,
+                "finalizacao": 9,
+                "decisao_ou_outro": 1
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 3,
+                "finalizacao": 1,
+                "decisao_ou_outro": 2
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "avisos": [],
+          "previsao_possivel": true,
+          "previsao": {
+            "a": {
+              "vitoria": {
+                "prob": 0.57014,
+                "odd_justa": 1.75
+              },
+              "ko_tko": {
+                "prob": 0.35486,
+                "odd_justa": 2.82
+              },
+              "finalizacao": {
+                "prob": 0.055121,
+                "odd_justa": 18.14
+              },
+              "decisao": {
+                "prob": 0.16016,
+                "odd_justa": 6.24
+              }
+            },
+            "b": {
+              "vitoria": {
+                "prob": 0.42986,
+                "odd_justa": 2.33
+              },
+              "ko_tko": {
+                "prob": 0.160083,
+                "odd_justa": 6.25
+              },
+              "finalizacao": {
+                "prob": 0.19201,
+                "odd_justa": 5.21
+              },
+              "decisao": {
+                "prob": 0.077767,
+                "odd_justa": 12.86
+              }
+            }
+          },
+          "odds_casa": null
+        },
+        {
+          "id": "401936034",
+          "numero": 9,
+          "segmento": "preliminar",
+          "categoria": "Heavyweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "3887606",
+            "nome": "Ryan Spann",
+            "cartel_espn": "24-12-0",
+            "pais": "USA",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Ryan Spann",
+              "lutas": 17,
+              "vitorias": 10,
+              "derrotas": 7,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 4,
+                "FINALIZACAO": 4,
+                "DECISAO": 2,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 4,
+                "FINALIZACAO": 2,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2018-09-22",
+              "ultima_luta": "2026-09-05",
+              "ultimos_5": [
+                "D",
+                "V",
+                "V",
+                "D",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1558,
+              "minutos_com_estatisticas": 104.7,
+              "golpes_sig_por_min": 3.029,
+              "golpes_sig_sofridos_por_min": 4.089,
+              "precisao_golpes": 0.394,
+              "defesa_golpes": 0.422,
+              "quedas_por_15min": 1.146,
+              "precisao_quedas": 0.333,
+              "defesa_quedas": 0.5,
+              "controle_por_15min_s": 202.643,
+              "tentativas_finalizacao_por_15min": 1.576,
+              "idade": 35.4,
+              "envergadura_cm": 201
+            },
+            "carreira_mma": {
+              "cartel": "24-12-0",
+              "vitorias": 24,
+              "derrotas": 12,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 7,
+                "finalizacao": 14,
+                "decisao_ou_outro": 3
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 6,
+                "finalizacao": 3,
+                "decisao_ou_outro": 3
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "lutador_b": {
+            "espn_id": "5080572",
+            "nome": "Louie Sutherland",
+            "cartel_espn": "11-6-0",
+            "pais": "England",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Louie Sutherland",
+              "lutas": 4,
+              "vitorias": 1,
+              "derrotas": 3,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 0,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 1,
+                "FINALIZACAO": 2,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2025-10-25",
+              "ultima_luta": "2026-08-08",
+              "ultimos_5": [
+                "D",
+                "V",
+                "D",
+                "D"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1453,
+              "minutos_com_estatisticas": 20.0,
+              "golpes_sig_por_min": 1.797,
+              "golpes_sig_sofridos_por_min": 1.947,
+              "precisao_golpes": 0.692,
+              "defesa_golpes": 0.35,
+              "quedas_por_15min": 4.493,
+              "precisao_quedas": 0.4,
+              "defesa_quedas": 0.333,
+              "controle_por_15min_s": 566.057,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": 32.9,
+              "envergadura_cm": 193
+            },
+            "carreira_mma": {
+              "cartel": "11-6-0",
+              "vitorias": 11,
+              "derrotas": 6,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 8,
+                "finalizacao": 0,
+                "decisao_ou_outro": 3
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 1,
+                "finalizacao": 2,
+                "decisao_ou_outro": 3
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "avisos": [],
+          "previsao_possivel": true,
+          "previsao": {
+            "a": {
+              "vitoria": {
+                "prob": 0.500276,
+                "odd_justa": 2.0
+              },
+              "ko_tko": {
+                "prob": 0.207858,
+                "odd_justa": 4.81
+              },
+              "finalizacao": {
+                "prob": 0.20462,
+                "odd_justa": 4.89
+              },
+              "decisao": {
+                "prob": 0.087798,
+                "odd_justa": 11.39
+              }
+            },
+            "b": {
+              "vitoria": {
+                "prob": 0.499724,
+                "odd_justa": 2.0
+              },
+              "ko_tko": {
+                "prob": 0.227707,
+                "odd_justa": 4.39
+              },
+              "finalizacao": {
+                "prob": 0.088721,
+                "odd_justa": 11.27
+              },
+              "decisao": {
+                "prob": 0.183297,
+                "odd_justa": 5.46
+              }
+            }
+          },
+          "odds_casa": null
+        },
+        {
+          "id": "401936036",
+          "numero": 10,
+          "segmento": "preliminar",
+          "categoria": "Flyweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "5099732",
+            "nome": "Alden Coria",
+            "cartel_espn": "13-4-0",
+            "pais": "USA",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Alden Coria",
+              "lutas": 4,
+              "vitorias": 3,
+              "derrotas": 1,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 1,
+                "FINALIZACAO": 0,
+                "DECISAO": 2,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 1,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2025-09-13",
+              "ultima_luta": "2026-10-03",
+              "ultimos_5": [
+                "D",
+                "V",
+                "V",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1539,
+              "minutos_com_estatisticas": 44.0,
+              "golpes_sig_por_min": 3.844,
+              "golpes_sig_sofridos_por_min": 2.502,
+              "precisao_golpes": 0.408,
+              "defesa_golpes": 0.678,
+              "quedas_por_15min": 2.047,
+              "precisao_quedas": 0.545,
+              "defesa_quedas": 0.529,
+              "controle_por_15min_s": 149.09,
+              "tentativas_finalizacao_por_15min": 1.365,
+              "idade": 28.7,
+              "envergadura_cm": 170
+            },
+            "carreira_mma": {
+              "cartel": "13-4-0",
+              "vitorias": 13,
+              "derrotas": 4,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 5,
+                "finalizacao": 4,
+                "decisao_ou_outro": 4
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 1,
+                "finalizacao": 1,
+                "decisao_ou_outro": 2
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "lutador_b": {
+            "espn_id": "5142304",
+            "nome": "Michael Aljarouj",
+            "cartel_espn": "13-4-0",
+            "pais": "France",
+            "status_dados": "insuficiente",
+            "historico_ufc": {
+              "nome_ufcstats": "Michael Aljarouj",
+              "lutas": 1,
+              "vitorias": 0,
+              "derrotas": 1,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 0,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2026-09-05",
+              "ultima_luta": "2026-09-05",
+              "ultimos_5": [
+                "D"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1468,
+              "minutos_com_estatisticas": 15.0,
+              "golpes_sig_por_min": 0.667,
+              "golpes_sig_sofridos_por_min": 1.867,
+              "precisao_golpes": 0.312,
+              "defesa_golpes": 0.429,
+              "quedas_por_15min": 0.0,
+              "precisao_quedas": 0.0,
+              "defesa_quedas": 0.625,
+              "controle_por_15min_s": 264.0,
+              "tentativas_finalizacao_por_15min": 1.0,
+              "idade": 29.4,
+              "envergadura_cm": null
+            },
+            "carreira_mma": {
+              "cartel": "13-4-0",
+              "vitorias": 13,
+              "derrotas": 4,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 7,
+                "finalizacao": 3,
+                "decisao_ou_outro": 3
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 2,
+                "finalizacao": 0,
+                "decisao_ou_outro": 2
+              }
+            },
+            "medias_fora_ufc": {
+              "fonte": "ESPN (lutas transmitidas com estatísticas)",
+              "lutas_com_estatisticas": 1,
+              "eventos": [
+                "UFC Fight Night: Hooker vs. Parnasse"
+              ],
+              "minutos_com_estatisticas": 15.0,
+              "golpes_sig_por_min": 0.667,
+              "precisao_golpes": 0.312,
+              "quedas_por_15min": 0.0,
+              "precisao_quedas": 0.0,
+              "knockdowns_por_15min": 0.0
+            }
+          },
+          "avisos": [
+            "Michael Aljarouj: menos de 2 lutas no UFC registradas."
+          ],
+          "previsao_possivel": false,
+          "previsao": null,
+          "odds_casa": null
+        },
+        {
+          "id": "401932035",
+          "numero": 11,
+          "segmento": "preliminar",
+          "categoria": "Heavyweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "4245094",
+            "nome": "Kennedy Nzechukwu",
+            "cartel_espn": "14-7-1",
+            "pais": "Nigeria",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Kennedy Nzechukwu",
+              "lutas": 16,
+              "vitorias": 8,
+              "derrotas": 7,
+              "empates": 1,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 6,
+                "FINALIZACAO": 1,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 3,
+                "FINALIZACAO": 2,
+                "DECISAO": 2,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2019-03-30",
+              "ultima_luta": "2026-08-22",
+              "ultimos_5": [
+                "D",
+                "E",
+                "D",
+                "V",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1497,
+              "minutos_com_estatisticas": 134.8,
+              "golpes_sig_por_min": 4.652,
+              "golpes_sig_sofridos_por_min": 4.489,
+              "precisao_golpes": 0.496,
+              "defesa_golpes": 0.512,
+              "quedas_por_15min": 0.557,
+              "precisao_quedas": 0.455,
+              "defesa_quedas": 0.808,
+              "controle_por_15min_s": 160.388,
+              "tentativas_finalizacao_por_15min": 0.223,
+              "idade": 34.6,
+              "envergadura_cm": 211
+            },
+            "carreira_mma": {
+              "cartel": "14-7-1",
+              "vitorias": 14,
+              "derrotas": 7,
+              "empates": 1,
+              "vitorias_por_metodo": {
+                "ko_tko": 10,
+                "finalizacao": 1,
+                "decisao_ou_outro": 3
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 3,
+                "finalizacao": 2,
+                "decisao_ou_outro": 2
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "lutador_b": {
+            "espn_id": "5293987",
+            "nome": "Elisha Ellison",
+            "cartel_espn": "5-3-0",
+            "pais": "USA",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Elisha Ellison",
+              "lutas": 2,
+              "vitorias": 0,
+              "derrotas": 2,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 2,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2025-09-27",
+              "ultima_luta": "2026-07-11",
+              "ultimos_5": [
+                "D",
+                "D"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1439,
+              "minutos_com_estatisticas": 4.4,
+              "golpes_sig_por_min": 3.609,
+              "golpes_sig_sofridos_por_min": 15.789,
+              "precisao_golpes": 0.381,
+              "defesa_golpes": 0.34,
+              "quedas_por_15min": 0.0,
+              "precisao_quedas": 0.0,
+              "defesa_quedas": 1.0,
+              "controle_por_15min_s": 43.985,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": 29.9,
+              "envergadura_cm": 198
+            },
+            "carreira_mma": {
+              "cartel": "5-3-0",
+              "vitorias": 5,
+              "derrotas": 3,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 4,
+                "finalizacao": 1,
+                "decisao_ou_outro": 0
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 2,
+                "finalizacao": 1,
+                "decisao_ou_outro": 0
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "avisos": [],
+          "previsao_possivel": true,
+          "previsao": {
+            "a": {
+              "vitoria": {
+                "prob": 0.736633,
+                "odd_justa": 1.36
+              },
+              "ko_tko": {
+                "prob": 0.540568,
+                "odd_justa": 1.85
+              },
+              "finalizacao": {
+                "prob": 0.075366,
+                "odd_justa": 13.27
+              },
+              "decisao": {
+                "prob": 0.120698,
+                "odd_justa": 8.29
+              }
+            },
+            "b": {
+              "vitoria": {
+                "prob": 0.263367,
+                "odd_justa": 3.8
+              },
+              "ko_tko": {
+                "prob": 0.128431,
+                "odd_justa": 7.79
+              },
+              "finalizacao": {
+                "prob": 0.053319,
+                "odd_justa": 18.76
+              },
+              "decisao": {
+                "prob": 0.081617,
+                "odd_justa": 12.25
+              }
+            }
+          },
+          "odds_casa": null
+        },
+        {
           "id": "401936041",
-          "numero": 13,
+          "numero": 12,
           "segmento": "preliminar",
           "categoria": "W Strawweight",
           "status": "STATUS_SCHEDULED",
@@ -2256,6 +2099,163 @@
               }
             }
           },
+          "odds_casa": null
+        },
+        {
+          "id": "401936039",
+          "numero": 13,
+          "segmento": "preliminar",
+          "categoria": "Bantamweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "5369414",
+            "nome": "John Garza",
+            "cartel_espn": "6-2-0",
+            "pais": "USA",
+            "status_dados": "insuficiente",
+            "historico_ufc": {
+              "nome_ufcstats": "John Garza",
+              "lutas": 1,
+              "vitorias": 0,
+              "derrotas": 1,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 0,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2026-07-11",
+              "ultima_luta": "2026-07-11",
+              "ultimos_5": [
+                "D"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1483,
+              "minutos_com_estatisticas": 15.0,
+              "golpes_sig_por_min": 5.467,
+              "golpes_sig_sofridos_por_min": 5.733,
+              "precisao_golpes": 0.439,
+              "defesa_golpes": 0.358,
+              "quedas_por_15min": 0.0,
+              "precisao_quedas": null,
+              "defesa_quedas": 0.773,
+              "controle_por_15min_s": 13.0,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": 24.2,
+              "envergadura_cm": 173
+            },
+            "carreira_mma": {
+              "cartel": "6-2-0",
+              "vitorias": 6,
+              "derrotas": 2,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 3,
+                "finalizacao": 1,
+                "decisao_ou_outro": 2
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 1,
+                "finalizacao": 0,
+                "decisao_ou_outro": 1
+              }
+            },
+            "medias_fora_ufc": {
+              "fonte": "ESPN (lutas transmitidas com estatísticas)",
+              "lutas_com_estatisticas": 1,
+              "eventos": [
+                "UFC 329: McGregor vs. Holloway 2"
+              ],
+              "minutos_com_estatisticas": 15.0,
+              "golpes_sig_por_min": 5.467,
+              "precisao_golpes": 0.439,
+              "quedas_por_15min": 0.0,
+              "precisao_quedas": null,
+              "knockdowns_por_15min": 0.0
+            }
+          },
+          "lutador_b": {
+            "espn_id": "5068617",
+            "nome": "Toshiomi Kazama",
+            "cartel_espn": "11-5-0",
+            "pais": "Japan",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Toshiomi Kazama",
+              "lutas": 4,
+              "vitorias": 1,
+              "derrotas": 3,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 1,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 3,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2023-02-04",
+              "ultima_luta": "2025-08-09",
+              "ultimos_5": [
+                "D",
+                "V",
+                "D",
+                "D"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1444,
+              "minutos_com_estatisticas": 15.9,
+              "golpes_sig_por_min": 1.321,
+              "golpes_sig_sofridos_por_min": 7.484,
+              "precisao_golpes": 0.457,
+              "defesa_golpes": 0.36,
+              "quedas_por_15min": 1.887,
+              "precisao_quedas": 0.167,
+              "defesa_quedas": null,
+              "controle_por_15min_s": 249.057,
+              "tentativas_finalizacao_por_15min": 1.887,
+              "idade": 29.7,
+              "envergadura_cm": 175
+            },
+            "carreira_mma": {
+              "cartel": "11-5-0",
+              "vitorias": 11,
+              "derrotas": 5,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 3,
+                "finalizacao": 6,
+                "decisao_ou_outro": 2
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 4,
+                "finalizacao": 0,
+                "decisao_ou_outro": 1
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "avisos": [
+            "John Garza: menos de 2 lutas no UFC registradas."
+          ],
+          "previsao_possivel": false,
+          "previsao": null,
           "odds_casa": null
         }
       ]
@@ -2453,7 +2453,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-25T17:10:12.805709+00:00",
+            "consultado_em": "2026-12-26T02:09:48.733580+00:00",
             "a": {
               "atual": 2.24,
               "abertura": 2.3
@@ -4249,7 +4249,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-25T17:10:12.805709+00:00",
+            "consultado_em": "2026-12-26T02:09:48.733580+00:00",
             "a": {
               "atual": 1.67,
               "abertura": 1.86
@@ -4447,7 +4447,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-25T17:10:12.805709+00:00",
+            "consultado_em": "2026-12-26T02:09:48.733580+00:00",
             "a": {
               "atual": 1.52,
               "abertura": 1.57
@@ -5736,7 +5736,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-25T17:10:12.805709+00:00",
+            "consultado_em": "2026-12-26T02:09:48.733580+00:00",
             "a": {
               "atual": 1.29,
               "abertura": 1.37
@@ -5934,7 +5934,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-25T17:10:12.805709+00:00",
+            "consultado_em": "2026-12-26T02:09:48.733580+00:00",
             "a": {
               "atual": 2.2,
               "abertura": 2.2
@@ -9169,7 +9169,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-25T17:10:12.805709+00:00",
+            "consultado_em": "2026-12-26T02:09:48.733580+00:00",
             "a": {
               "atual": 1.8,
               "abertura": 1.76
@@ -9367,7 +9367,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-25T17:10:12.805709+00:00",
+            "consultado_em": "2026-12-26T02:09:48.733580+00:00",
             "a": {
               "atual": 2.54,
               "abertura": 2.2
