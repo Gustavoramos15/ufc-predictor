@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T16:52:41.604868+00:00",
+  "gerado_em": "2026-12-28T01:59:40.344001+00:00",
   "eventos": [
     {
       "id": "600062421",
@@ -194,7 +194,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-27T16:52:41.604868+00:00",
+            "consultado_em": "2026-12-28T01:59:40.344001+00:00",
             "a": {
               "atual": 2.14,
               "abertura": 1.86
@@ -2572,7 +2572,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-27T16:52:41.604868+00:00",
+            "consultado_em": "2026-12-28T01:59:40.344001+00:00",
             "a": {
               "atual": 2.24,
               "abertura": 2.3
@@ -2954,190 +2954,8 @@
           "odds_casa": null
         },
         {
-          "id": "401954268",
-          "numero": 4,
-          "segmento": "principal",
-          "categoria": "Heavyweight",
-          "status": "STATUS_SCHEDULED",
-          "vencedor": null,
-          "lutador_a": {
-            "espn_id": "3922557",
-            "nome": "Curtis Blaydes",
-            "cartel_espn": "20-6-0",
-            "pais": "USA",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Curtis Blaydes",
-              "lutas": 22,
-              "vitorias": 15,
-              "derrotas": 6,
-              "empates": 0,
-              "sem_resultado": 1,
-              "vitorias_por_metodo": {
-                "KO/TKO": 8,
-                "FINALIZACAO": 0,
-                "DECISAO": 7,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 5,
-                "FINALIZACAO": 0,
-                "DECISAO": 1,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2016-04-10",
-              "ultima_luta": "2026-09-12",
-              "ultimos_5": [
-                "V",
-                "D",
-                "V",
-                "D",
-                "V"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1722,
-              "minutos_com_estatisticas": 208.5,
-              "golpes_sig_por_min": 3.995,
-              "golpes_sig_sofridos_por_min": 2.695,
-              "precisao_golpes": 0.512,
-              "defesa_golpes": 0.552,
-              "quedas_por_15min": 5.036,
-              "precisao_quedas": 0.473,
-              "defesa_quedas": 0.35,
-              "controle_por_15min_s": 394.213,
-              "tentativas_finalizacao_por_15min": 0.0,
-              "idade": 35.9,
-              "envergadura_cm": 203
-            },
-            "carreira_mma": {
-              "cartel": "20-6-0",
-              "vitorias": 20,
-              "derrotas": 6,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 13,
-                "finalizacao": 0,
-                "decisao_ou_outro": 7
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 5,
-                "finalizacao": 0,
-                "decisao_ou_outro": 1
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "lutador_b": {
-            "espn_id": "4065006",
-            "nome": "Tyrell Fortune",
-            "cartel_espn": "18-4-0",
-            "pais": "USA",
-            "status_dados": "ok",
-            "historico_ufc": {
-              "nome_ufcstats": "Tyrell Fortune",
-              "lutas": 2,
-              "vitorias": 1,
-              "derrotas": 1,
-              "empates": 0,
-              "sem_resultado": 0,
-              "vitorias_por_metodo": {
-                "KO/TKO": 0,
-                "FINALIZACAO": 0,
-                "DECISAO": 1,
-                "OUTRO": 0
-              },
-              "derrotas_por_metodo": {
-                "KO/TKO": 1,
-                "FINALIZACAO": 0,
-                "DECISAO": 0,
-                "OUTRO": 0
-              },
-              "primeira_luta": "2026-03-28",
-              "ultima_luta": "2026-07-25",
-              "ultimos_5": [
-                "D",
-                "V"
-              ]
-            },
-            "estatisticas": {
-              "elo": 1511,
-              "minutos_com_estatisticas": 26.2,
-              "golpes_sig_por_min": 1.908,
-              "golpes_sig_sofridos_por_min": 4.313,
-              "precisao_golpes": 0.49,
-              "defesa_golpes": 0.509,
-              "quedas_por_15min": 1.718,
-              "precisao_quedas": 0.429,
-              "defesa_quedas": 1.0,
-              "controle_por_15min_s": 175.763,
-              "tentativas_finalizacao_por_15min": 0.0,
-              "idade": null,
-              "envergadura_cm": null
-            },
-            "carreira_mma": {
-              "cartel": "18-4-0",
-              "vitorias": 18,
-              "derrotas": 4,
-              "empates": 0,
-              "vitorias_por_metodo": {
-                "ko_tko": 10,
-                "finalizacao": 2,
-                "decisao_ou_outro": 6
-              },
-              "derrotas_por_metodo": {
-                "ko_tko": 2,
-                "finalizacao": 1,
-                "decisao_ou_outro": 1
-              }
-            },
-            "medias_fora_ufc": null
-          },
-          "avisos": [],
-          "previsao_possivel": true,
-          "previsao": {
-            "a": {
-              "vitoria": {
-                "prob": 0.826827,
-                "odd_justa": 1.21
-              },
-              "ko_tko": {
-                "prob": 0.502661,
-                "odd_justa": 1.99
-              },
-              "finalizacao": {
-                "prob": 0.048463,
-                "odd_justa": 20.63
-              },
-              "decisao": {
-                "prob": 0.275703,
-                "odd_justa": 3.63
-              }
-            },
-            "b": {
-              "vitoria": {
-                "prob": 0.173173,
-                "odd_justa": 5.77
-              },
-              "ko_tko": {
-                "prob": 0.095806,
-                "odd_justa": 10.44
-              },
-              "finalizacao": {
-                "prob": 0.011863,
-                "odd_justa": 84.3
-              },
-              "decisao": {
-                "prob": 0.065504,
-                "odd_justa": 15.27
-              }
-            }
-          },
-          "odds_casa": null
-        },
-        {
           "id": "401937495",
-          "numero": 5,
+          "numero": 4,
           "segmento": "principal",
           "categoria": "Middleweight",
           "status": "STATUS_SCHEDULED",
@@ -3320,8 +3138,190 @@
           "odds_casa": null
         },
         {
+          "id": "401954268",
+          "numero": 4,
+          "segmento": "principal",
+          "categoria": "Heavyweight",
+          "status": "STATUS_SCHEDULED",
+          "vencedor": null,
+          "lutador_a": {
+            "espn_id": "3922557",
+            "nome": "Curtis Blaydes",
+            "cartel_espn": "20-6-0",
+            "pais": "USA",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Curtis Blaydes",
+              "lutas": 22,
+              "vitorias": 15,
+              "derrotas": 6,
+              "empates": 0,
+              "sem_resultado": 1,
+              "vitorias_por_metodo": {
+                "KO/TKO": 8,
+                "FINALIZACAO": 0,
+                "DECISAO": 7,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 5,
+                "FINALIZACAO": 0,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2016-04-10",
+              "ultima_luta": "2026-09-12",
+              "ultimos_5": [
+                "V",
+                "D",
+                "V",
+                "D",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1722,
+              "minutos_com_estatisticas": 208.5,
+              "golpes_sig_por_min": 3.995,
+              "golpes_sig_sofridos_por_min": 2.695,
+              "precisao_golpes": 0.512,
+              "defesa_golpes": 0.552,
+              "quedas_por_15min": 5.036,
+              "precisao_quedas": 0.473,
+              "defesa_quedas": 0.35,
+              "controle_por_15min_s": 394.213,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": 35.9,
+              "envergadura_cm": 203
+            },
+            "carreira_mma": {
+              "cartel": "20-6-0",
+              "vitorias": 20,
+              "derrotas": 6,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 13,
+                "finalizacao": 0,
+                "decisao_ou_outro": 7
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 5,
+                "finalizacao": 0,
+                "decisao_ou_outro": 1
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "lutador_b": {
+            "espn_id": "4065006",
+            "nome": "Tyrell Fortune",
+            "cartel_espn": "18-4-0",
+            "pais": "USA",
+            "status_dados": "ok",
+            "historico_ufc": {
+              "nome_ufcstats": "Tyrell Fortune",
+              "lutas": 2,
+              "vitorias": 1,
+              "derrotas": 1,
+              "empates": 0,
+              "sem_resultado": 0,
+              "vitorias_por_metodo": {
+                "KO/TKO": 0,
+                "FINALIZACAO": 0,
+                "DECISAO": 1,
+                "OUTRO": 0
+              },
+              "derrotas_por_metodo": {
+                "KO/TKO": 1,
+                "FINALIZACAO": 0,
+                "DECISAO": 0,
+                "OUTRO": 0
+              },
+              "primeira_luta": "2026-03-28",
+              "ultima_luta": "2026-07-25",
+              "ultimos_5": [
+                "D",
+                "V"
+              ]
+            },
+            "estatisticas": {
+              "elo": 1511,
+              "minutos_com_estatisticas": 26.2,
+              "golpes_sig_por_min": 1.908,
+              "golpes_sig_sofridos_por_min": 4.313,
+              "precisao_golpes": 0.49,
+              "defesa_golpes": 0.509,
+              "quedas_por_15min": 1.718,
+              "precisao_quedas": 0.429,
+              "defesa_quedas": 1.0,
+              "controle_por_15min_s": 175.763,
+              "tentativas_finalizacao_por_15min": 0.0,
+              "idade": null,
+              "envergadura_cm": null
+            },
+            "carreira_mma": {
+              "cartel": "18-4-0",
+              "vitorias": 18,
+              "derrotas": 4,
+              "empates": 0,
+              "vitorias_por_metodo": {
+                "ko_tko": 10,
+                "finalizacao": 2,
+                "decisao_ou_outro": 6
+              },
+              "derrotas_por_metodo": {
+                "ko_tko": 2,
+                "finalizacao": 1,
+                "decisao_ou_outro": 1
+              }
+            },
+            "medias_fora_ufc": null
+          },
+          "avisos": [],
+          "previsao_possivel": true,
+          "previsao": {
+            "a": {
+              "vitoria": {
+                "prob": 0.826827,
+                "odd_justa": 1.21
+              },
+              "ko_tko": {
+                "prob": 0.502661,
+                "odd_justa": 1.99
+              },
+              "finalizacao": {
+                "prob": 0.048463,
+                "odd_justa": 20.63
+              },
+              "decisao": {
+                "prob": 0.275703,
+                "odd_justa": 3.63
+              }
+            },
+            "b": {
+              "vitoria": {
+                "prob": 0.173173,
+                "odd_justa": 5.77
+              },
+              "ko_tko": {
+                "prob": 0.095806,
+                "odd_justa": 10.44
+              },
+              "finalizacao": {
+                "prob": 0.011863,
+                "odd_justa": 84.3
+              },
+              "decisao": {
+                "prob": 0.065504,
+                "odd_justa": 15.27
+              }
+            }
+          },
+          "odds_casa": null
+        },
+        {
           "id": "401937496",
-          "numero": 6,
+          "numero": 5,
           "segmento": "principal",
           "categoria": "Featherweight",
           "status": "STATUS_SCHEDULED",
@@ -3478,7 +3478,7 @@
         },
         {
           "id": "401937497",
-          "numero": 7,
+          "numero": 6,
           "segmento": "preliminar",
           "categoria": "Middleweight",
           "status": "STATUS_SCHEDULED",
@@ -3597,7 +3597,7 @@
         },
         {
           "id": "401937498",
-          "numero": 8,
+          "numero": 7,
           "segmento": "preliminar",
           "categoria": "Featherweight",
           "status": "STATUS_SCHEDULED",
@@ -3715,7 +3715,7 @@
         },
         {
           "id": "401937499",
-          "numero": 9,
+          "numero": 8,
           "segmento": "preliminar",
           "categoria": "Featherweight",
           "status": "STATUS_SCHEDULED",
@@ -3835,7 +3835,7 @@
         },
         {
           "id": "401937500",
-          "numero": 10,
+          "numero": 9,
           "segmento": "preliminar",
           "categoria": "W Strawweight",
           "status": "STATUS_SCHEDULED",
@@ -4002,7 +4002,7 @@
         },
         {
           "id": "401937501",
-          "numero": 11,
+          "numero": 10,
           "segmento": "preliminar",
           "categoria": "Welterweight",
           "status": "STATUS_SCHEDULED",
@@ -4119,7 +4119,7 @@
         },
         {
           "id": "401934438",
-          "numero": 12,
+          "numero": 11,
           "segmento": "preliminar",
           "categoria": "W Bantamweight",
           "status": "STATUS_SCHEDULED",
@@ -4239,7 +4239,7 @@
         },
         {
           "id": "401945366",
-          "numero": 13,
+          "numero": 12,
           "segmento": "preliminar",
           "categoria": "Light Heavyweight",
           "status": "STATUS_SCHEDULED",
@@ -4550,7 +4550,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-27T16:52:41.604868+00:00",
+            "consultado_em": "2026-12-28T01:59:40.344001+00:00",
             "a": {
               "atual": 1.74,
               "abertura": 1.86
@@ -4748,7 +4748,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-27T16:52:41.604868+00:00",
+            "consultado_em": "2026-12-28T01:59:40.344001+00:00",
             "a": {
               "atual": 1.52,
               "abertura": 1.57
@@ -6037,7 +6037,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-27T16:52:41.604868+00:00",
+            "consultado_em": "2026-12-28T01:59:40.344001+00:00",
             "a": {
               "atual": 1.29,
               "abertura": 1.37
@@ -6235,7 +6235,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-27T16:52:41.604868+00:00",
+            "consultado_em": "2026-12-28T01:59:40.344001+00:00",
             "a": {
               "atual": 2.2,
               "abertura": 2.2
@@ -9470,7 +9470,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-27T16:52:41.604868+00:00",
+            "consultado_em": "2026-12-28T01:59:40.344001+00:00",
             "a": {
               "atual": 1.81,
               "abertura": 1.76
@@ -9668,7 +9668,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2026-12-27T16:52:41.604868+00:00",
+            "consultado_em": "2026-12-28T01:59:40.344001+00:00",
             "a": {
               "atual": 2.54,
               "abertura": 2.2
