@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2027-01-01T02:34:51.238734+00:00",
+  "gerado_em": "2027-01-01T18:03:04.133305+00:00",
   "eventos": [
     {
       "id": "600062421",
@@ -194,7 +194,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2027-01-01T02:34:51.238734+00:00",
+            "consultado_em": "2027-01-01T18:03:04.133305+00:00",
             "a": {
               "atual": 2.14,
               "abertura": 1.86
@@ -368,7 +368,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2027-01-01T02:34:51.238734+00:00",
+            "consultado_em": "2027-01-01T18:03:04.133305+00:00",
             "a": {
               "atual": 5.55,
               "abertura": 5.1
@@ -2585,7 +2585,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2027-01-01T02:34:51.238734+00:00",
+            "consultado_em": "2027-01-01T18:03:04.133305+00:00",
             "a": {
               "atual": 2.24,
               "abertura": 2.3
@@ -4563,7 +4563,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2027-01-01T02:34:51.238734+00:00",
+            "consultado_em": "2027-01-01T18:03:04.133305+00:00",
             "a": {
               "atual": 1.7,
               "abertura": 1.86
@@ -4761,13 +4761,13 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2027-01-01T02:34:51.238734+00:00",
+            "consultado_em": "2027-01-01T18:03:04.133305+00:00",
             "a": {
-              "atual": 1.58,
+              "atual": 1.57,
               "abertura": 1.57
             },
             "b": {
-              "atual": 2.42,
+              "atual": 2.45,
               "abertura": 2.45
             },
             "total_rounds": null
@@ -6050,7 +6050,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2027-01-01T02:34:51.238734+00:00",
+            "consultado_em": "2027-01-01T18:03:04.133305+00:00",
             "a": {
               "atual": 1.29,
               "abertura": 1.37
@@ -6248,7 +6248,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2027-01-01T02:34:51.238734+00:00",
+            "consultado_em": "2027-01-01T18:03:04.133305+00:00",
             "a": {
               "atual": 2.2,
               "abertura": 2.2
@@ -9483,7 +9483,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2027-01-01T02:34:51.238734+00:00",
+            "consultado_em": "2027-01-01T18:03:04.133305+00:00",
             "a": {
               "atual": 1.84,
               "abertura": 1.76
@@ -9681,7 +9681,7 @@
           "odds_casa": {
             "casa": "DraftKings",
             "fonte": "ESPN (API não oficial)",
-            "consultado_em": "2027-01-01T02:34:51.238734+00:00",
+            "consultado_em": "2027-01-01T18:03:04.133305+00:00",
             "a": {
               "atual": 2.54,
               "abertura": 2.2
